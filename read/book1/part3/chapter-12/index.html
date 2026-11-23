@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 12: The Men in the Western Woods | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 12: The Men in the Western Woods | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-12/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 12: The Men in the Western Woods | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 12</div>
+<h1>The Men in the Western Woods</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-11/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-13/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Just then, a rider came galloping back from the western woods. He swung down from the saddle and came quickly to the deputy captain, breathing hard. "Found them."</p><p>Every gaze turned toward him at once. The deputy captain did not question him in haste. He handed him a water skin first. "Slowly."</p><p>The rider drank, steadied his breath, and only then spoke. "Kaelen was right. The herd didn't go north. They have already circled into the western woods. Not many — seven or eight. But..." He hesitated, his expression grave. "In the woods we also found a campfire — one that men had made."</p><p>The air went still. The deputy captain raised his head slowly. "Refugees?"</p><p>The rider shook his head. "Doesn't look like it. The fire was put out neatly, and there were cut stakes nearby. More like..." He faltered. "Like trained men had camped there."</p><p>The deputy captain was silent. Aether and Edwin exchanged a glance, and both of them understood at almost the same moment that the matter had grown complicated. Beasts alone would have meant a patrol. But if there was another party of men in those woods, then what they faced was no longer only beasts.</p><p>The deputy captain looked down at the map again. This time he gave no order at once. He tapped a finger lightly on the stretch of woods Kaelen had pointed out and said softly, "It seems the real problem may not have fangs."</p><p>Silence settled over them again. The wind crossed the pass and the distant woods swayed gently, as though something, beyond all their sight, were quietly waiting for them.</p><p>The deputy captain rolled up the map in the dirt and looked around him, his gaze passing over the pass, the woods, and the higher slopes. Then, in an even voice, he gave his orders. "Send word."</p><p>A patrol soldier stepped forward at once. "To Grayrock Castle, immediately. Report to the lord: unidentified armed men found in the mountain woods. Numbers unknown. Purpose unknown. Request reinforcements. And notify the three nearest villages: from today, the night watch is to be strengthened. No armed outsiders are to enter the territory until their identity is confirmed."</p><p>The soldier bowed slightly. "Yes, sir." And he was gone at a run.</p><p>The deputy captain did not stop. "The western mountain road is closed for now. Patrol range extends to the stream valley. All patrols move in pairs at least. Anything unusual — no contact on your own initiative. Report first."</p><p>Order followed order, without a wasted word, and the men around him moved swiftly to obey.</p><p>Aether stood quietly until the last soldier had gone. Only then did he ask softly, "We still don't know who they are. Why move the whole territory already?"</p><p>The deputy captain looked toward the distant woods. After a while he answered slowly, "Because we don't know."</p><p>Aether did not interrupt. "If it turns out in the end that they are only lost travelers," the deputy captain went on, "then all this preparation costs us a little wasted effort. But if they are not—" He paused. "By the time we truly knew, it might already be too late."</p><p>Aether nodded silently and asked nothing more.</p><p>Edwin, standing to one side, watched the patrol company dispersing and said quietly, "What truly holds a border, most of the time, is not walls. It is news."</p><p>The deputy captain turned and looked at him, recognition flickering in his eyes. "True. A lord can move an army. But first the lord must know what has happened."</p><p>Kaelen had not spoken at all. He was watching the soldiers vanish swiftly into the woods, and his gaze — for the first time — did not rest on the woods themselves but on the direction the men had taken. He understood, suddenly: what he had given the deputy captain was only word of a small path a herd might take. Yet that one piece of news had changed the whole company's deployment, had uncovered the presence of other men, had even sent an urgent report riding for Grayrock ahead of its time. In that moment he truly understood for the first time that the worth of intelligence was never in the knowing. It was in the right person knowing it at the right time.</p><p>The deputy captain retied his cloak and turned to the elder brother. "Brother. If anyone is wounded in earnest, I am afraid we will trouble you again."</p><p>The elder brother nodded gently. "That is our duty."</p><p>The deputy captain bowed slightly and said no more. He mounted, looked once toward the western woods, and after a moment raised his right hand. "Move out."</p><p>At the order, the patrol squads set off almost together: some into the woods, some toward the pass, one rider galloping for Grayrock. The wind moved through the trees, and the whole territory seemed to stir quietly into motion — all for a figure no one had yet seen.</p><p>Aether watched for a long time. Only today had he truly understood: governance is not waiting for trouble to arrive and then solving it. It is shouldering the responsibility while others do not yet know the danger is there.</p><p>* * *</p><p>The deputy captain said nothing more. He nudged his horse with his heels, and the warhorse moved forward along the mountain road, several patrol soldiers following swiftly.</p><p>The elder brother watched them go, straightened his cloak, and said to the younger brothers beside him, "Bring the medicine chests. And prepare a few stretchers." The young brothers nodded and quickly made the gear ready again. Aether and his companions followed in silence.</p><p>No one spoke on the way. The woods grew thicker, and the road underfoot became a path covered in fallen leaves. Kaelen walked at the front, his steps slowing, his eyes sweeping both sides of the path. Now and then he would crouch down, brush a leaf aside, and go on.</p><p>The deputy captain did not hurry him. He only slowed his horse and waited in quiet.</p><p>Suddenly Kaelen stopped. He was looking toward the woods on the left, where a branch as thick as a wrist had been cut clean through with a blade. The cut had already begun to whiten. Kaelen touched it with his hand, then looked down at the ground, and said nothing.</p><p>The deputy captain rode up beside him. The two men exchanged a single glance and then, together, looked into the trees. The deputy captain raised a hand slightly, and the soldiers behind him spread out at once without a sound.</p><p>Edwin had stopped too, his eyes on the severed branch. After a while he looked away, gently, and did not speak.</p><p>The woods fell quiet again; there was only the wind in the treetops. And just then, from far off, came a very faint sound — like something stepping on a dry branch and snapping it.</p><p>Everyone stopped almost in the same instant. Hands closed slowly around sword hilts. Kaelen had already raised his hand, signing to all of them to go no farther.</p><p>The deputy captain gave no order. He only watched the depths of the woods in silence. And after a moment, a figure came slowly out from between the trees.</p><p>His clothes were worn to rags, his cloak torn in many places by branches. His face was all exhaustion, his chin grown over with beard. He stood there and came no closer, one hand braced against the trunk beside him — and the other hand never leaving the short sword at his waist. And behind him, deeper in the trees, there seemed to be several more figures, standing in stillness.</p><p>The woods went quiet. No one took another step forward. The patrol soldiers had spread out — not forming an encirclement, but placed exactly so as to close the few paths out of the trees. Several longbows had risen soundlessly, their points steady on the edge of the woods.</p><p>The deputy captain raised his right hand, and everyone held where they were. No one gave the order to loose. The men in the woods did not move either. Their leader leaned on the tree, breathing a little heavily. His eyes swept the bowmen on either side, took in the ground, and came at last to rest on the deputy captain. In that brief instant, both men understood: the other was no ordinary man.</p><p>The wind moved lightly through the woods and lifted a few fallen leaves. Time seemed to slow.</p><p>Then, from the trees behind, came a stifled cough. The leader turned slightly and glanced back, without thinking. That one glance was enough: the elder brother had seen. He walked slowly forward a step, his hands hanging naturally at his sides, no weapon anywhere on him — only the medicine chest on his shoulder, swaying gently as he moved.</p><p>The deputy captain looked at him and did not stop him. He only raised his other hand, signing the bowmen to hold their watch.</p><p>The elder brother stopped between the two sides, his voice as calm as ever. "We have brought medicine."</p><p>From the woods, no answer came. The brother did not go forward. He stood quietly where he was and repeated it once more. "If anyone is wounded, we can help."</p><p>Still silence. After a moment, from deep in the woods came a low sentence — spoken softly, in words no one understood.</p><p>The man at the front closed his eyes briefly, as if weighing something. Then, slowly, he raised the right hand that had rested on his sword hilt — slowly, until everyone could see clearly that the hand was empty.</p><p>The deputy captain watched him. After a few breaths, he too lowered his raised right hand, slowly. The bowmen did not relax; the arrows stayed on the strings. But the points dipped — by a fraction.</p><p>Neither side had let down its guard, yet neither took the last step. The wind crossed the woods again, and this time something of the killing intent in the air seemed to scatter with it.</p><p>Aether, standing at the very back, had not said a single word through all of it. He only watched, and understood for the first time that sometimes what truly stops a battle is not a sharper sword. It is someone willing, at the moment when every hand is going to a hilt, to step forward first.</p><p>Footsteps sounded in the woods again, slower this time. Two figures came out from behind the trees, supporting a third man between them. The man in the middle was white-faced; his left leg was wrapped in a cloth already soaked through with blood, and every step cost him visible effort.</p><p>The elder brother had only to look once. "The wound has begun to fester," he said quietly.</p><p>The leader at the edge of the woods was silent for a moment. Then he stepped slowly aside. The movement was still cautious — but it opened a path.</p><p>The deputy captain did not move. Two patrol soldiers, though, had already shifted half a step forward without seeming to, keeping themselves at the brother's sides. The elder brother walked slowly, and stopped a few paces from the wounded man. "I will come to him," he said. "The rest of you stay where you are."</p><p>The men in the woods exchanged glances. At last, one of them nodded slightly.</p><p>The brother set down his medicine chest, crouched, and with practiced hands unwound the bandage, which had stiffened hard. When the wound came into view he frowned slightly, said nothing, and held out his hand. A young brother beside him passed the medicine to him at once.</p><p>The men of the woods never lowered their guard. One of them stood the whole time in front of the wounded man, his eyes never leaving the patrol company. On the other side, the patrol soldiers likewise kept their distance: no one came closer, and no one relaxed. The air stayed taut. There was only the faint sound of cloth, as the brother worked on the wound.</p><p>After a while the wounded man drew a sharp breath. The elder brother raised his head, his voice still gentle. "Bear it a moment. It will soon be done."</p><p>The wounded man did not answer. He only nodded slightly.</p><p>Kaelen had stood at the back the whole time, and his eyes were not on the wound. He was looking deeper into the woods, where several horses stood — so thin their ribs showed, their packsaddles broken, much of their gear already lost. The reins of one horse were braided in a way not common in these parts. Kaelen looked at it once, then slowly looked away.</p><p>Edwin, on the other side, stood quietly beside the deputy captain. The wind lifted a corner of the leader's cloak for a moment, showing its inner side, and let it fall again. Edwin's gaze rested there an instant; his expression did not change at all.</p><p>The deputy captain caught his look and glanced at him. Edwin said nothing. He only shook his head, almost imperceptibly. And the deputy captain asked no more.</p><p>The woods fell quiet again. No one spoke. Everyone seemed to be waiting.</p><p>The elder brother tied off the last bandage and rose slowly to his feet.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-11/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-13/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

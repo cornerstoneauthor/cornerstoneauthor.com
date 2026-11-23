@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 13: Three Conditions | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 13: Three Conditions | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-13/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 13: Three Conditions | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 13</div>
+<h1>Three Conditions</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-12/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-14/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">The deputy captain took a step forward, his voice as steady as ever. "You need rest."</p><p>The leader nodded slightly. "We do."</p><p>"You will have treatment if you come back with us to Grayrock Castle," the deputy captain said.</p><p>The leader shook his head almost before the words were finished. "We cannot."</p><p>The patrol soldiers' eyes sharpened again, and the air tightened. The deputy captain did not lose his temper. He only asked, calmly, "Why?"</p><p>The leader was silent a while. "That I cannot answer. But we mean no harm."</p><p>"I cannot let you move freely," the deputy captain said, looking at him. "You are unknown, you are armed, and you are in our domain."</p><p>The woods fell silent again. The leader turned and looked back at his companions. One of them was holding up the wounded man, exhausted, but still on his guard. After a long moment the leader turned back. "We will not enter any fortified town or village," he said, "and we will not lay down our weapons." He said it calmly, as a man states a fact that will not change.</p><p>The deputy captain did not answer. The two men stood a few paces apart and looked at each other for a long time. The wind moved through the trees. No one spoke, and the tension only grew.</p><p>Then the elder brother spoke, gently. "East of the woods there is a hunter's rest house. Far enough from the village, and out of the wind." Both men turned toward him. The brother went on. "Let them stay there and mend. The patrol can keep the ground around it, and we will come each day to change the dressings. When Grayrock Castle's answer comes, you can decide the next step."</p><p>The deputy captain did not answer at once. He looked toward where the hut could faintly be seen, then at the men in front of him, and at last nodded slowly. "Agreed. But on three conditions."</p><p>The leader listened in silence. "First: you do not leave the ground around the hut. Second: you do not approach any village without leave. Third: my men will be there the whole time."</p><p>The leader was quiet a moment, then nodded slightly. "Fair."</p><p>The deputy captain turned to one of the soldiers behind him. "Send a man back to Grayrock Castle. Report everything that has happened here to the lord, exactly as it happened." The soldier answered, swung into the saddle, and was soon gone at the end of the mountain road.</p><p>Only then did the men in the woods slowly lift their wounded companion and start toward the hunter's rest house. A few steps on, the leader stopped. He did not turn around. He only said, in a low voice, "In exchange."</p><p>The deputy captain raised his eyes. The man was looking into the depths of the woods. "Do not let anyone go into the north woods alone, these days." He paused. "Those beasts..." He was silent a while. "They are not what they used to be." After another moment of quiet he said, softly, "I would rather meet a pack of the wolves of the old days than one of them as they are now."</p><p>He said no more, and offered no explanation. He supported his companion and walked on toward the hut.</p><p>The deputy captain watched them go, until the door of the hut had slowly closed. Only then did he look away. "Two watches, in turns. Four men by day, six by night. Without my order, no one goes in, and no one comes out. The crossing is to be held fast."</p><p>One soldier nodded. Another had already unrolled a simple patrol sketch and was marking the high ground around the hut. The deputy captain looked at it and nodded slightly. "Do not disturb them. But know what they are doing." He put a finger on a rock west of the hut. "Add an observation post there. From it you can see the woods and the house, and the mouth of the pass as well."</p><p>The soldier noted it down at once.</p><p>On the other side, the elder brother shouldered his medicine chest and looked at the deputy captain. "I will come again first thing tomorrow."</p><p>The deputy captain nodded. "Thank you for your trouble."</p><p>The brother smiled. "They need medicine. So do your men."</p><p>The deputy captain said nothing more, only bowed slightly, and the brother left with the younger brothers.</p><p>The woods grew quiet again, with only the patrol soldiers setting the night watch. Aether stood on the slope and watched them lead two horses out beyond the trees and clear the brush around the hut where a man might hide. No one hurried them and no one raised his voice. Everything was done in order.</p><p>Kaelen had been watching the hut the whole time. After a while he said, quietly, "They did not lie."</p><p>Aether turned to look at him. Kaelen did not explain. He only looked at the horses. "Tired as those horses are, their saddles were never taken off. And not one of the men in that hut has truly laid down his weapon. They have only begun to care for their wounded."</p><p>Aether followed his gaze and said nothing.</p><p>The deputy captain swung into the saddle. As he was about to leave he looked back once at the hut, then said to the soldier beside him, "If they need water or food, give it to them. Beyond that—" He paused. "Ask them nothing."</p><p>The soldier nodded. "Yes, sir."</p><p>The deputy captain touched his heels to the horse, and it walked slowly toward Grayrock Castle. Two horsemen fell in behind him. Soon the only ones left outside the woods were the men of the patrol on watch, and the hunter's hut, quiet without a single sound. The wind passed through the treetops, and a thin thread of cooking smoke rose from the hut's roof. There was no other movement at all.</p><p>The sun sank slowly behind the hills, and the light in the woods dimmed little by little. Outside the hunter's hut, two patrol soldiers had already taken the place of the day watch. There was no conversation, only a brief nod. One climbed onto the nearby rock. The other walked the path toward the pass once, slowly, confirmed there was nothing amiss, and returned to his place.</p><p>The hut's door stayed shut. Only now and then did a few figures cross the window. The medicine the elder brother had left behind before leaving still stood on the wooden table. No argument came from the house, and no voices — only, now and then, one or two stifled coughs.</p><p>Aether looked away, turned, and followed Edwin and Kaelen toward the village. On the way, none of the three spoke.</p><p>Passing the village entrance, they saw a few villagers mending the wooden fence, who stopped their work and nodded to them. Aether nodded back. Further on, cooking smoke was rising from roof after roof. Children chased one another across the lane. An old woman stood in her doorway, setting fresh-baked bread on the windowsill to cool. The air smelled of woodsmoke and wheat flour, as if the tension in the woods had never happened.</p><p>Kaelen looked back once at the distant trees. The hut was already hidden behind them; nothing could be seen. Only then did he turn around and walk on.</p><p>In the middle of the village a patrol soldier came running up and stopped in front of Edwin. "The steward has had lodgings prepared for you."</p><p>Edwin nodded. "Thank him for us."</p><p>The soldier smiled. "He says to rest well tonight. Tomorrow, the lord should have an answer." With that, he turned and left.</p><p>The three of them walked on. The last of the afterglow faded slowly behind the mountains. In the direction of Grayrock Castle, a fast horse was galloping along the mountain road, its rider never slowing, until the figure vanished into the dusk.</p><p>Night had fallen deep. The fire in the room burned slowly, the logs cracking softly now and then. The three of them sat around the hearth with a simple supper on the table, and no one was in a hurry to speak.</p><p>Kaelen set down the last piece of bread and raised his head. "Those men. Do you know them?"</p><p>Edwin did not answer at once. He looked at the fire, and after a while shook his head slightly. "No. But I have seen men like them."</p><p>The room fell quiet again. Aether raised his eyes and did not interrupt.</p><p>Edwin poked gently at a log in the fire. The light crossed his face, bright and dark by turns. "Many years ago, over by Riverport, we had dealings with people of Aster. In truth, Harold knows more of it than I do."</p><p>Kaelen started slightly. "My father?"</p><p>Edwin nodded gently. "Yes."</p><p>Kaelen frowned. "He never spoke of it."</p><p>Edwin looked at the fire and did not take it up. After a while he said, slowly, "Some things are not carried on everyone's lips forever."</p><p>The room was quiet again. Kaelen still looked at him, puzzled now. "What actually happened?"</p><p>Edwin was silent a long time. At last he only shook his head slightly. "What I know is not much either. Some of it is only what I heard. And some of it... I have not understood to this day." As he spoke, he pushed a nearly spent log back into the fire, and the flames brightened again. Edwin raised his head and looked at Kaelen. "When you see Harold, ask him yourself. He truly does know more than I do."</p><p>Kaelen said nothing more. He only watched the leaping flames, as if turning something over in his mind. Aether sat to one side and, from beginning to end, did not speak.</p><p>Outside the window the night wind moved softly. From far away came the short call of the patrol changing watch. The firelight rested gently on the three faces, and no one spoke again.</p><p>* * *</p><p>Riverport always woke earlier than other places. Before the first bell had fully faded, the harbor lamps were already lit. A merchant ship was easing in to the quay, and the sound of ropes hitting the ground startled the seabirds from the mast. Dock workers arrived one after another; some began unloading, others pushed wooden carts across the stone-paved road. The shops along the street opened their wooden shutters one by one, and the smell of fresh bread drifted from the bakery. The patrol company, ending its night watch, was handing over quietly to the day watch. No one stopped. The city had begun another day.</p><p>Odren's residence was already busy as well. Hobbes stood beneath the colonnade, looking down at the list in his hand. Several servants hurried across the courtyard with armfuls of freshly changed bedding, and the clatter of pots came from the kitchen. Matthew came quickly in from the outer yard, a stack of rolled documents in his arms. Hobbes glanced at him. "From the harbor office?"</p><p>Matthew nodded. "Delivered last night." "And some from the chamber of commerce and the north warehouse."</p><p>Hobbes took two of the rolls. "Take the rest to the study. The master is already up."</p><p>Matthew answered and carried the remaining documents on.</p><p>On the other side of the courtyard, Elowen opened her window. The cool morning wind came into the room, and looking out she could still see the tall masts at the harbor. In the yard below, Seren was already standing there, helping an elderly gardener carry the branches the night wind had brought down off to one side. Seeing Elowen, she only smiled softly, and Elowen smiled and waved back.</p><p>Footsteps sounded below. Kael came in through the side gate, a little morning dew still on his shoulders. He set his longbow down by the door and looked up at the courtyard. Seren nodded to him. Kael went to the well, drew up a ladle of water and washed his hands, then sat down on the bench and quietly began wiping his short blade. No one said anything, as if mornings like this had gone on for many days.</p><p>Before long, a young attendant came into the courtyard. He bowed slightly to Seren and Kael first, then came before Elowen. "Miss Elowen. Master Odren asks you to come."</p><p>Elowen nodded gently. "I understand." She straightened her sleeves and followed the attendant through the colonnade.</p><p>The study door stood half open, and the documents delivered that day were already laid out inside. Odren sat behind the desk, the papers before him divided neatly into piles: some from the harbor office, some from the chamber of commerce, and reports sent in by the lords of various places. Hearing the knock, he raised his head. "Come in."</p><p>Elowen entered quietly and sat, as she always did, in the place beside the desk. Odren only nodded to her and lowered his head again to the document in his hand.</p><p>The room settled back into quiet, with only the faint sound of parchment turning. One document finished and set to the left; the next taken up. No hurry, and no pause. Sunlight came slowly through the window and settled on a corner of the desk.</p><p>Then footsteps sounded outside the door again. Hobbes knocked twice, softly, and when the answer came, pushed the door open. In his hand was a letter that had only just arrived, dust from the road still on its edges. He came to the desk and set it down gently. "From the Grayrock domain."</p><p>Odren raised his eyes. He paused, set down his quill, and picked the letter up. He did not open it at once. He moved the last document at his hand over to the left first, and only then took up the small knife on the desk and slit the wax seal.</p><p>The study was very quiet. Elowen sat to one side and made no sound. Odren unfolded the letter and let his eyes travel slowly across it. No one disturbed him; there was only the occasional sound of branches being trimmed in the courtyard outside. Halfway through, his gaze stopped for an instant, then moved on. Only at the last line did he set the letter back on the desk, his fingers resting lightly on the page, silent for a while. "Is the man who brought it still here?"</p><p>Hobbes nodded. "Waiting outside."</p><p>Odren nodded gently. "Ask him in."</p><p>Hobbes bowed slightly and withdrew. The door closed again. Elowen glanced at the letter on the desk, then drew her eyes back, and did not ask.</p><p>Before long, footsteps sounded outside again. A young cavalryman entered the study, his boots and cloak covered in the dust of the road. He halted and bowed to Odren first. Odren motioned him to rise. "Who is handling these people in the Grayrock domain now?"</p><p>"The deputy captain of the patrol, sir." the cavalryman answered. "The lord has received the report, but he ordered me to bring the letter to you first."</p><p>Odren nodded. "When you left, were they still there?"</p><p>"They were." "There was no fighting." "The brothers of the Order treated the wounded man's injuries." "The patrol settled them in a hunter's rest house at the edge of the woods, with a watch posted around it."</p><p>Odren said nothing, only nodded slightly. The cavalryman went on. "The deputy captain says they have still not revealed who they are." "And they would not enter Grayrock Castle." "But—" He hesitated. "They warned the patrol themselves not to let anyone go alone into the north woods these days."</p><p>Odren raised his eyes. "Anything else?"</p><p>The cavalryman thought for a moment and shook his head slightly. "The rest is all written in the letter."</p><p>The study fell quiet again. Odren looked at the letter on the desk and did not speak at once. After a moment he turned to Elowen. "This morning's arrangements will have to be put back. Stay here."</p><p>Elowen nodded gently. "Yes."</p><p>Odren picked the letter up again, and his eyes rested once more on one passage of it. This time his gaze lingered much longer than before.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-12/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-14/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

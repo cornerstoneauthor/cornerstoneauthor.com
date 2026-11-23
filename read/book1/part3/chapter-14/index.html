@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 14: First, Find the Truth | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 14: First, Find the Truth | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-14/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 14: First, Find the Truth | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 14</div>
+<h1>First, Find the Truth</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-13/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-15/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Odren folded the letter gently and set it back on the desk. He did not speak at once, only reached out and tapped the desk lightly with a finger, as if thinking something through. After a while he raised his head. "Matthew."</p><p>An answer came at once from outside the door. "Sir."</p><p>"Ask Darren to come." "And bring me the patrol reports sent in by the northern domains over the last three months, all of them."</p><p>"Yes." Matthew asked nothing more. He turned and left at a quick pace.</p><p>The study fell quiet again. Odren rose and went to the window. In the courtyard, several servants were loading the pruned branches onto a wooden cart, and from far away the harbor bell could be heard. His gaze rested there a while, then slowly came back.</p><p>Before long, footsteps sounded outside the door again — steadier this time. Darren pushed the door open and came in. He bowed to Odren first, then nodded gently to Elowen. Odren handed him the letter from the desk. "Read it."</p><p>Darren took it and said nothing. In the study there was only the sound of parchment turning. When he had finished, he raised his head. "Identity unknown."</p><p>Odren nodded. Darren looked down at the letter once more. "Trained men."</p><p>Odren still did not speak. Darren set the letter back on the desk. "The Grayrock domain has handled it without fault." "At least for now."</p><p>Odren made a soft sound of assent. "The lord has not yet decided."</p><p>Darren understood what he meant. If the men stayed in the Grayrock domain, it remained a local matter. Once they were sent to Riverport, the matter would change its nature. Neither of them said more.</p><p>Just then Matthew came back carrying several rolls of parchment, and set them on the desk. "The patrol records of the northern domains for the last three months."</p><p>Odren nodded, unrolled the topmost one at random, then a second. The study settled into quiet again, with only the sound of turning pages. Elowen sat to one side, her eyes on the records being spread open roll after roll. She did not look at their contents. She only watched Odren and Darren — one man reading, the other waiting. No urging, and no guessing, as if what they waited for was not an answer, but more facts by which to test one.</p><p>After a long while, Darren could not help asking, "The Grayrock domain hopes we will take them over."</p><p>Odren smiled faintly, the smile very light. "Of course."</p><p>Darren smiled too. "But the men are on their ground." "It is a local matter." He tapped the letter lightly. "Once they reach Riverport, it may no longer be."</p><p>The study fell quiet again. Odren did not speak at once. He went to the window and looked toward the distant harbor. After a while he said, slowly, "The lord does not want to keep them." "Neither do I."</p><p>Darren turned to look at him. Odren drew his gaze back and looked at the letter on the desk again. "But someone has to decide."</p><p>No one spoke again. Odren was silent a while, then reached out and picked the letter up once more. He did not read it again. He only pushed it gently across to Elowen. "Read it."</p><p>Elowen started slightly and raised her head. Odren only nodded. "This is a matter you should know of."</p><p>Elowen took the letter gently and let her eyes travel slowly across the parchment. The study fell quiet again, with only the soft sound of the page turning. She read line by line. When she reached the part where the brothers of the Order treated the wounded, her hands paused for a moment. When she read that the patrol had settled the men in the hunter's rest house, she read on. Only at the very end did she set the letter slowly back on the desk and raise her head. "Aether and the others..."</p><p>Odren nodded gently. "They were there at the scene."</p><p>Elowen fell silent. She asked nothing more, only looked down at the letter once more. After a while she said, softly, "They would never willingly walk into a thing like this."</p><p>Odren looked at her. "I know." "But sometimes—" He tapped the letter lightly. "Things do not ask first whether you are willing."</p><p>With that, he took the letter back, and his eyes fell once more on its last lines. The study grew quiet again. Outside the window a carriage passed over the stone-paved street, and the sound soon faded away.</p><p>After a while Odren picked up the letter. "These men cannot stay in that hut forever."</p><p>Darren nodded. "And the Grayrock domain will not want to keep men guarding them forever either."</p><p>Odren looked down at the date in the letter. "They are trained." "They would not enter a fortified town." "They would not give up their weapons." "And they would not say why they came."</p><p>Darren frowned slightly and went on. "I think they may have come from the northeast."</p><p>Odren did not answer at once. He folded the letter again, his fingers pausing at the edge of the envelope, and murmured to himself, "The northeast. Very likely. But it cannot be confirmed yet."</p><p>The study fell quiet. Elowen sat to one side. She had heard a direction, but she had not heard a name.</p><p>Odren stood and took his outer robe from the back of the chair. Hobbes stepped forward at once to straighten his collar. "Have the carriage prepared." Odren said. "I am going to the city lord's residence."</p><p>Hobbes bowed slightly. "Yes."</p><p>Elowen stood as well. Odren glanced at her. "That is all for today."</p><p>She nodded gently. "Uncle."</p><p>Odren had already reached the door. Hearing her voice, he stopped. Elowen looked at the letter on the desk. "Will those men be sent to Riverport?"</p><p>Odren was silent an instant. "That is exactly what I am going to ask the city lord." With that, he pushed the door open and went out.</p><p>A string of footsteps sounded along the colonnade outside. Hobbes gave the order for the carriage, and an attendant opened the gates. Soon the sound of wheels over the stone road came from beyond the courtyard. Elowen still stood in the study. The documents on the desk kept their places; only the letter from the Grayrock domain was gone, taken away by Odren. She went slowly to the window and watched the carriage leave the gates and head toward the city lord's residence. Only when it had vanished at the end of the street did she look away.</p><p>* * *</p><p>Toward evening, the residence gradually quieted. Elowen did not go to the courtyard, nor back to her own room. She followed the familiar path, slowly, to the small grove behind the residence that bordered the river.</p><p>Seren was already there, sitting on a flat stone by the riverbank. The evening wind moved through the treetops, and the water flowed slowly by. Hearing footsteps, Seren turned her head, saw that it was Elowen, and only smiled softly. "A hard day?"</p><p>Elowen sat down beside her. She was silent a long time before she nodded gently. "Yes."</p><p>After another while, she told her, slowly, everything that had happened in the study that day: the letter, the company of unknown men, Odren's reaction, and the weight of all the things pressing more and more on her heart. She spoke slowly, and stopped many times. Seren never interrupted. She only listened quietly. At last Elowen lowered her head and said, softly, "More and more, I do not know whether I can walk this road. It is nothing like the life I imagined."</p><p>The wind passed softly, and small ripples spread across the river's surface, ring upon ring. Seren did not answer at once. She looked at the sun sinking slowly in the distance, and after a while said, gently, "Lately, helping at the Order, I have learned one thing."</p><p>Elowen raised her head. Seren smiled. "When you do not know what to do, do not hurry to find an answer." She paused. "Come first before the Creator."</p><p>Quiet settled between them again. After a while, Seren reached out her hand gently. "Shall we pray together?"</p><p>Elowen looked at her, and the hesitation in her eyes slowly scattered. She took Seren's hand gently, and the two of them bowed their heads.</p><p>The evening wind still moved softly through the grove, and the river flowed quietly on. No voice answered, and there was no strange sign. As Seren prayed, time slipped by little by little. And in that quiet, the panic that had been held tight in Elowen's heart all this time slowly settled. Not because those matters had been resolved, and not because she now knew what to do — but because in that moment she chose again to trust: to trust that the One who had brought her to Riverport was still here.</p><p>She opened her eyes slowly. They were rimmed with red, but she smiled softly. Seren raised her head as well. She did not ask what Elowen had experienced, because she knew that some answers need no explanation to another. The two of them sat quietly by the river, watching the last of the sunset's afterglow fall into the water, and neither spoke again. But both of them knew that this stretch of the road would not be walked alone anymore.</p><p>* * *</p><p>The morning bell of Riverport rang out slowly. The sound crossed the harbor, passed over the tall warehouse roofs, and spread gradually along the streets on both banks of the Elaris River. The morning mist had not yet fully lifted, but the docks were already busy. A grain-laden cargo ship was slowly casting off. Hoists lifted the first wooden crates, and the calls of the dock workers rising and falling, woven together with the bright clink of iron chains, became the sound with which this city woke every day.</p><p>The city lord's residence stood on the high ground on the east side of Riverport. It was not the tallest building in the city, but from it one could look down over the harbor, the main roads, and most of the city. Neatly trimmed oaks stood along the stone steps, and morning light fell through their crowns, leaving dappled shadows on the gray-green stone walls.</p><p>A dark carriage drove slowly into the courtyard. The gate guards did not step forward to question it. They only raised their halberds as the carriage passed, saluting the man inside. The wheels stopped. The door opened. Odren stepped down and handed his cloak to the steward who had accompanied him. "His lordship is already in the study." the old man said softly, taking the cloak.</p><p>Odren nodded and did not break his stride. He had been coming and going in this residence for more than twenty years. Most of its attendants had arrived later than he had. Along both sides of the colonnade hung portraits of the city lords of past generations. The earliest was already more than a hundred years old. The one at the far end was much younger: a man in a dark blue ceremonial robe, the badge of Riverport on his breast, his expression calm and firm. That was the present city lord — about forty years of age, and the youngest Riverport had had in decades. Odren's steps did not slow at all. A portrait was only a portrait. The man he truly had to face was at the end of the colonnade.</p><p>The study door stood half open. The attendant knocked twice, softly. "My lord, Master Odren has arrived."</p><p>There was no answer from inside at once. Only after a moment came a calm voice. "Ask him in."</p><p>The attendant pushed the door open. The broad study was bright with morning light. One whole wall was maps: Riverport; the northern domains; the northeast trade road; the western mountain paths; and the great road to Whitestone City, all carefully marked on parchment. On the other side stood a row of bookcases that reached nearly to the ceiling — taxation, harbor affairs, law, trade, the council records of past years, every volume in its fixed place. On the long table near the window lay several piles of documents not yet dealt with: the ship registrations the harbor office had sent in the day before, the relief statistics submitted by the Order, the tax-grain reports from the southern domains, and two budgets awaiting approval.</p><p>The city lord sat behind the desk. He did not raise his head at once because Odren had entered. His quill still rested steadily on the paper. Only when the last name was written did he set the pen gently back in its stand and push the document he had just approved to one side. "Sit."</p><p>Odren did not sit. He took a letter, already opened, from his breast and set it gently on the desk. "Sent from the Grayrock domain this morning."</p><p>The city lord picked up the letter and said nothing. The study returned to quiet, with only the faint sound of turning pages. Outside the window a gust of wind passed through the courtyard, the oak leaves stirred gently, and the distant bell, at that moment, gradually ceased. The city lord read slowly, pausing a moment at nearly every page. At the end, he folded the letter again and set it back on the desk, offering no opinion at once. He rose and went to the maps, his gaze settling slowly on the north. The Grayrock domain's place was not a conspicuous one. It was only one of several domains on the northern border of the Riverport Commonwealth, with few people, and it seldom became a focus of the council's discussion. Yet this letter had brought that long-silent land back into his view.</p><p>"What of Darren's side?" The city lord did not turn around.</p><p>Odren answered briefly. "The patrol report that came yesterday agrees with the Grayrock domain's account."</p><p>The room fell quiet again. The city lord still looked at the map. After a long while he said, softly, "Too far north."</p><p>Odren did not answer. He knew those few words said everything. Ordinary people did not appear there. Neither did merchant caravans. There was no market there, no harbor, and no road worth detouring for. That a trained company should linger in such a place meant, in itself, that their purpose had never been Riverport.</p><p>The city lord turned at last. His gaze rested on Odren. "What have you thought of?"</p><p>Odren was silent a moment. He did not answer at once, only looked out of the window. The harbor had fully woken. Merchant ships were raising their sails. A flock of gulls skimmed across the river, flying north. He slowly drew his gaze back. "I have been thinking..." His voice was very soft. "Of what happened last year."</p><p>The city lord's expression did not change at all. He did not press the question, because both of them knew that sentence pointed at the same thing. The storm that had changed Riverport's political shape over the past year had not ended with one person's departure.</p><p>Silence fell over the room once more. At last the city lord said, calmly, "First, find the truth." No command. No guess. And no conclusion of any kind.</p><p>Odren nodded gently and picked the letter up from the desk again. Just as he was about to leave, the city lord's voice sounded behind him once more. "Odren."</p><p>He stopped.</p><p>"If it truly is bound up with last year's matter..." The city lord looked at the map of the north, his voice low and calm. "This time, we cannot afford to be one step slow."</p><p>Odren did not turn around. He only answered softly, then pushed the door open and left. The door closed slowly behind him, and the study returned to stillness. The city lord still stood before the map, unmoving for a long time. Outside the window, a cargo ship bound for the north was slowly leaving the dock, its sail swelling in the morning wind, gradually vanishing at the far end of the Elaris River.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-13/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-15/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

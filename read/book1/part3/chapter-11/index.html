@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 11: A Hunter's Eye | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 11: A Hunter's Eye | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-11/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 11: A Hunter's Eye | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 11</div>
+<h1>A Hunter&#x27;s Eye</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-10/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-12/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">After the young man hurried away, the mood in the courtyard sank visibly. The villagers who had been talking quietly among themselves gradually fell silent. Some went on queuing for grain; others looked toward the mountain road beyond the village, worry shadowing their faces.</p><p>Aether did not follow the young man out. His eyes stayed on the steward, who had already sat down again at the table and reopened the register, as though what had just happened were only one of the day's many errands.</p><p>Kaelen stood at the courtyard gate, watching the road the young man had taken. After a while he said quietly, "He didn't take men over there at once."</p><p>Aether nodded. "Mm."</p><p>Kaelen narrowed his eyes a little. "If I were a hunter, I wouldn't either."</p><p>Aether glanced at him in surprise. Kaelen was still looking into the distance. "The pass is too narrow. You can't see what's happening inside it. If there really is a beast herd, a dozen people come running out — and a dozen beasts may be right behind them." He said it calmly, as if it were the most ordinary thing in the world. "Open the gate carelessly, and the whole village is in danger."</p><p>Aether was silent. He had been thinking of the people fleeing for their lives. Kaelen had been thinking of the pass itself.</p><p>Edwin, who had been standing nearby, came slowly over. He looked at the steward, still writing in the register, and said softly, "Did you notice?"</p><p>Aether turned to him. Edwin did not hurry to explain; his eyes were on the register. "When that young man made his report just now, what he said was — people have come over from the pass. Not — the beasts have come."</p><p>Aether started. Edwin went on. "Which means nobody yet knows what has actually happened on the other side of the pass. If you were the one governing this place, you would have to find that out first. Only then could you decide what to do next."</p><p>Kaelen nodded slightly. "A hunter is the same. You see a footprint and you don't draw your bow at once. First you learn whose footprint it is."</p><p>Aether listened quietly to the two of them and suddenly understood. The same event, seen three ways: Kaelen judged it by danger, Edwin judged it by governance, and he himself had thought first of nothing but the people in flight. None of them was wrong. Each had seen only a part of the thing.</p><p>Then the elder brother came slowly over. He looked at the three of them, his face wearing its usual gentle expression. "Would you like to go and see for yourselves?"</p><p>Aether nodded before he could stop himself. The elder brother smiled. "Don't be in a hurry." He looked toward the villagers still being registered. "When the grain here has been given out, we will go together." And with that he turned back and went on helping the younger brothers move the last sacks of grain.</p><p>Aether watched his back and did not press him, because he had suddenly realized that this was how the brothers always were. A new trouble arriving never made them forget the people in front of them; the people in front of them never made them ignore a trouble far away. They simply did the day's work one step at a time, as it ought to be done — and then turned to answer the next person who needed answering.</p><p>Another half hour passed, and the last household's grain was registered. The young brother handed the register back to the middle-aged steward, who checked it carefully, and only when he was sure nothing had been missed did he close it gently. He looked at the elder brother and bowed slightly. "Brother, thank you."</p><p>The elder brother shook his head with a smile. "It is what we are here to do."</p><p>The steward was quiet for a moment, then said softly, "The territorial patrol company has already reached the pass, and the deputy captain is there. If you are willing, I can take you to them."</p><p>The elder brother did not answer at once. He turned to the younger brothers behind him. "Is there anything left here that needs hands?"</p><p>One young brother shook his head. "We can finish what remains."</p><p>A sister nodded as well. "There are two old people whose injured legs still need looking at. We will stay a while longer."</p><p>Only then did the elder brother turn back to the steward. "Good. Then we will trouble you."</p><p>The steward waved a hand lightly. "It is I who should thank you." He gave a few instructions to a guard, then led the party himself toward the other end of the village.</p><p>On the way, Aether noticed that this village was plainly tidier than the last. The houses stood in orderly rows; the roads, though narrow, were kept very clean, and even the drainage ditches were cleared by someone on a regular round.</p><p>"Someone has been looking after this place," Kaelen said quietly.</p><p>Edwin nodded. "And looking after it well."</p><p>Aether was surprised. "But isn't it getting harder here too, like everywhere?"</p><p>Edwin smiled. "Hardship and good governance were never the same thing." He paused, looking at a few plots of land by the road that had been freshly turned. "Govern a place as well as you like — it cannot stop the whole world from going bad together. But govern it badly, and it will go bad all the faster."</p><p>Aether stored the words away in his heart.</p><p>Not far off, several warhorses stood tethered beneath an old oak, and a dozen or so patrol soldiers were gathered in a half-circle, apparently listening to someone's orders. The man at their center was not an elderly officer but a man in his early thirties, his mail coat dusty from the road, the hem of his cloak still flecked with wet mud — plainly just arrived from somewhere else at speed. He was crouched on the ground, studying a rough map drawn in the dirt.</p><p>At the sound of footsteps he raised his head. His gaze fell first on the steward, then on the elder brother, and only last, slowly, on Aether and his companions. There was no hostility in his eyes, but there was a soldier's wariness — as though anyone standing before him would first be weighed and measured.</p><p>Aether felt, suddenly, that this man was a little like Kaelen. Except that Kaelen studied forests, and this man studied a whole territory.</p><p>The deputy captain rose and nodded to the elder brother. "Brother. We meet again."</p><p>The elder brother smiled in return. "It seems your road has been busier than ours."</p><p>The deputy captain gave a wry smile. "Let us hope it is a false alarm." Then he looked down again at the map in the dirt.</p><p>The map was simply drawn: a few mountain roads, two villages, and several places marked in charcoal. One of the patrol soldiers was pointing at one of the marks. "This is where the tracks were found yesterday afternoon."</p><p>"And this morning they had moved a little farther south," another added.</p><p>Aether did not step closer. He stood quietly to one side and listened. The deputy captain considered for a moment, then raised his head. "Have the hunters arrived?"</p><p>A soldier shook his head. "We have sent for them. They are still on the road."</p><p>The deputy captain showed no disappointment. He only nodded. "Then we wait."</p><p>Hearing this, Kaelen glanced at Aether and said under his breath, "He is right."</p><p>Aether was puzzled. Kaelen's eyes were on the map, and his voice stayed low. "Without a hunter, going in there now would be no different from walking into the woods with their eyes shut."</p><p>Just then, the deputy captain finally noticed Kaelen. His gaze rested on him for a moment. "You are a hunter too?"</p><p>Kaelen did not hesitate. He nodded slightly. "I was."</p><p>The deputy captain looked him over, asked nothing further, and simply stepped aside to clear the map. "Then take a look as well."</p><p>Kaelen crouched down. He did not speak at once but studied the marks on the map carefully. After a while he reached out and laid a finger on a valley at the northernmost edge. "If the tracks are real, they won't come this way."</p><p>Every patrol soldier turned to look at him. "Why not?" the deputy captain asked.</p><p>Kaelen picked up a twig and drew a few light lines in the dirt. "Too open here. A herd won't like it." Then he moved the twig to a small path on the western side, one almost nobody had noticed. "If I were them, I would circle around this way. The woods are thicker. Better cover."</p><p>The deputy captain looked down at those few simple lines for a long time without speaking. At last he raised his head slowly, and there was a new seriousness in his expression. "Have you been in these mountains?"</p><p>Kaelen shook his head. "No. But mountains are much the same."</p><p>The deputy captain laughed suddenly — not in scorn, but with the recognition of one tradesman for another. "It seems we have gained an extra pair of eyes today."</p><p>Aether, standing to one side, said nothing. He only watched. For the first time on all their road together, he saw how Kaelen — a man of so few words — changed the moment he spoke of forests and beasts, as though the dangers that others saw had long ago become, in his eyes, a language he knew by heart.</p><p>The deputy captain gave no order at once. He looked down at the map again and was silent for a good while. Then he stood up slowly and faced Kaelen. "Thank you."</p><p>Kaelen was slightly taken aback. The deputy captain pointed at the mountain path that had just been marked anew. "All this time, we were watching the wrong side. If we had deployed as planned, my men would already be heading north." He paused, his gaze returning to that small western path. "Now I know where to stand guard first."</p><p>Then he turned, and his voice became steady and clear. "Third squad — change route to the western woods. Do not pursue. Take the exit and hold it. Second squad — keep guarding the pass. Anyone who comes out is to be identified first. No arrows loosed without my order."</p><p>The soldiers answered at once and ran off in different directions.</p><p>Kaelen stood where he was, watching men who had been about to march north turn aside because of a few words of his, the whole deployment rearranged. For the first time he truly understood: what he had seen was not merely a path a beast herd might take. It was the direction more than twenty men were about to walk.</p><p>The deputy captain came to his side and laid a hand lightly on his shoulder. "Thank you." He looked toward the soldiers already far away, his voice calm. "What you told me just now was not only which path the beasts might take. It was where I ought to lead these men."</p><p>Kaelen was silent. The deputy captain smiled. "If you ever have the chance, go and see the border legions. Real patrol work, on a large scale, is far harder than tracking in the woods — because beasts do not lie." He paused and looked toward the rolling mountains in the distance. "Men do. And messages do. A single wrong judgment may not mean a wasted journey. It may mean dozens of men never come home."</p><p>Kaelen's fingers tightened slowly around the twig in his hand. He did not answer. But the words stayed in his heart, the way the lines on the map had stayed in the dirt.</p><p>Edwin, standing to one side, watched it all with quiet satisfaction in his eyes. He did not interrupt. He only looked once at Aether, and once at Kaelen.</p><p>The orders went down one after another, and the soldiers who had been gathered together scattered quickly: some hurrying westward along the foot of the hills, some leading horses toward a rise of ground elsewhere, a few remaining near the pass to strengthen the rough wooden fence thrown up there. There was no confusion in any of it. Every man knew where he was to go and what he was to do.</p><p>Kaelen watched in silence. It was the first time he had seen more than twenty men move as though they were one man. Nobody shouted. Nobody hurried anyone else. Because the orders were clear, everyone simply began to move.</p><p>The deputy captain stood where he was the whole time and went in no direction himself, yet his eyes followed every squad. Now and then he would call a soldier back to add a word, or have another squad shift its position slightly.</p><p>Kaelen understood then, suddenly. This man was not the fastest runner among them, nor the best tracker. But the whole patrol company was his eyes and his hands.</p><p>Aether, standing beside him, was watching just as silently. He remembered something Harold had once said: true leadership is not one man who can do everything himself — it is knowing where each person best stands. At the time he had not really understood. Only today did he see, for the first time, what the words meant.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-10/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-12/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

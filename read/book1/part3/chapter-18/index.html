@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 18: Draw It Again | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 18: Draw It Again | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-18/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 18: Draw It Again | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 18</div>
+<h1>Draw It Again</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-17/index.html">← Previous</a><a href="../index.html">Part III Contents</a></div>
+<main class="article"><p class="dropcap">Seren listened quietly. Elowen went on. "Today the clerks drew up a list." "My uncle had me look at it with him." "The same man." "Ten years ago he was at the harbor office." "Later he went to the chamber of commerce." "A few years after that, he became the steward of some lord." "Another man." "He used to be responsible for the granary." "Later he was responsible for registrations." "And another man..." She stopped suddenly and frowned slightly. "I'm starting to wonder." "How much of this city is tied together, in the end?"</p><p>She was silent a while, then smiled wryly. "And the most frightening part isn't even that." "It's that my uncle did not say a single word."</p><p>Seren blinked. "Not one word?"</p><p>"No." Elowen imitated Odren from that afternoon, tapping the table lightly. "Keep searching." "Only three words." "And then everyone in the study began turning files again." She could not help hugging her knees. "Seren." "I've realized." "My uncle is not looking for a villain." "He is looking for..." She thought for a long time before she found a word. "A pattern."</p><p>"A pattern?"</p><p>"Yes." "He says." "People lie." "Files can be altered, too." "But." "A person cannot go ten-odd years without leaving traces." "As long as you keep searching." "You will always find the things that keep appearing."</p><p>She drank another sip of tea, and her voice suddenly sank. "Today." "My uncle said one more thing." "He said." "A wrong decision." "May not destroy a city at once." "What is truly dangerous is." "When the wrong begins to become a habit." "When everyone has come to take it for granted." "By then it is very hard to turn back."</p><p>She slowly lowered her head, looking at the surface of the tea trembling gently in her cup. "When I heard that sentence." "I suddenly thought of that lady." "Perhaps." "At the beginning." "She did not mean to harm Riverport either." "Perhaps she only felt." "'This once doesn't matter.'" "'The next time doesn't matter either.'" "And later." "Everything." "Had become a matter of course."</p><p>The courtyard fell silent at once. Seren did not answer immediately. Because today, at the Order, she too had heard a sentence very much like it. The old man, putting the ancient scriptures in order, had said gently, "A person does not drift away from the Creator in a single day. It happens in the times when, again and again, one feels 'it doesn't matter.'"</p><p>Seren raised her head gently and looked at Elowen. She suddenly felt that what her uncle was investigating was a city, while what the old man had spoken of today was a person's heart. And yet, for some reason, the two sayings were so alike.</p><p>Elowen held her teacup and did not speak for a long time. The evening wind passed softly through the courtyard, and the leaves made a faint rustling sound. After a long while she smiled slightly. "I used to think governing a city was just a matter of being cleverer." "Now I find." "You have to remember the names of so many people."</p><p>Seren could not help laughing. "Did you memorize names again today?"</p><p>"Not only names." Elowen rubbed her forehead helplessly. "Today my uncle had all the appointments of officials in Riverport for the last ten-odd years brought out." "I thought we would only look at them." "Instead he had me put in order where every one of them went afterward."</p><p>Seren blinked. "Why only search from that time on?"</p><p>Elowen answered, "My uncle said." "To find a person's influence, you start from when she began to have influence." "What came earlier does not belong to her."</p><p>"And then?"</p><p>"Then I worked a whole afternoon putting them in order." Elowen shook her head with a wry smile. "When I had finished, I found I had understood nothing at all." "But my uncle looked through it once." "And circled three of the men." "He said." "Keep searching into them."</p><p>Seren asked curiously, "Why?"</p><p>"I asked that too." Elowen imitated Odren's calm tone. "'Because they appear too often.'" She set down her teacup. "I still didn't understand at the time." "So my uncle had me bring over several other files." "The harbor office." "The granary." "The chamber of commerce." "The tax registrations." "And the city defense supplies." "And in the end..." She counted on her fingers, one by one. "Those three men." "Had appeared in nearly all of them."</p><p>Seren listened quietly.</p><p>"Some of them never held high office." "Some were only deputies." "But the strange thing is." "Every time something happened." "Every time an important decision was made." "They were nearby."</p><p>Elowen frowned slightly. "My uncle said." "'The people who truly shape a city do not necessarily stand in the highest place.'" "'Some people stand behind others their whole lives.'" "'But every hand that reaches out is theirs.'"</p><p>The courtyard fell silent again. Seren lowered her head gently. She suddenly remembered that afternoon at the Order, where the white-haired old man was mending an ancient book that had come apart. Threading his fine linen cord, the old man had said with a smile, "Child." "When a tree falls." "Many people see it." "But." "When the roots begin to rot." "Almost no one notices."</p><p>At the time, Seren had only listened quietly. Now she suddenly felt that what the old man had said and what Odren had said were the same thing. Only one spoke of a tree, and the other of a city.</p><p>Elowen suddenly looked at her. "Why are you drifting off again?"</p><p>Seren smiled. "The old man said something today, too." "He said." "'A tree does not die in a day.'" "'And a person is not lost in a day.'" "'It all begins little by little.'"</p><p>Elowen froze for a moment. She slowly repeated it. "Little by little..." She looked down at the register in her hands and suddenly smiled wryly. "I have been wondering lately whether that lady was the same." "She can't have wanted, from the very beginning, to do things against Riverport." "Was it just for some reason? Or..." "Was it..." "Only once, feeling it didn't matter." "Then once more." "And later still." "Until she herself had forgotten when she began to change."</p><p>Seren did not answer, because she did not know the answer.</p><p>Just then, the courtyard gate sounded softly. Kael pushed the door open and came in. He had just returned from the Order, a little dust still on his clothes and a faint smell of herbs at his cuffs. Seeing the two girls still sitting and talking under the colonnade, he only nodded slightly. "Not asleep yet?"</p><p>"No." Elowen answered with a smile.</p><p>Kael looked up at the night sky. "Don't stay up too late." With that, he said no more. He walked straight to his own room, his steps as quiet as always. Only when the door had closed gently did Elowen look in that direction and laugh despite herself. "Did he know long ago that I come to find you every night?"</p><p>Seren looked back as well and smiled softly. "He has always known." "That is why he always leaves this place to us."</p><p>Elowen held her teacup, the corners of her mouth slowly lifting. "He speaks so little." "But sometimes he is more thoughtful than many people who speak a great deal."</p><p>Seren nodded gently. She did not explain, because she knew Kael had always been such a person. He did not ask too much. He did not disturb others. He did not make a show of anything. He only stood quietly where he was needed.</p><p>The courtyard settled back into quiet. The evening wind passed softly along the colonnade. In the distance, the light in the study still had not gone out; Odren was still bent over that thick pile of files. And under the colonnade, the two young girls were still talking softly. Elowen held her teacup and blew gently at the steam rising from its surface. After a moment of silence she suddenly raised her head. "Seren."</p><p>"Yes?"</p><p>"I made a mistake today."</p><p>Seren looked at her. Elowen sighed gently. "My uncle had me sort the files of officials' transfers for the last ten-odd years." "When I had finished, I took them to him happily." "I thought I had finally been of some help." At this she could not help smiling wryly. "But my uncle only turned a few pages." "And set them all down."</p><p>"Did he say anything?"</p><p>"He said." Elowen imitated Odren's calm tone. "'You have sorted time.'" "'What I need to see is relations.'"</p><p>Seren was puzzled. "Relations?"</p><p>"Yes." Elowen nodded. "I only understood it slowly, afterward." She picked up a twig and drew a few circles gently in the dirt. "Take this man." She drew a circle. "He was responsible for the harbor." She drew another circle. "Later he was transferred to the granary." She drew a third. "Later still, he went to the tax office." She drew lines between the circles. "I always thought these were three ordinary transfers." "But my uncle asked me." "'Who took his place?'" "'When he was transferred away, who went into that position?'" "'That year, who else moved at the same time?'"</p><p>Elowen raised her head. "Only then did I discover." "Nothing happens by itself." She looked down at the lines she had drawn. "When one person moves." "Several others move with him." "Like weaving cloth." "Pull one thread." "And the whole cloth changes with it."</p><p>Seren watched the pattern on the ground quietly. She had not fully understood, but she felt that those interlaced lines really did look like a net. Elowen smiled slightly. "Later my uncle erased my whole drawing." "And drew it again himself." As she spoke, she began drawing on the ground once more. This time she did not arrange them by year. She put the same person's name together, and joined everyone connected with him. Without her noticing, the lines on the ground grew more and more, until at last they looked like a spider's web.</p><p>Seren's eyes widened gently. "It's... this complicated?"</p><p>Elowen nodded with a wry smile. "My uncle said." "'To govern a city, you cannot only look at events.'" "'You must look at the people behind the events.'" "'And you cannot only look at one person.'" "'You must look at the relations between people.'" She set the twig down gently and looked at the drawing she had made again. "He said." "'Once the relations are found rightly.'" "'Many things that seem to have nothing to do with each other will join themselves together.'"</p><p>Seren said nothing. She suddenly remembered that afternoon, in the Order's back courtyard, where the old man was pruning a grapevine that had grown for many years. Cutting away the dead branches, the old man had said with a smile, "When a branch grows wild." "Sometimes it is not because it grew wrong." "It is because it has grown farther and farther from the trunk." At the time, Seren had only stood quietly beside him. Now she suddenly felt that what Odren was searching for today was the connection between people, while what the old man was pruning was the connection between the branch and the trunk. One was searching for why a city slowly strays. The other was telling her why a person's life slowly strays.</p><p>She said softly, "The old man said something today, too."</p><p>Elowen raised her head. "What did he say?"</p><p>Seren thought for a moment and said, gently, "He said." "'If a branch keeps leaving the trunk.'" "'What it bears in the end will not be good fruit.'"</p><p>Elowen listened quietly. She looked down at the interlaced drawing on the ground and suddenly said, softly, "My uncle said one last thing today, too."</p><p>Seren looked at her. Elowen's voice was very soft. "He said." "'I am not looking for a villain.'" "'I am looking for when this city began to stray.'"</p><p>The courtyard fell silent once more. The evening wind passed, stirring the fine lines in the dirt and scattering the drawing that had only just been made. Elowen looked down at the traces the wind had wiped away and suddenly smiled softly. "It's all right." "A drawing on the ground, scattered, can be drawn again." She raised her head and looked toward the study, its lamp still burning. Her voice was soft as if she were speaking to herself. "But if a city has gone astray..." "Can it be drawn again?"</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-17/index.html">← Previous</a><a href="../index.html">Part III Contents</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

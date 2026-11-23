@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 17: What Is the Creator? | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 17: What Is the Creator? | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-17/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 17: What Is the Creator? | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 17</div>
+<h1>What Is the Creator?</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-16/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-18/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Seren had indeed come back. She was sitting under the back courtyard colonnade, sorting the herbs in a wooden basket by the last light of evening. Hearing footsteps, she raised her head, and a smile came to her face at once. "You're back?"</p><p>Elowen answered with a soft sound and sat down beside her, leaning against the pillar as if all the strength had gone out of her. Seren could not help laughing. "Another hard day?"</p><p>Elowen closed her eyes and let out a long sigh. "I am certain my uncle is doing it on purpose."</p><p>"Hmm?"</p><p>"He must think I have had too little to do lately."</p><p>Seren's smile deepened. "What did you learn today?"</p><p>"Everything." Elowen counted on her fingers. "This morning I went to the warehouse with Hobbes." "Then I came back and read accounts." "In the afternoon I listened to my uncle going through those files." "And tonight I still have tomorrow's dinner list to look at." At the end she hugged her own knees. "I dream of ledgers now."</p><p>Seren finally laughed aloud. "Doesn't Hobbes always praise how quickly you learn?"</p><p>"That is him comforting me." Elowen pulled a face. "I used to think the city lord's wife must live in great splendor." "Now I find she does nothing all day but one task after another." She paused, and her voice slowly sank. "And..." "Today my uncle had me sit in on the investigation."</p><p>Seren watched her quietly and did not interrupt.</p><p>"I used to think that lady had simply done some things wrong." "Only today did I learn..." She was silent a long time, then asked, softly, "The seat she once sat in — it can touch that many people."</p><p>"Seren." "If one day it is me..." "Can I really do it?"</p><p>The courtyard fell quiet. The evening wind moved softly through the treetops. Seren did not answer at once. She only reached out and gently took Elowen's hand. "I don't know." She smiled. "But." "You worry every day that you will not do it well." "I think that is far better than those who never worry at all."</p><p>Elowen looked at her and could not help laughing. "You have grown better and better at comforting people lately."</p><p>Seren herself was startled for a moment. "Have I?"</p><p>"You have." Elowen nodded earnestly. "Before, you only smiled." "Now you can talk, too."</p><p>They laughed together, and the sound echoed gently in the quiet courtyard. After a while, Elowen noticed the herbs and the empty baskets set beside them. "You went to the Order again today?"</p><p>Seren nodded. "Yes." "Nearly every day, lately." "In the morning I help sort the medicinal herbs." "In the afternoon I sit and talk with some of the old people." "Today I went with one of the sisters to the south of the city, to visit an old man who has been ill a long time." She said all this calmly, as if speaking of the most ordinary thing.</p><p>Elowen suddenly smiled toward the courtyard gate. "And Kael?"</p><p>Seren blinked. "He went too, of course."</p><p>"Is he waiting for you outside?"</p><p>"No." Seren could not help laughing. "After a while the people at the Order saw him standing there every day, so they set him to carrying things." "Today he carried firewood." "Yesterday, grain." "The day before, he helped mend the roof."</p><p>Elowen finally laughed aloud. "So..." "He is not a bounty hunter anymore?"</p><p>Seren nodded with complete seriousness. "A few more days, I think." "And everyone will believe he belongs to the Order." "One of these days someone will bring him a brother's robe."</p><p>They both burst out laughing again, unable to stop.</p><p>Just as the laughter was fading, Seren lowered her head and laid the last bunch of herbs gently in the basket. She looked at the leaves with their faint fragrance, and her voice was very soft. "Actually..." "I don't know why, either."</p><p>Elowen turned her head. "What?"</p><p>"It's just..." Seren searched a long time, as if looking for the right word. "Every time I go to the Order." "There is a kind of peace in my heart." "As if..." "Someone has been leading me forward the whole time." "But—" She shook her head gently. "I still don't know what it is."</p><p>Elowen listened quietly and said nothing. She did not know what the peace Seren spoke of was. But she knew that lately, whenever her own heart was at its heaviest, she would find herself coming here, to Seren's side, without thinking. As if sitting a while would lighten the weight she carried.</p><p>Elowen looked at her. "Did something happen again today?"</p><p>Seren nodded gently. "Yes." "Today at the Order I talked with an old brother, and he said some things I didn't understand."</p><p>Elowen smiled. "What did he say?"</p><p>Seren thought a while. "He said..." "Do not keep thinking of answering." "Know the One who answers you." She paused, and smiled a little sheepishly. "I didn't fully understand it, to be honest." "So I asked him." "The one who answers me... who is he?"</p><p>Elowen listened quietly.</p><p>"He said." "The Creator." "Then I asked again." "Who is the Creator?" "He said." "You will come to know Him, slowly, in time."</p><p>Seren finished and lowered her head gently. "But..." "Elowen." "What is the Creator?"</p><p>The courtyard fell silent at once. Elowen was taken aback. This question — she had never truly thought about it. She had grown up in the Order of the Sacred Lamp. The sisters had taught her to pray, taught her the scriptures, taught her the rites. The name "the Creator" — she had heard it more times than she could count. But today, when Seren asked it of her so earnestly, she suddenly found that she knew, and yet did not know. She was silent a while, then said, gently, "The teachers at the Order told us." "The Creator made heaven and earth." "He made the seas." "He made every one of us." "He is the source of all life."</p><p>Seren nodded earnestly, like a child listening to a story. "And then?"</p><p>Elowen thought. "The teachers said." "A person lives." "In order to know Him." "And to answer Him." "But..." She smiled herself. "Those are all things the teachers told me." "I have always remembered them." "But..." She looked up at the night sky, and her voice suddenly grew very soft. "I don't know how to explain it." "Because..." "It is as if I have never truly known Him."</p><p>When she had said it, even she was startled. It was the first time she had ever spoken those words aloud.</p><p>Seren was not disappointed. She only nodded gently. "So." "You don't know either."</p><p>Elowen laughed. "It isn't that I don't know." "It's..." She searched for the words. "I know these words." "But." "It is as if I don't know what the Creator these words speak of is really like."</p><p>They fell silent together. The evening wind passed through the courtyard, and neither went on speaking. Just then, Seren spoke softly again. "But." "Every time I go to the Order." "There is a strange feeling in my heart." "As if..." "I want more and more to know Him."</p><p>Elowen turned and looked at her. She did not answer. She only smiled slightly. Because she suddenly felt that perhaps the Creator had brought Seren to the Order not so that she would learn more things, but so that she would come to know the One who had been leading her all along. And she herself — perhaps she, too, should begin again to know Him.</p><p>* * *</p><p>The next morning, before the mist had scattered, Seren picked up the herbs she had sorted the day before and left the residence with Kael. Such days had already gone on for quite a while. The guards at the gate knew them well. Seeing the two of them from far off, they waved with a smile. "Off to the Order again today?"</p><p>Seren nodded with a smile. "Yes."</p><p>The guard looked at Kael and could not resist teasing him. "Keep this up and you'll truly become one of the Order."</p><p>Kael did not break his stride. He only answered flatly, "Just helping."</p><p>The guard laughed aloud. "That's not what the old ones at the Order say." "Only yesterday they said that if they were truly short of hands, they'd keep you."</p><p>Seren could not help laughing. On the way she had heard such words many times. And Kael had gone from being ill at ease at first to not bothering to explain at all. After all, once they reached the Order each day, the heavier work always landed on him: carrying grain, splitting firewood, mending the fence, moving old books — even a broken wooden door had somehow become his affair. Once, an old brother patted his shoulder and said with a smile, "Child." "It doesn't matter that you can't pray." "Your hands are more willing to serve others than many people's."</p><p>Kael had been silent for a long while then. At last he said only one sentence. "I'm just a bit stronger than most."</p><p>The old man shook his head with a smile, but explained no further.</p><p>The Order was as quiet as always. In the courtyard, people had already begun dividing the grain to be sent to the south of the city that day. Several sisters were sorting medicinal herbs. Seeing Seren come in, they all nodded to her with smiles. "Seren." "Can you go with Sister Ailin today to visit some of the old people?"</p><p>"Of course I can." She set down the basket in her hands and agreed with a smile.</p><p>Just then, in a corner, a white-haired old man slowly set down the book in his hands. He looked at Seren, a gentle smile on his face. "Child." "When you are done, come and help me put these old books in order."</p><p>"All right."</p><p>Near noon, the last old book had been set back on its wooden shelf. The old man wiped the dust gently from his hands and gazed at the shelves a while, lost in thought. "It has been many years since any young person was willing to put these books in order."</p><p>Seren looked curiously at the yellowed pages. "Are these the Order's scriptures too?"</p><p>The old man nodded with a smile. "Some of them are." "Some are older than the Order itself."</p><p>Seren blinked. "Older than the Order?"</p><p>The old man gently drew out one of them. Its cover was worn until the name could no longer be seen. He opened the first page slowly. "Do you know?" "The one who truly began all of this was not the Order." "Nor was it us." His hand rested gently on the first page. "It was the Creator."</p><p>Seren listened quietly. The old man did not go on. He only closed the book gently. "These things we will speak of slowly, later." "If I told you too much now, you couldn't remember it." He smiled. "But there is one thing you can remember first."</p><p>Seren nodded earnestly. The old man looked out of the window, his voice very soft. "Do not stop at a peace, just because you love it." "Go and know the One who gives the peace."</p><p>Seren froze at once. This sentence — how alike it was to what the old brother had said yesterday. She could not help asking, "What is the Creator?"</p><p>The old man did not answer at once. Instead he asked her, gently, "Why do you want to know?"</p><p>Seren lowered her head and was silent a long time. "Because..." "I feel." "He wants me to know Him." "But." "I don't know how to know Him."</p><p>The old man watched her quietly, a trace of unspoken gladness in his eyes. "Then keep coming." "Knowing a person is not the work of one day." "Knowing the Creator is the same." "Don't be in a hurry." "He has more patience than you."</p><p>* * *</p><p>The sun was sinking slowly. When Seren returned to Odren's residence, the courtyard lamps were already lit. She had only just set down her wooden basket when she heard familiar footsteps. Elowen came from the other end of the colonnade carrying a thick register, and before she had even drawn near she let out a long sigh. Seren laughed. "Tired again today?"</p><p>Elowen nodded helplessly. "My uncle had me read files all afternoon." "My head is full of names now."</p><p>She sat down under the colonnade, set the register aside, and leaned her whole body against the pillar, saying nothing for a long while. Seren poured a cup of hot tea and handed it to her. Neither of them spoke. This kind of quiet — at some point no one could say when — had become the most natural way they spent time together. Elowen held the hot tea, drank a small sip, and let out a long breath. "Now I finally know why my uncle sleeps so late every night."</p><p>Seren looked at her with a smile. "What did you find today?"</p><p>Elowen shook her head. "It isn't finding." "It's that the more I search, the more tangled it gets." She set the teacup on her knees and looked at the trees in the courtyard. "I used to think a matter was just a matter." "Today I learned." "Behind one matter, there are ten more tied to it."</p><p>Seren listened quietly.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-16/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-18/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

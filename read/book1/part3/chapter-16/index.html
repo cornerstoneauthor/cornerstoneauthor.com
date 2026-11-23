@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 16: Someone Took It Away | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 16: Someone Took It Away | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-16/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 16: Someone Took It Away | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 16</div>
+<h1>Someone Took It Away</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-15/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-17/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Odren opened the first page gently. For a time the room was so quiet that only the sound of turning pages could be heard. The first page held only the record of that week's routine meeting: harbor cargo figures, granary reserves, city defense patrols, applications from the chamber of commerce. He did not linger. He turned on. The archive clerk stood to one side and did not leave. Many of these files had been stored for years, and if there were marks no one could read, only men like him could explain them.</p><p>A few more pages, and Odren's movements slowed. The edge of one page had been marked with a line of ink drawn very fine. It did not look like the archives' own work. It looked more like a mark the administrative clerk of those years had left for his own convenience, to find the place again. Odren reached out and ran a finger over the faded trace of ink. "Who left this?"</p><p>The clerk bent down and looked. "It should be the administrative clerk of that time." "He was transferred to the tax office afterward."</p><p>Odren nodded, and his eyes returned to the page. The meeting's contents were not complicated; they recorded only a few matters to be approved the following week. But one of them stopped his gaze.</p><p>An application for special passage on the northeast trade road. The stated reason was a single short sentence: to escort certain persons out of the city.</p><p>Odren read on. Approved. The person responsible: the former city lord's wife.</p><p>His finger rested on that name. He said nothing. He turned to the next page. What followed held no further record of the matter at all, as if it had been the most ordinary administrative approval. Yet Odren folded that page down gently. "Have this item copied out separately."</p><p>The clerk nodded. "Yes, sir."</p><p>Odren turned to the next meeting record. He knew that what he truly needed to find would not appear only once. If this was a net, then this was only its first thread.</p><p>He folded the page down and did not turn further. His gaze still rested on those lines of writing. The archive clerk standing beside him said softly, "Sir, shall I have all the meeting records connected with this week brought out as well?"</p><p>Odren did not answer. Only after a moment did he ask, slowly, "Who else attended the meetings that week?"</p><p>The clerk took the record and turned with practiced hands to its first page, his eyes moving quickly over the list of those present. "The city lord." "That lady." "The harbor master." "The tax official." "Two representatives of the chamber of commerce." "And the administrative clerk who kept the record at the time."</p><p>Odren nodded gently. None of these people was in any way remarkable. At least, from the list of a meeting, everything conformed to the practice of the time. What truly held his attention was not the meeting itself. It was the timing. He turned back to that page. The date of the special passage application stood only three days before the former city lord's wife left Riverport. Too close. Too close to be an ordinary administrative approval.</p><p>Odren raised his head. "Is that administrative clerk still at the city lord's residence?"</p><p>The clerk thought for a moment. "No." "Two years ago he was transferred to the tax office, to put the old tax registers in order."</p><p>"Can he still be found?"</p><p>"He can." "He is still in post."</p><p>Odren nodded, then looked at Matthew. "Go to the tax office." "Ask him to come." "Do not mention an investigation." "Say only that I wish to check an old file."</p><p>"Yes." Matthew turned and left at once.</p><p>Odren did not wait. He set the meeting record gently to one side. "The next one."</p><p>The clerk immediately took another file from the wooden box. "The harbor office. The departure registrations of the same period."</p><p>Odren took the file. He did not open the first page. He said directly, "Find the same day."</p><p>The clerk turned the pages with practiced hands and stopped very soon. "Sir, here it is."</p><p>Odren looked down. It was a harbor entry and departure register: the ship's name, the kind of goods, the dock where it lay — everything as ordinary as could be. Only the last column held one short added note: Carried out by resolution of the administrative council.</p><p>Odren's gaze stopped. "Only this one sentence?"</p><p>The clerk checked carefully once more, then nodded. "By regulation, a special release of this kind must have the formal approval document attached." "It is not here."</p><p>Odren said nothing. His finger rested lightly on that line of faded ink. The study fell quiet again. After a long while he said, slowly, "It is not that there never was one." "Someone took it away."</p><p>Odren closed the meeting record slowly. The study returned to quiet. He did not open the next file. He only set the record with its missing approval document aside, by itself. "Go on searching." he said calmly. "Every matter that was ever handled in the former city lord's wife's name — put them all in order again."</p><p>The clerk bowed his head in assent. Soon several scribes were sorting the files into new classes and registering them one by one. Matthew picked up the freshly drawn list and hurried out of the study. The door closed slowly. The candlelight still burned. But after that night, the city lord's residence — and Odren's own — grew very busy.</p><p>In the days that followed, from the harbor office, the chamber of commerce, the tax office, the warehousing office, and the archives of the city lord's residence, batch after batch of files sealed in dust for years were carried into Odren's study. The archive clerks requisitioned them, the scribes copied them, Matthew ran between the departments, and Hobbes quietly coordinated it all, so that the investigation went forward in good order throughout. Names long forgotten appeared once again in the records of different years and different departments. Some appeared only once. Others appeared again and again. Between them there seemed to be no connection at all, and yet they were faintly tied into one invisible great net.</p><p>Odren spent nearly every day in his study until deep into the night. Apart from the city lord and the few people at his side, no one knew what he had found. And all the while, Riverport went on turning at its own pace. Ships came into the harbor every day. Caravans passed in and out of the gates without ceasing. The Order served its porridge and relieved the poor as always, and the streets were as full of people coming and going as ever. For most people, these were only the most ordinary of days. No one realized that an investigation that could shape the whole future of Riverport was quietly unfolding.</p><p>Compared with the growing heaviness of the study, the rest of Odren's residence kept its usual order. Every morning, when the sun had only just crossed the rooftops, the household began to stir: smoke rose from the kitchen, servants swept the courtyards, the coachman checked the carriage, and the stewards came one after another to the front hall to report the day's business. And Elowen had long since grown used to such a life.</p><p>"Miss." Hobbes closed the register in his hand gently. "The warehouse first, today." "This afternoon two representatives of the chamber of commerce will call, and later there is the dinner to prepare." "Also, the Order will send someone today to collect this batch of medicinal stores for the winter."</p><p>Elowen nodded gently and noted the day's arrangements down one by one. Before she came to Riverport, she had never imagined that one household could hold so many things needing to be dealt with every day: grain, medicines, cloth, the assignment of servants, the lists of guests, the seating at table — even where a bunch of flowers should stand needed someone to decide. Hobbes did not decide for her because she was young. More often, he only stood to one side, watching quietly, offering a reminder now and then, or a question: "If it were you, how would you arrange it?" At first, Elowen always hesitated. Now she could already try to give an answer of her own. She still made mistakes, but she was no longer at a loss, as she had been when she first came to the household.</p><p>In the afternoon, as she crossed the colonnade carrying the guest list she had put in order, the study door happened to open. Matthew came out quickly, a thick stack of files in his arms, weariness plain on his face. The two of them exchanged a smile.</p><p>"So many again today?" Elowen asked softly.</p><p>Matthew nodded with a wry smile. "More than yesterday." Then he lowered his voice. "The master has not eaten dinner on time for two days."</p><p>Elowen looked instinctively toward the study door, still standing open. The desk was heaped with files. Several clerks were still quietly sorting list after list. Odren sat there and did not raise his head, as if the whole world had narrowed to those yellowed pages before him. Hobbes came slowly over and patted her shoulder gently. "Miss." "Go in."</p><p>Elowen started slightly. "Me?"</p><p>The old man smiled. "The master asks you to listen as well."</p><p>She drew a gentle breath, gathered her register in her arms, and walked into the study. That whole afternoon, she hardly spoke. She only sat quietly to one side, listening to the clerks report, listening to the old records of the harbor office, listening to the names of more than ten years ago. At first she only found it complicated. Later she began to notice that the same few names kept appearing in the files of different departments. One man had governed the harbor; a few years later, he appeared at the chamber of commerce. Another had been responsible for the granary; later, he had become the agent of some lord. Those names were like an invisible net, spreading little by little over all of Riverport. For the first time, she understood: what her uncle was investigating was not a person. It was an age.</p><p>Dusk came on gradually. Leaving the study, Elowen did not speak for a long time. She stood in the courtyard and looked at the residence, its lamps now lit, while the names she had heard that afternoon kept rising in her mind: the harbor, the chamber of commerce, the granaries, the lords, the Order. So a person seated beside the city lord could reach a hand into that many places in a city. She had known before that she had come to Riverport to be tested, and that Odren was teaching her many things. But only today did she truly understand, for the first time, what place it was that Odren hoped she would one day enter. Not a larger residence. Not merely a position at the city lord's side. But the very place where the power and the responsibility of all Riverport met. That lady had once sat there. The words she had spoken, the names she had signed, the people she had seen, even the things she had not stopped when she kept silent — all of them remained in this city, years afterward.</p><p>Elowen's chest suddenly felt tight. If one day she truly walked into the city lord's residence and stood where that lady had once stood — would she also fail to see the people around her clearly? Would her name also be borrowed by others, without her knowing? Or would there come a day when she knew full well that something was wrong, yet chose, for fear of losing something, not to stop it? She did not know. And the less she knew, the heavier the weight on her heart grew. She stood in the courtyard a while. Then, as if she had finally decided, she turned and walked toward the back courtyard. By now, Seren should have come back.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-15/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-17/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
