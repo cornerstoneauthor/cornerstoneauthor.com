@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 20: Facts, Not Conclusions | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 20: Facts, Not Conclusions | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-20/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 20: Facts, Not Conclusions | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 20</div>
+<h1>Facts, Not Conclusions</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-19/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-21/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Afternoon sunlight fell through the window onto the broad oak desk in the study, where the surface lay covered with files — harbor tax registers, warehouse records, ledgers of the trade routes, and a map of Riverport already dense with markings. Odren sat at the desk, his quill slowing until it stopped, and for a long time he gazed at a name that had been circled on the map without setting pen to paper again.</p><p>Hobbes entered the study softly, his steps as light as ever. "My lord."</p><p>Odren did not look up. "What is it?"</p><p>"The city lord has come."</p><p>The quill stopped at last. Odren set it down gently, with no trace of fluster; he only arranged the files on the desk in order, one by one, and then rose and straightened his robe. Beside him, Elowen, who had been helping to sort the files, stood up straight at once as well.</p><p>Odren glanced at her. "Stay."</p><p>Elowen faltered slightly. "But…"</p><p>"You will meet him sooner or later. Today is as good a day as any."</p><p>Elowen drew a quiet breath. "Yes." She moved to one side of the study and did her best to look composed.</p><p>Already the familiar, steady tread could be heard outside the door. Hobbes went himself and slowly opened it, and a figure walked in. There was no splendid cloak and no crowd of attendants — only a single attendant who followed him through the doorway and stopped there. The man was in his forties, tall and upright, his deep blue robe still carrying a trace of the dust of the road and the hem of his cloak flecked with fine grit; plainly he had come straight from an inspection tour without pausing anywhere along the way.</p><p>Odren stepped forward, laid a hand lightly over his breast, and bowed slightly. "Lord Lucian." Hobbes bowed at the same moment, and Elowen hastily lowered her head as well.</p><p>Lucian inclined his head in return. "You have worked hard, Odren."</p><p>When the courtesies were done, Odren said calmly, "Please," and the two men walked toward the desk together. Neither walked ahead of the other, yet there was no overstepping either; the understanding formed naturally over many years showed itself quietly in every movement they made.</p><p>Lucian sat down but did not speak at once. His gaze moved first across the open files on the desk, then over the dense markings on the map, and came to rest at last on the weariness in Odren's face. After a moment of silence he said gently, "Up late again last night?"</p><p>Odren's expression remained calm. "It was all right."</p><p>Hobbes added softly from the side, "My lord slept six hours last night."</p><p>Lucian raised his eyes to Odren, a hint of helplessness in them. "Three hours, and you call that rest?"</p><p>Odren nodded earnestly. "It is enough."</p><p>Lucian smiled faintly. "It seems our understanding of 'enough' is the same as it was ten years ago." Standing to one side, Hobbes allowed himself the faintest smile as well.</p><p>Elowen, however, was a little dazed. It was the first time she had ever seen her uncle speak with anyone in this way — still respectful, still restrained, and yet the trust built up over years of working side by side made the whole room feel easier, as though a weight none of them had named had quietly been set down.</p><p>Lucian did not pursue the subject. His gaze returned to the files on the desk, and his expression grew serious again. "Tell me, then. How far has the investigation come?"</p><p>Odren nodded slightly and slowly pushed the topmost file across the desk to Lucian. "Over the past ten years, at least seven important posts in Riverport have passed through a number of abnormal transfers. Taken one by one, every one of them followed procedure. Taken together, they are not normal."</p><p>Lucian did not hurry to open it. He only lifted his head and looked quietly at Odren. "Your judgment."</p><p>Odren was silent for a moment, then said slowly, "It can now be established. It was no coincidence. Someone spent many years slowly weaving a net into Riverport."</p><p>The study fell quiet all at once, though the bells of the harbor could still be heard through the window. Lucian did not answer immediately. He reached out and opened the first file, and in the room there was nothing but the soft sound of pages turning.</p><p>Standing to one side, Elowen watched the scene before her, and it came to her suddenly that true governance was nothing like what she had imagined it to be — it was not full of argument and command. One man was responsible for seeking out the truth, and the other was responsible for making the decision; they respected each other, and each man kept strictly to his own duty. Only at that moment did she truly understand for the first time why her uncle had been willing to follow this city lord, younger than himself, for ten full years.</p><p>The room had settled into quiet again. The files on the desk were closed once more, and Odren set the last document gently aside. Lucian lifted his tea, which had already gone somewhat cold, and took a shallow sip. "The investigation has come far enough."</p><p>Odren nodded slightly. "At the least, we know what was missed ten years ago."</p><p>Lucian did not answer. After a moment of silence he set a document case on the desk and slowly opened it. Inside there was only a single letter; the wax seal on the envelope had already been broken, and the edges of the paper had curled slightly from being read over and over. He pushed the letter across to Odren. "There is one more matter today."</p><p>Odren saw the crest on the envelope, and his gaze paused for an instant. "When did it arrive?"</p><p>"Three days ago."</p><p>"Verified?"</p><p>"Verified."</p><p>Odren asked no more, and unfolded the letter. In the room there was only the soft sound of paper. Elowen stood quietly to one side; she knew that what was now being spoken of had already gone far beyond the world she had known during her time at the Order.</p><p>After a long while, Odren slowly set the letter down. "So…" he said in a low voice. "How did Whitestone come to know?"</p><p>Lucian shook his head gently. "It may be nothing more than chance," he said calmly. "At present there are three people at the Gray Rock Ridge, traveling with the Order to investigate the beast calamity. They come from Whitestone."</p><p>Elowen started slightly. Three people. The Order. Whitestone. She thought at once of the three who had come to the Order some days before — the steady, taciturn elder; the young hunter who had kept watch on everything around them all along the road; and the youth who was forever thinking earnestly and asking question after question. The three descriptions rose in her mind almost at the same time, and although she had not had much contact with them, she understood at once that these were the ones the city lord meant. So they had so direct a connection to the authorities of Whitestone after all…</p><p>Odren only nodded slightly. "It seems they are very much on their guard."</p><p>"Yes," Lucian said calmly. "So this letter cannot have come merely on account of a report. Whitestone has already confirmed it in their own way."</p><p>Odren looked at the letter once more. Its contents were short. There was no analysis in it, no speculation, and not even a request that Riverport take any action of any kind. There were only two things: abnormal military activity had been discovered at the Gray Rock Ridge, and Whitestone had already begun to set its armaments in order. Beyond that, there was nothing.</p><p>Odren folded the letter again. "They wrote no more than that."</p><p>Lucian said slowly, "They are telling us that Whitestone has already begun to prepare."</p><p>Odren nodded gently. He understood, of course. Truly important intelligence is never written into a letter; what truly mattered was that Whitestone had been willing to send this letter at all, for that meant they had already completed their own judgment.</p><p>The room was quiet for a moment. Then Lucian said slowly, "Write back to them."</p><p>Odren raised his head. "Saying what?"</p><p>"Tell them," Lucian said, his tone calm, "that Riverport has received it. And thank them."</p><p>A very faint smile appeared on Odren's face. "I understand." He knew that this reply would not be a long one either; when Whitestone received it, they would naturally know that Riverport had understood what they truly meant to convey. Some things do not need to be written down.</p><p>Lucian did not continue the subject. His gaze came at last to Elowen, who had been standing quietly to one side all this while — the first time today that he had truly turned his attention to her. "Since you moved into the residence, have you settled in?"</p><p>Elowen was visibly taken aback. She had not expected the city lord's first question to her to be this one, but precisely because of it she realized at once that the city lord was not unfamiliar with her circumstances. She quickly made her courtesy. "My lord, at first I was not quite used to it, but Hobbes and everyone here have taken great care of me, and I have settled in now."</p><p>Lucian nodded gently. "That is good." After a pause, he asked again, "And all that you are being asked to learn — can you keep it in mind?"</p><p>Elowen started again. He knew even this. "There is still a great deal I need to learn," she answered honestly. "My uncle and Hobbes have taught me a great deal."</p><p>Lucian asked no more, nor did he question Odren about the arrangements; he only glanced at Odren, with a trace of a smile in his eyes that could scarcely be noticed. "Then go on learning."</p><p>Odren only stood quietly where he was, offering neither explanation nor modest demurral, as though this were simply the kind of understanding the two men shared that needed no words. Only at that moment did Elowen truly understand. Coming to Riverport, moving into Odren's residence, beginning to receive this training — none of it had ever been her uncle's decision alone. Odren did not lightly spend his time on anyone. The city lord standing before her, who had led Riverport for more than ten years, had known from the very beginning who she was and why she had come here, and today, saying these things in her presence was itself a silent acknowledgment of her.</p><p>Lucian's fingertips rested lightly on the letter from Whitestone. "Odren. If this matter became known to everyone, who do you think would be afraid first?"</p><p>Odren scarcely needed to think. "Not Riverport. And not Whitestone." Lucian nodded gently, bidding him go on, and Odren walked slowly over to the map. His finger came to rest on the northeast, then moved slowly across the Middle Lands, and stopped at last upon Riverport. "Everyone who does not wish Aster to go on pushing south."</p><p>Lucian turned back and was silent for a long while once more. "Everyone believes that Aster has drawn back — ourselves included. So everyone has been rearranging their trade routes and their spheres of influence in accordance with that judgment. If Aster's military strength appears again at the Gray Rock Ridge, they will be more anxious than we are."</p><p>A trace of approval showed in Lucian's eyes. "Go on."</p><p>Odren said calmly, "So Riverport does not need to tell them what to do. It needs only to tell them what has happened at the Gray Rock Ridge. The rest they will stir themselves to do."</p><p>The study fell quiet again. Elowen listened in silence, and she suddenly realized that from beginning to end, her uncle and the city lord had never once spoken of using anyone. They were simply preparing to tell everyone a fact; how each person chose to act on it would be that person's own decision.</p><p>Lucian rose slowly and walked to the window, gazing out at the busy harbor in the distance. "This news, if it is true, has power in itself," he said gently.</p><p>Odren nodded gently. "So there is no need for us to push it. Let it spread slowly, on its own."</p><p>After a moment of silence, Lucian added, "But it must not spread from Riverport, and Riverport must make no response to this news at all — neither acknowledging it nor denying it."</p><p>The faintest trace of a smile touched the corner of Odren's mouth. "Of course. Riverport does not need to step forward and remind everyone of the danger; the danger itself will remind them." He paused, then asked one question more: "Shall we take this opportunity to push one more matter forward as well?"</p><p>Lucian shook his head gently. "No," he said, and paused. "The facts are enough to support one conclusion. Do not make them carry more than that. We watch, and we wait."</p><p>Their eyes met, and the understanding of many years meant that the rest no longer needed to be said. Whitestone knew. The caravans would know. The Order would know. The border would know, and those who had always feared that Aster might come south again would know in the end as well. Riverport had said nothing and done nothing; it only waited quietly, waiting for the whole of the Middle Lands to begin to stir. The room settled into quiet once more. Outside the window, the bells of the harbor rang slowly, and Lucian gazed at the merchant ships coming and going and said no more, while Odren folded the letter from Whitestone one last time and set it back upon the desk.</p><p>After a long while, Elowen, who had stood quietly to one side all this time, finally spoke softly. "My lord. Uncle." Lucian turned around, and both men's gazes fell upon her at the same moment. Elowen hesitated slightly, but she asked the question that puzzled her all the same. "Since Whitestone has already begun to set its armaments in order, and we believe that Aster may not truly have drawn back — why not simply tell everyone?"</p><p>The study fell quiet again. Lucian did not answer at once; instead he looked toward Odren, a hint of a smile in his eyes. "You tell her."</p><p>Odren nodded gently, walked over to the map, and said slowly, "Because news and a conclusion are not the same thing." Elowen listened carefully, and Odren went on. "What we know is only one thing." He tapped the Gray Rock Ridge lightly. "Abnormal military activity has appeared at the Gray Rock Ridge. That is a fact." His finger traced slowly toward the northeast. "As to whether it means that Aster is beginning to expand again, whether it is preparing for war, whether it is aimed at Riverport —" He shook his head gently. "Those are all judgments. They are not facts." Elowen nodded thoughtfully, and Odren continued, "If it were Riverport that said it today — 'Aster is preparing to move south' — then tomorrow everyone would believe that this is what Riverport thinks. The matter would have changed, and we would have become the first to cry war."</p><p>Elowen finally understood. What Riverport truly had to guard was not a secret, but its credibility.</p><p>Only then did Lucian speak, his voice still calm. "A country may judge wrongly. What it must not do is go out of its way to announce to everyone that it has judged wrongly." Elowen silently committed the sentence to memory, and Lucian went on, "We tell others what has happened at the Gray Rock Ridge. As for how they see it, that should be decided by themselves, because only the conclusions people reach on their own will they take seriously. We do not need to reach their conclusions for them."</p><p>Odren nodded gently and added one sentence of his own. "And they will take it more seriously than we do."</p><p>Elowen raised her head. "Why?"</p><p>Odren looked out of the window, where the harbor lay and merchant ships from every place were slowly coming in to berth, one after another. "Because what they are protecting is not Riverport. It is their own interests. Merchants will worry about their trade routes. Lords will worry about their lands. Nobles will worry about the border. Whitestone will worry about the covenant. Every one of them will go and investigate the Gray Rock Ridge anew, and with every additional person who investigates, the truth comes one step closer."</p><p>As he finished speaking, Lucian rose gently and straightened his robe, and he looked toward Odren. There was no further discussion between them of exactly how the news was to be released, because they both knew that Riverport did not need to spread it deliberately. A routine notice concerning the trade routes, a piece of idle talk among a caravan on the border, a brother of the Order mentioning the abnormality at the Gray Rock Ridge on his journey home — real information such as this would travel outward along its own networks of its own accord. Truly mature statecraft does not consist in controlling every word; it consists in knowing that when a fact is important enough, it will find its own way to the people it needs to reach.</p><p>Lucian walked to the door and stopped, and said only, in a calm voice, "Odren. Prepare to receive guests."</p><p>Odren raised his head slightly. "Which guests?"</p><p>The faintest trace of a smile touched the corner of Lucian's mouth. "Those who have not yet received an invitation."</p><p>A flash of comprehension passed through Hobbes's eyes, and Odren smiled gently as well. He knew that from today onward, Riverport would grow busier than it had been in the past, because what had truly begun to stir would not be Riverport alone, but the whole of the Middle Lands.</p><p>Lucian finished speaking, turned, and left without looking back.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-19/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-21/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

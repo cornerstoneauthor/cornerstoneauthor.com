@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 22: The Turning of the Season | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 22: The Turning of the Season | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-22/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 22: The Turning of the Season | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 22</div>
+<h1>The Turning of the Season</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-21/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-23/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Kaelen raised his right hand slowly, signaling the other two to stop, and all three of them held their breath at almost the same moment as the forest fell silent once more. A wind passed softly through the treetops, and after that there was no sound at all. Kaelen did not go on; instead he crouched down slowly and studied the tracks at his feet, which had grown more and more disordered. This time the distance between the prints was plainly much shorter than before, and in places there were even shallow marks where a forehoof had dragged through the soil, as though the strength were slowly draining out of the legs that made them. Kaelen reached out and touched the earth lightly. "It is close," he said in a low voice.</p><p>Aether's hand tightened on his sword hilt by instinct, though he did not draw the blade, and the three of them pushed slowly through the brush ahead of them until a clearing opened suddenly before their eyes. In the middle of the clearing a young stag stood in silence. It did not flee, and it did not attack; it only stood with its head lowered, breathing with difficulty, while one of its forelegs trembled faintly and would not stop, and its coat had lost the sheen it once had. Beneath its neck, a lump the size of a fist had pushed the skin up high, and one of the growths had already split open, so that dark red pus and blood ran down through its coat and fell to the ground, drop by drop.</p><p>Aether stopped without meaning to. This was the first living animal they had ever come upon, and the first time they had truly seen what those tumors looked like on living flesh. The stag raised its head slowly and looked toward the three of them, and in its eyes there was no savagery at all, and no will to attack — only weariness, and a pain that could not be put into words. The forest was quiet to a frightening degree, and no one spoke.</p><p>Then, suddenly, as if it could no longer hold itself up, its body swayed — yet it did not fall. Instead, by some instinct, it turned itself around and went on toward the north, limping as it went, one step and then another, very slowly, but never once stopping. Aether could not help whispering, "Why does it keep walking…"</p><p>Kaelen's longbow had never been raised. After a long while, he let the fingers that rested on the bowstring fall slowly back, while Aether looked at him and he kept his eyes on the stag as it drew slowly away, his voice very soft. "It is not looking for prey," he said, and after a pause he added quietly, "and it did not come to attack us." He drew a deep breath, and for the first time a complicated expression showed in his eyes. "I have never seen an animal's eyes look like that…" He did not finish, because even he himself did not know how to describe the thing that lay before him.</p><p>Edwin gazed in the direction the stag had gone. "Follow it," he said quietly. "Do not startle it. It may…" He broke off and looked toward the forest, which grew deeper and darker the farther it went, and he was silent for a long time before he said at last, slowly, "It may lead us to the true cause of this beast calamity."</p><p>Kaelen only watched in silence toward the place where the stag had vanished, and the three of them exchanged a glance, none of them raising any objection. So they slowed their steps and followed far behind the stag, neither pursuing it nor drawing near.</p><p>The forest grew quiet again. Ahead of them, only the stag, already sick beyond any cure, still dragged its heavy body onward, step by step, toward the north, and no one knew whether it was searching for something, or searching for a road along which its life might at last come to a stop. It dragged its ever heavier body and limped on into the depths of the forest, walking very slowly, its whole frame trembling faintly with every step it took, while dark red fluid dripped without ceasing from the split lump beneath its neck — and still it never stopped. The three of them slowed their steps and followed far behind, and the forest fell silent again, no one speaking, until there was only the faint rustle of feet passing over fallen leaves.</p><p>No one knew how long they had walked when Kaelen, at the front, stopped suddenly and raised his right hand almost by instinct, signaling the other two to go no farther. Aether followed his gaze, and beneath the ancient tree ahead of them — a tree so thick that two men could scarcely have encircled it with their arms — there stood, though none of them could have said when it had come there, an enormous shape. It was a bear. Its back was turned to them, its huge body rising and falling slightly as it panted in great, rough breaths — and in that very moment, it hurled itself heavily against the trunk.</p><p>Bang.</p><p>The whole ancient tree shuddered faintly, and then the bear began to rub its shoulder and its neck against the rough bark, once and then again and again, until bark peeled away and fresh blood ran slowly down the trunk. Only then did Aether understand that the claw marks they had found on a tree before had been left in exactly this way: the bear was not sharpening its claws, and still less was it marking out its territory — it was scouring its own body in desperation, as though there were some pain inside it that it could not bear.</p><p>The bear rubbed harder and harder, until hide and flesh hung together from the bark, and only then did it stop, panting violently, its coarse breathing sounding with terrible clarity in the silence of the forest. Kaelen tightened his grip on his longbow slowly, yet in the end he never drew the string, because what lay before his eyes had already passed wholly beyond anything his experience held.</p><p>Just then, the stag that had been walking slowly forward all this while came up to the tree as well, and Aether held his breath without thinking. By every law of the world, the bear should have sprung and the stag should have fled for its life — but nothing of the kind happened. The stag's bloodshot eyes rested on the bear for a moment, and there was no savagery in them, only weariness; the stag itself paused only for an instant, and then went on dragging its heavy body slowly toward the north. The bear did not give chase. It did not even shift its feet. It only stood there in silence, watching the stag go, and a moment later it too turned slowly around and walked with heavy steps in the same direction, one step at a time.</p><p>The forest fell silent once more, and none of the three men spoke. Aether watched the stag and the bear depart, one ahead of the other, and for a long time he did not come back to himself. "Why did it…" he said in a low voice — but the rest of the words, no matter how he tried, would not come out.</p><p>Kaelen gave no answer either. He only watched the bear's back as it receded into the distance, his expression graver than it had been before, and after a long time he spoke slowly, his voice very soft, as though he were telling Aether, and as though he were telling himself. "It is impossible. A bear would never let it go. It makes no sense. It is too strange."</p><p>Edwin walked slowly over to the ancient tree. He did not follow the two animals; instead he lowered his head and looked at the trunk, where bloodstains that had already blackened still clung to the bark — the same color as the blood that had flowed from the stag — and where a great deal of bear's fur had been rubbed away by force. He reached out with a twig and stirred those traces lightly, and he was silent for a long time. At last he said one sentence only, slowly, and Aether and Kaelen both turned to look at him as he raised his head and gazed out over the whole forest, which was growing quieter and quieter around them. "What is truly wrong," Edwin said, "is not the animals. It is this forest."</p><p>A wind passed softly through the forest, and none of the three spoke again. They did not know what had happened, but all of them understood for the first time that what they had been investigating, all this way, might never have been the beasts at all.</p><p>The tracks the bear had left behind did not halt their steps either; they only went on in silence toward the north, until the three figures had gradually vanished into the depths of the forest. In the first days they still took care over their direction, for Kaelen still cut his marks into the trunks of trees, now and then snapped off a branch, or piled up a small, unremarkable stone beside a rock — the habits of a hunter in a forest he does not know. But as time went on, those marks began to grow more and more numerous, until at last even Kaelen himself could no longer remember clearly which of them had been left that day and which several days before. Sometimes, in the afternoon, they would pass an ancient tree carved with a mark, and by the next day they would come upon another tree that looked almost exactly the same, bearing marks much like the first. At the beginning Aether would still ask, "Have we circled back again?" and Kaelen would always stop, look up at the sun, then lower his head to study the moss and the streams on the ground, and after a long silence he would only shake his head a little. "We shouldn't have," he would say — but when he said it, the certainty of the early days was already gone from his voice.</p><p>It had been a long time since they had met a true hunter, and a long time since they had seen any road that men walked. Now and then they came upon one or two herb-gatherers in the woods, but those men would only hurry away, as though they were unwilling to linger in this forest a moment longer than they must; and the people of the Order had long since parted from them. At first, they had still been able to rejoin the brothers at the next village, as they had agreed — though before they parted, the men of the Order had told them that further north there were no villages left, and having said it, they had hurried away. Later, the three of them missed the appointed place altogether, and could only press on, hoping to find the Order again somewhere farther north; but the Order never appeared. They did not know whether they themselves had strayed from the way, or whether the Order had already gone and left them. Night after night the campfire rose, while their food grew less and less and the arrows in Kaelen's quiver dwindled as well, until he was forced to hunt — but game had grown harder and harder to find, and on the rare occasions when he brought down a rabbit or a pheasant, the three of them would share it out and finish it in silence, and no one would say a word more than he needed to. Aether could no longer remember how many times he had sat beside a campfire like this. He only knew that his clothes were growing older by the day, their hems worn open in one place, his boots worn through in more places than he could count, and that even Edwin's wooden staff, which had accompanied him for many years, had at some point split along a fine crack that none of them had noticed. Time itself seemed slowly to be losing the shape it had once had.</p><p>The only thing that had not changed was the animals, for they came upon them almost every day: sometimes a wild boar lying dead beside a stream, sometimes a fox curled up inside a hollow tree, sometimes a whole pack of wolves moving south in silence on their migration, and once, far off, an enormous bear dragging its heavy body slowly through the depths of the forest. Not one of those animals ever attacked them of its own accord, yet on every one of them the same traces could be found — the raised lumps, the dark red sores, the fur that had fallen away, and eyes that grew duller and more lifeless with every meeting. At first, Aether would still crouch down beside each corpse, unable to help himself, and examine it closely; later, he only sighed softly and walked on, because he knew that farther ahead they would come upon the next one.</p><p>One evening the three of them sat beside the campfire, its light playing over each of their weary faces, and after a long silence Aether gazed suddenly into the leaping flames and asked in a soft voice, "What day… is it today?" No one answered him. Kaelen kept his head lowered, slowly whittling a new arrow shaft, and though his hands paused for a moment, he did not speak. Edwin only added a piece of wood to the fire and watched the sparks rise lightly into the air and then drift slowly down again, and after a long time he said, slowly, "I don't know." The forest grew quiet again, and no one spoke any more, while far away, from the depths of the woods, there came once more the low and pained crying of some wild beast. This time, not one of the three rose to his feet.</p><p>* * *</p><p>Riverport was as busy as it had ever been. Every morning the harbor bell rang out on time, the merchant ships from every corner of the world still came into port, the markets were still clamorous, and the taverns were still filled with merchants and travelers who had come from far away, so that for most people Riverport seemed to be exactly the Riverport it had always been. Only of late had the comings and goings at the residence grown busier with every day that passed. Elowen could no longer remember how many documents she had dealt with that day; she set down her pen lightly, and before she had even had time to ease her wrist, which had begun to ache, a knock sounded once more at the door. "Miss, the men from the chamber of commerce have arrived." She nodded. "Show them in." Hobbes bowed slightly, and there was an ease in his expression now that had not been there some months ago — for by this time he seldom reminded her any longer of what she ought to do, and mostly he only stood to one side and watched her handle matters herself.</p><p>In the beginning, Elowen had made mistakes almost every day: she had forgotten the courtesies, mixed up names, been unable to untangle the complicated relations among the various chambers of commerce and the territories, and even needed Hobbes to remind her softly at her side of when she ought to speak and when she ought to hold her silence. But somewhere along the way — though she could not have said when it had begun — she had started to have the documents she needed ready before the other party had even opened his mouth; she had started to remember every guest who came regularly to the residence; and she had started to know which matters ought to be reported to Odren at once, and which she could settle herself first. These changes were ones that even she herself had never noticed happening.</p><p>"Miss." A young attendant came hurrying over. "The men from the South Harbor Chamber of Commerce hope to bring their visit forward." Elowen did not answer at once. She only lowered her head and looked over the day's arrangements, and after a moment's silence she said lightly, "Tell them that my uncle has no time today. If it is only the matter of the grain transport, I will see them first." The young attendant was visibly startled for a moment, but he nodded at once all the same. "Yes, miss." When he had gone, Hobbes looked at Elowen, and a trace of a smile flickered in his eyes. "You are becoming, more and more, a true mistress of this house." Elowen only shook her head lightly. "I am merely sharing a few of my uncle's burdens for him." Hobbes made no answer; he only bowed his head with a smile.</p><p>The residence grew busier still. Every day new letters arrived, new guests came to call, and new tidings came in — the trade roads of the north, the price of grain, the movements of the lords in every place, the relief work of the Order, the workings of the harbor — one matter following hard upon another, until there were days when she never left the study at all. When at last she set down the final document, rose to her feet, and stretched her shoulders, which had gone stiff, she discovered only then that beyond the window it had long since grown dark, and that the leaves on the trees in the courtyard had at some time, without her knowing it, quietly changed their color. She stood still for a moment. "Is it autumn already…" she said softly. Hobbes followed her gaze and answered with a smile, "Winter is nearly upon us, miss. It will snow soon." Elowen said nothing. For a moment she could not even recall when it was that she had last taken a leisurely stroll in the garden.</p><p>But what truly surprised her was not the busyness; it was the composure. It had been a long time since a reception had made her nervous, and a long time since she had found herself at a loss in the middle of a meeting. Sometimes Odren would only listen to her report to the very end and then nod lightly. "This matter — you handle it." And with that he would lower his head again over the other documents on his desk. At first she would still glance instinctively toward Hobbes, to make sure she had not heard wrong; later, she could nod calmly and lead the attendants of the residence out in Odren's name — to the chamber of commerce, to the Order, even to receive guests who had come from far away. She still felt that there was a great deal she did not know, yet somewhere along the way, without her noticing, other people had already begun to put their trust in her.</p><p>And the more this became so, the more the very air of Riverport pressed upon her with a weight she could not name. Every day was busier than the day before, the arguments in the chambers of commerce grew ever more frequent, the visitors at the residence ever more numerous, and the tidings from the north arrived letter after letter. Everyone seemed to be waiting for something, and yet no one was willing to speak that name aloud. All of Riverport was like a pot of water that had already been brought to the boil — its surface still calm, while the fire beneath it burned fiercer with every day that passed. Elowen would always glance toward Odren without thinking, for she felt, dimly, that only a single moment was wanting before the water in that pot boiled over altogether.</p><p>Yet strangely, in the face of all this, Odren remained exactly as he had always been: every day he dealt with his duties on time, attended the council on time, and received his visiting guests on time, without the slightest trace of panic on his face. Lucian was the same, for he still made his rounds of the harbor in the evening, still talked with the merchants, and still showed himself before the common people, as though nothing at all had happened. And it was this calm, paradoxically, that made Elowen feel ever more strongly that the true storm was already very near. Only, she did not yet know where it would begin.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-21/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-23/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 21: The Silent Forest | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 21: The Silent Forest | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-21/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 21: The Silent Forest | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 21</div>
+<h1>The Silent Forest</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-20/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-22/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Because of what had happened at the Gray Rock Ridge, a silent change had already quietly begun. Certain news had begun to move from hand to hand, an old dossier had been taken down and opened again, and conversations that were never made public had set the prosperous port city to preparing, in silence, for a storm that no one could be certain would ever come.</p><p>Aether, far away in the north, knew nothing of any of it. He did not know that the soldiers of Aster he had seen at the Gray Rock Ridge had led Riverport to re-examine every judgment it had made over many years. He did not know that the letter concerning the ridge had already been delivered into Lucian's hands. Still less did he know that the political order of the Middle Lands was slowly shifting because of what had happened there. To Aether, the Gray Rock Ridge was only one more place they had passed through in the course of the investigation. The real investigation had only just begun.</p><p>The ridge had long since fallen away behind them. The Order's company did not turn back toward Riverport, but continued its slow way north through the villages, settlements, and trade roads, relieving those left stricken by the calamity, visiting the families who had been injured in the beasts' attacks, and gathering, wherever they went, whatever news there was of the disaster. Most of the time Aether, Kaelen, and Edwin traveled with the Order. They told the brothers everything they had seen along the road, and many of the common folk, who would not open their mouths to an official, were willing to speak their hearts to the Order's people, for the Order knew the villages along the way and won the people's trust far more easily. Whenever the company halted to tend the sick, relieve the afflicted, or hand out grain, the three of them would leave it for a while and follow the beast tracks the hunters had found, into the forest and over the ridges, seeking the places where the herds had truly passed. Sometimes they were gone for half a day, sometimes for a whole one, and by evening they would make their way to the village agreed upon and rejoin the Order. So the days repeated themselves, one after another. There were no heart-stopping battles, and no new clue ever appeared out of nowhere. There was only the walking, and the asking, and the watching.</p><p>Along the road they passed more and more places that the beasts had thrown into turmoil, and the herds that had come through were growing larger. Yet strangely, the farther north they went, the fewer living beasts they actually saw. The forest was growing quieter. The hunters' traps stood empty more often than not. The birdsong was fading away, and even the small creatures that were commonest of all in ordinary times seemed to have vanished from the woods altogether. Kaelen began to stop more and more often, crouching down to study the tangled tracks, and Kaelen himself spoke less and less. There were wolf tracks among them, and deer, and boar, and bear. They did not belong to one kind of animal, yet they always stretched away in the same direction. Sometimes it was a pack of wolves, sometimes only one beast or two, and sometimes even a bear had left its sign among them. Kaelen went over the prints on the ground again and again, his brow knitting tighter all the while.</p><p>At last Aether could not hold back any longer. "Have you seen anything?"</p><p>Kaelen was silent for a while before he shook his head slightly. "No. And that is just the trouble — there is nothing to see." Aether did not understand him, and Kaelen, looking down again at the prints that had already blurred, went on with a note of bewilderment in his voice that had never been there before. "These tracks are wrong. But I cannot tell where they are wrong."</p><p>He offered no further explanation. Edwin had crouched down beside him and was studying the marks on the ground, and for a long time he said nothing either. None of the three spoke again. In silence they followed the tangled tracks, step by step, further north.</p><p>The forest grew quieter and quieter.</p><p>After they had walked for who knew how long, Kaelen stopped suddenly. He said nothing, only raised a hand to signal the other two to halt. Not far away, a deer lay dead between two great trees, and it had been dead for some time. Aether was about to walk over when Edwin reached out first and stopped him. "Don't touch it." He broke off a branch and went forward slowly, and only when he was sure there was no danger near at hand did he gently brush aside the fallen leaves that covered the body.</p><p>The carcass had already begun to rot. Yet what caught the three men's breath was not the body itself, but what was growing on it. Beneath the deer's neck, along both sides of its belly, and at the roots of its hind legs, swellings had risen one after another, of every size, among blackened patches of sores. Some of them had already split open, and the skin around them was covered with dark red blotches where the hair had fallen away.</p><p>Aether frowned. "What is this..."</p><p>Kaelen did not answer. He crouched down slowly and looked for a long time before he said, in a low voice, "The wolf, yesterday. The one we found yesterday was the same as this." Aether turned to look at him, but Kaelen's eyes never left the deer's body. "I only glanced at it then. I did not see it clearly."</p><p>After that he fell silent again, for the deer before them and the wolf of yesterday bore almost exactly the same marks, and that could no longer be a coincidence. Edwin had not spoken at all. He had never touched the body directly, only turned the deer's foreleg gently with the branch to study the swellings that had risen on it, and it was a long while before he said, slowly, "It is not an outward wound. And it is not the bite or tearing of any beast."</p><p>"Some plague?" Aether asked.</p><p>Edwin was silent for a time, and in the end he still shook his head. "I do not know. I have seen plague before, but I have never seen anything like this."</p><p>The forest fell silent again. None of the three spoke.</p><p>There was still no birdsong in the woods, only the sound of the wind passing through the treetops. Kaelen rose slowly to his feet and looked further north, his brow drawn deeper than before. He still did not know what had happened, but he was growing ever more certain that the answer they were looking for lay further north still. They did not linger. Edwin set the branch down beside him. "Let's go." Kaelen took one last look at the deer and rose slowly, and the three of them went on northward.</p><p>The forest was as quiet as before, only this time none of them spoke the way they had earlier. As he walked, Aether could not keep from glancing back at the deer that was slowly disappearing among the trees, and after a long silence he said suddenly, "Do you remember the soldiers of Aster at the Gray Rock Ridge? They warned us: 'Keep going north, and the beasts are just ahead of you.'"</p><p>A light wind passed through the trees. Kaelen gave no answer, for only now had it come to him, all at once, that those words might have been neither a threat nor an attempt to lead them astray.</p><p>Edwin spoke slowly as well. "If they had only run into a pack of wolves, they would not have gone out of their way to warn us."</p><p>Aether nodded. "Then they saw it too."</p><p>No one took the thought any further, for none of them knew what it was the soldiers of Aster had actually seen. The three of them simply walked on.</p><p>* * *</p><p>After they had walked for who knew how long, Kaelen stopped again. He crouched beside an old tree and did not rise for a long time.</p><p>Aether went over to him. "Found something else?"</p><p>Kaelen reached out and pointed at the trunk. The bark had been clawed into shreds, deep gouges crossing over one another. They were not the marks of beasts fighting, and still less the marks of an animal sharpening its claws. Kaelen looked at them for a long time, and in the end he only shook his head slightly. "I don't know. It just feels more and more wrong," he said, raising his head to look around at the forest that had gone so quiet, his voice very soft.</p><p>Aether said nothing. The farther north they went, the more he had begun to feel it too. He only could not put it into words.</p><p>The forest settled back into silence.</p><p>After they had walked for who knew how long, Kaelen, who was in the lead, stopped once more. He said nothing, only stood looking at a great tree ahead of them, and Aether followed his gaze. Before them stood an old tree so thick that two men could scarcely have joined arms around it, and its trunk was covered, top to bottom, with deep claw marks. In places whole slabs of bark had been torn away, laying bare the pale new wood beneath. The marks ran from high above the ground all the way down to the roots, tangled and crowded, and in some places the tree had been clawed over and over again, who knew how many times.</p><p>"A bear?" Aether said softly.</p><p>"It should be," Kaelen answered slowly. He walked over, reached up to measure the height of the marks against his hand, and stood silent for a long while without ever going on.</p><p>Aether came to his side. "What is wrong with it?"</p><p>Kaelen's brow was still furrowed, and he shook his head slowly. "I don't know. Bears do not do this," he said quietly, running his hand gently over the split bark. "At least, I have never seen one do it."</p><p>Edwin had come over as well. He did not look at the marks. Instead he lowered his head to study the roots of the tree, where fragments of dried, cracked bark lay scattered about, and with them a tuft of dark brown bear's hair, as though it had been rubbed off by force. Kaelen nodded, picked up the tuft of hair, looked at it, and silently put it back where it had lain.</p><p>The three of them sank into silence again. None of them knew what that bear had gone through when it left those marks, yet all of them felt, dimly, that it had not made them to sharpen its claws, nor to mark out its territory, but rather as though it had been struggling desperately to rid itself of some pain within its own body. The wind passed through the forest and the leaves whispered. Kaelen rose slowly and looked further north, and just then his gaze fell on a stretch of mud in the distance, where a line of footprints lay, almost washed away by wind and rain. He walked over slowly and crouched down, and Aether and Edwin came up beside him.</p><p>"What is it?"</p><p>Kaelen did not answer. He only gazed at the footprints, and the bewilderment in his eyes was deeper than it had been before. A long time passed before he said, softly, "The direction... it's reversed."</p><p>Aether looked down, and very soon he saw the problem for himself. From the day they had begun this investigation until now, nearly every track the animals had left behind them had led south. This one line, alone, stretched away further north.</p><p>Kaelen rose slowly and stood looking into a forest that grew deeper and darker the further it went, his brow locked tight. "Why..." But no one could answer him. It was the first time that day he had spoken the question in his heart aloud.</p><p>No one said a word. Kaelen shouldered his longbow again and walked slowly onward, following the line of prints. They were not deep, as though the animal that had left them was already very weak, and its steps had begun to falter, veering now to the left and now to the right, as if every step cost it more than the last.</p><p>As he walked, Aether kept his eyes on the ground. Suddenly he stopped. "Here."</p><p>Kaelen turned his head at once. Aether was crouching beside a rock, at whose edge lay a small patch of blood, long dried and blackened. There was not much of it, as though it had dripped down, a little at a time, all along the way. Kaelen crouched slowly and reached out to touch the mud beside it with his fingertips. The mud was dry, and the blood had darkened. He said nothing.</p><p>A few steps further on, the blood appeared again, and this time there was more of it. Even Aether saw it now. "Was it wounded?"</p><p>Kaelen shook his head slightly. "I don't know. But if it were only a wound..." He broke off and did not go on, for he could not make it hold together himself. If the animal had only been wounded, why would it keep struggling north, all this way? And why would it leave such scattered traces of blood behind it?</p><p>Edwin had not opened his mouth all this while. He had only followed in silence, his eyes sweeping ceaselessly over everything around them. Suddenly he stopped. "Wait." He walked slowly to a low thicket and gently parted its branches. Beneath the bush, lying quietly, was an antler that had been shed.</p><p>Aether was about to reach out and take it when Edwin raised a hand slightly. "Don't touch it yet." He crouched down and studied it carefully for a long time before he picked it up gently. The antler had not been broken. It looked, rather, as though it had come away naturally — except that near its base clung a lump of flesh, dried hard and black, as though when it fell it had not yet fully grown.</p><p>Kaelen took the antler from him and looked at it in silence for a long while. "This is wrong," he said at last, in a low voice, slowly raising his head. "Deer do not shed their antlers at this time of year."</p><p>Aether and Edwin both turned to him. Edwin shook his head slightly. "At least, the deer in these parts do not."</p><p>The three of them fell silent once more. The clues beneath their feet were growing more and more numerous, and yet with every new clue there came one question more.</p><p>Just then, from far away, deep in the forest, there came a sudden roar, low and cut short. It was not loud, yet it brought all three of them to a halt at almost the same instant. Kaelen had his longbow off his shoulder at once, and Aether's hand closed instinctively around the hilt of his sword. Not one of the three moved. They only stood there, listening.</p><p>The forest settled back into stillness, as though that low roar had never sounded at all.</p><p>Kaelen looked toward the place the sound had come from and let out a slow, soft breath, his voice pressed down as low as it would go. "It's still alive."</p><p>No one knew what animal it had been. But all three of them knew, clearly, that for the first time they had come one step closer to the true source of it all.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-20/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-22/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
