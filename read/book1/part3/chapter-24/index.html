@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 24: What She Must Bear | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 24: What She Must Bear | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-24/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 24: What She Must Bear | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 24</div>
+<h1>What She Must Bear</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-23/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-25/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">"Go on."</p><p>The old man nodded gently. He was in no hurry to give his own opinion; instead he looked slowly around at everyone in the hall and said, "What happened more than a year ago — all of you still remember it."</p><p>The hall fell quieter still. No one wished to be the one to raise the matter of the former city lord's wife — that was a stretch of Riverport's past the city did not care to look back upon. The old man went on: "It is precisely because we remember that, for more than a year, no one has raised this matter. We needed time. The city lord needed time."</p><p>At that he inclined his head slightly toward Lucian. It was respect, and it was also acknowledgment. Then, slowly, he turned the course of his words: "But Riverport cannot remain forever upon that day."</p><p>When those words were spoken, someone in the hall at last nodded faintly. It was not agreement; it was recognition — what he said was true. The old man continued: "I have risen today not because I wish to see the city lord married in haste, and still less on behalf of any one family." His gaze moved slowly across all the councilors. "I only believe that Riverport must prove to everyone, once more, that we have come out the other side of it." The hall was silent. No one interrupted, for there was not a word of it that could easily be refuted.</p><p>Just then, on the far side of the long table, a middle-aged councilor in a dark blue robe rose slowly to his feet. He represented the harbor chamber.</p><p>"Master Aldwin, I agree with the first thing you said." The old man looked toward him, and the middle-aged man went on: "Riverport does indeed need a city lord's wife. But I do not believe we should be discussing names today."</p><p>A number of heads lifted. He said, unhurriedly: "The greatest change in Riverport over this past year and more has not been the place of the city lord's wife, but Riverport itself. The trade roads are changing; the harbor is changing; more and more people are coming here, and more and more of them hope to make their influence felt here." He paused there. "So what we should be discussing today is not who, but this: what responsibilities should the city lord's wife of the future be asked to bear?"</p><p>For the first time, a low murmur ran through the hall, and many exchanged glances, for the words had lifted the whole discussion onto another level — this was not the choosing of a wife, but the defining of an office.</p><p>Before the murmur had settled, another old nobleman tapped lightly on the table. "I see it differently." Everyone fell silent again. The old man rose, his voice as steady as before: "Duties can be discussed at leisure. But there is one thing that must be decided first: who is qualified to enter the selection."</p><p>With that, the air in the hall truly began to change, for everyone knew that the real politics had begun.</p><p>The old man continued: "If anyone at all may enter, the selection will become a farce. If it is limited to the nobility, the chamber will not agree. If it is opened to lords from other lands, Riverport will face again the problem of a year ago." When he had finished, he said no more, but simply sat back down. Yet everyone knew he had deliberately left the unspoken question hanging: who, in the end, is qualified?</p><p>At that someone finally laughed aloud: "It seems the truly hard question today is not whom the city lord will marry, but who is qualified to stand at his side." A few soft laughs ran through the hall as well, and the tension eased a little; but in their hearts everyone knew clearly that once the laughter passed, the real contest would only just have begun.</p><p>The hall settled into quiet again. The words of the councilors who had spoken had reached no conclusion, yet strangely, no one seemed disappointed, because everyone knew that the truly important discussion was never meant to produce an answer today; it was meant to make them all answer the same question first: what manner of city lord's wife does Riverport need?</p><p>Just then, the representative of the Order, who had been silent all along, rose slowly to his feet. It was the first time that day the Order had spoken. The old man bowed slightly, his voice as calm as ever: "Gentlemen, I do not intend to discuss names."</p><p>At those words, many in the hall nodded faintly, for they knew the Order ought not, by rights, to take part in contests of power. The old man went on: "The Order has only one question: the city lord's wife of the future — to whom should she owe her first loyalty?"</p><p>The hall fell silent once more, and no one answered, for the question was too great. The old man did not wait for an answer, but said slowly: "If she is loyal to her own family, Riverport will be swayed by that family. If she is loyal to her own interests, Riverport will be ruled by interest. If she is loyal to one faction, Riverport will lose its balance." He paused for a long while at that, and only then said softly: "First of all, she must be loyal to Riverport." There was no applause and no acclaim; only a great many heads nodded in silence, for no one could argue against it.</p><p>Then the representative of the harbor chamber gave a small laugh: "The Order always knows how to make things sound fine." A few laughs ran through the hall, and the old man laughed as well: "A pity that the finest-sounding words are so often the hardest to carry out." The mood lightened at once.</p><p>Then another councilor rose at last. He represented several of Riverport's oldest families, and was one of the most influential men in the council.</p><p>He was in no hurry to state his own view; he looked first toward Lucian and said slowly: "My lord, if today we are only to discuss standards, I believe we could talk for three days and still reach no answer."</p><p>Lucian nodded slightly. "Go on."</p><p>The old man said: "For these many years, Riverport has had one tradition: no important place in this city is given because others recommend a person for it, but because that person bears it." He let his gaze travel slowly across the whole hall. "So it is with the harbor master, so with the granary master, so with the Order, and so with the chamber. That being so, why should the city lord's wife be the exception?"</p><p>For the first time, a stir of murmuring broke out in the hall, for everyone was beginning to realize that the direction of the discussion had changed. Someone said slowly: "You mean...?" The old man nodded: "I mean that instead of asking who, we should ask who is able to bear it." The hall fell utterly silent, for those words had changed the way every mind there was turning.</p><p>Now, no one was thinking any longer, Whom do I support? They were thinking: what manner of person is worthy to stand in that place?</p><p>Odren, who had not spoken at all, at last raised his head slightly — but he did not speak at once; he only looked quietly at the hall. He knew that one last step was still missing: the rules were nearly established, and now all that was needed was for someone to speak the final words. The hall quieted again, and every gaze, as if by one accord, fell upon Odren. Until that moment he had not said a single word, and that made everyone attend to him all the more. Odren rose slowly and inclined his head first toward the representative of the Order: "Brother, I agree with the greater part of what you have just said."</p><p>The old man of the Order nodded slightly. Odren continued: "The city lord's wife of the future should of course be loyal to Riverport, and should bear the responsibilities that belong to her. On that I have no disagreement at all."</p><p>Many in the hall nodded faintly, but they knew Odren had not risen merely to express agreement. Sure enough, he paused, and said slowly: "But." The hall fell quiet again. Odren looked toward the old man of the Order, his voice as steady as before: "I believe you have set the order of things in reverse."</p><p>At that single sentence, every head in the hall lifted. The old man of the Order showed no displeasure at all; instead he looked at Odren with full attention, waiting for him to go on. Odren said slowly: "What we are discussing today is the city lord's wife — not a harbor master, not the head of the chamber, not an administrator. She is, first of all, the city lord's wife to be."</p><p>The hall was so quiet that one could almost hear the logs burning in the hearth. Odren went on: "Therefore, the first person to acknowledge her must be the city lord — not the council, and certainly not any one of us." No one interrupted, for no one could refute those words.</p><p>Odren looked around at all the councilors and continued: "As for how to govern, how to bear responsibility, how to learn Riverport — all of that can be learned slowly, in time. Riverport has time enough to teach her." At that his tone grew weightier, for the first time: "But if the city lord does not acknowledge her, then no matter how accomplished she may be, she will never be a true city lord's wife."</p><p>The hall sank once more into silence. No one refuted him, for Odren was speaking of another order of question altogether. What the Order had discussed was what manner of person the city lord's wife should be; what Odren discussed was what her place, first of all, was. Neither of them was wrong; only their angles differed.</p><p>The old man of the Order suddenly smiled and nodded gently: "Lord Odren, that is a fair reminder, and it is one I had overlooked. She should indeed, first of all, be a wife; and only then a city lord's wife."</p><p>Odren inclined his head in return: "And what you reminded me of, Brother, is no less important. She cannot be only a wife, or Riverport will not accept her." The two men smiled at each other.</p><p>There was no victor and no loser, yet many in the hall nodded inwardly, for what they had seen was not an argument but two men completing one question together. After Odren's words fell, the hall was long without a sound. No one felt that he had spoken wrongly, and no one felt that the Order's representative had spoken wrongly either. On the contrary, they all realized that what they were discussing was no longer who — it was the place itself.</p><p>Just then, an old man who had not spoken at all tapped lightly on the table. He was a councilor of great age who seldom took part in daily affairs now; in his youth he had overseen the revision of Riverport's laws, and though he had since withdrawn from the forefront of the council, he still kept his seat. "I think," the old man said slowly, "that we already have two answers." Every gaze turned toward him.</p><p>The old man held up two fingers. "First: she must win the city lord's acknowledgment." He looked toward Odren and nodded gently. Then he raised a third finger. "Second: she must, in the end, bear the responsibilities of Riverport." He looked in turn toward the representative of the Order, and the old man of the Order likewise nodded in acknowledgment. The old man smiled faintly. "Good. Then comes the third question." The hall quieted again, and the old man said slowly: "Who is to judge?"</p><p>At that one sentence, the whole hall sank once more into silence. The old man did not go on; he simply waited in quiet, for this was the true heart of all the questions. Who is to judge? The city lord? The council? The nobility? The chamber? The Order? Or... everyone? No one in the hall was in a hurry to answer, for they knew that this answer would decide Riverport's institutions for decades to come.</p><p>At last the representative of the chamber spoke slowly: "If the council decides, people will say we chose a wife for the city lord in his place." Several councilors nodded faintly, and another nobleman took up the thread: "And if the city lord decides himself, people will say we have no council at all." A few low laughs ran through the hall — light laughter, but it eased the tension that had built up in the air. A representative of the harbor followed on: "And if it is given to the Order—" The old man of the Order at once waved a hand, laughing: "Then from tomorrow, all of Riverport will be coming to the Order with its grievances." At that a true burst of laughter passed through the hall, and even on Lucian's face a faint smile appeared.</p><p>The laughter soon died away, for everyone knew the question was still there: who is to judge?</p><p>Just then, the treasurer, who had not spoken at all, said slowly: "Since anyone who decides alone is bound to leave someone unconvinced — why not..." He paused there, as if thinking, or as if testing the water, "...let everyone look together?"</p><p>The hall fell silent all at once, and several men turned toward him together. The treasurer continued: "Not a vote, and not a nomination. Let everyone who is qualified come forward and stand where all can see them. And at the end—" He looked toward Lucian. "—let the city lord decide."</p><p>No one spoke at once, for at that moment many realized that a new way was slowly taking shape. But it had as yet no name and no institution; it was only an outline.</p><p>Odren leaned back lightly in his chair. For the first time, he did not speak, because he knew that one last step was still missing. In the hall, no one was discussing names any longer; all were discussing rules — and a truly mature institution always comes before its name. The hall returned to quiet, and no one continued the discussion, for everyone knew that the way was on the verge of emerging, and yet still lacked that final step. At last, every gaze fell upon Lucian. Until that moment he had offered no opinion of his own; he had only listened quietly to everything each person had said.</p><p>Lucian rose slowly, and the whole hall quieted with him. He did not answer at once; instead he looked toward the treasurer and asked softly: "If everyone is to look, then what should they be looking at?"</p><p>At that one sentence, the hall sank again into thought. The treasurer was visibly taken aback, for he had not expected the city lord to hand the question back to him. He was silent for a long while, and at last shook his head gently: "I do not know."</p><p>Lucian nodded slightly, without any trace of disappointment; instead he looked out over the whole hall and said slowly: "Gentlemen, we have been discussing all morning, and yet until this moment we still have not mentioned a single name."</p><p>A number of people smiled faintly. It was true: they had discussed an institution all this while, but never a person. Lucian continued: "That is well, because what truly matters today was never a name." He paused, his gaze traveling slowly over the whole hall. "It is the standard."</p><p>There was no sound in the hall; everyone was listening in earnest. "If today we cannot answer what manner of person is fit to become Riverport's city lord's wife, then no matter who it is that finally stands there, there will be those who refuse to accept it."</p><p>When he had finished, the whole hall fell silent again, so silent that even the crackling of the logs in the hearth could be heard with unusual clarity. Just then, the old man of the Order smiled slowly: "My lord, you have not answered us at all today."</p><p>Lucian smiled as well: "Because I do not know the answer either."</p><p>A ripple of surprise passed through the hall, the first of its kind that day, and the old man of the Order looked at him. Lucian said calmly: "If I already knew the answer today, this council would have no meaning at all." At that single sentence, everyone suddenly understood: he had not come today to announce a decision, but truly to hear what every one of them had to say.</p><p>Lucian continued: "So let me ask you all one last question." He looked at each of them in turn, his voice as even as before: "If today Riverport had three young women, all equally outstanding — one born to an ancient noble house, one raised within the chamber, one from an ordinary family — by what would you tell me which of them is more fit to stand in that place?"</p><p>The hall fell into utter silence, and not one person could answer, for without a standard, any answer would become favoritism.</p><p>After who knew how long, old Aldwin suddenly sighed softly, a smile appearing on his face: "So that is it..." Many looked toward him, and the old man said slowly: "All this time we have been discussing the answer. But what should truly be decided first is not the answer; it is—" He paused and looked toward Lucian, and the two men smiled at each other. Then the old man said slowly: "—how the answer is to be found."</p><p>In the hall, nearly every head lifted at once. At that moment no one spoke again, for they had all thought of the same direction.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-23/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-25/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

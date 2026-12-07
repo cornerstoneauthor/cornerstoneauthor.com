@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 27: The Ancient Scroll | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 27: The Ancient Scroll | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-27/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 27: The Ancient Scroll | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 27</div>
+<h1>The Ancient Scroll</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-26/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-28/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">When the morning bell sounded, the gates of the Order of the Sacred Lamp were already open. The morning mist had not yet wholly lifted, and a few young monks were carrying the benches washed the night before back into the courtyard; outside the wall a line had already formed, some of them old people come to receive food, others mothers holding children who had come seeking treatment. A thin smoke rose from the kitchen, and the air was mixed with the smells of bread, herbs, and burning firewood, waking the whole Order earlier than anywhere else in the city. A carriage drew slowly to a stop before the stone steps.</p><p>The old steward climbed down first and turned back to hold the door, while two attendants carried down the last few wooden boxes and set them carefully beside the door — the boxes bore only simple labels, and no crest of the household. Behind the gates of the Order an old monk with hair gone white was already waiting; he did not come forward to meet them, but only waited until the old steward drew near, and then the two men embraced lightly.</p><p>"It has been a long time," the old monk said. The old steward smiled. "Yes — so close at hand, and yet it has been a long time. At least you are still as you were." The old monk shook his head. "There was not so much white hair in those days." The two looked at each other and laughed, and neither raised the past again.</p><p>Elowen stepped down from the carriage and bowed to the old man. He did not hurry to lead her inside, but looked first toward Seren, standing behind her — there was no scrutiny in that gaze, and no curiosity, only the gentleness peculiar to old men. "Welcome back." Seren was momentarily taken aback. "Back?" The old man smiled and nodded. "Some places may count as a return even if one has never lived in them." When he had said this, he turned and led them into the Order.</p><p>Tall oaks grew along both sides of the stone steps, and the morning light fell through the branches onto the ground; a gust of wind passed, and the tree shadows swayed gently. All along the way people kept stopping to greet the old man, and others nodded to Elowen, yet no one showed any particular warmth because she was about to take part in the selection; the people here seemed more concerned with whether the kitchen had enough flour for the day, whether the infirmary still had its herbs, and whether the refugees taken in the night before had rested well. Kael walked last of all; he took a wooden box from an attendant's hands, let no one help him, and carried it inside alone. A young monk hurried after him. "Let us take those." Kael only shook his head. "They are not heavy." The young monk faltered for a moment, but did not press the matter; he picked up another box beside it and walked shoulder to shoulder with him toward the cloister.</p><p>The old steward saw them as far as the central court. It was far quieter here than outside: a ring of cloister enclosed a small garden, and in its middle stood a single white ash tree that had grown there for many years. The old man stopped. "From today on, the household's documents will still be sent over as usual." As he spoke, he placed a small wooden case in Elowen's hands. Inside it lay several seals of different colors, arranged in neat order: the Administration, the Port Authority, the Chamber of Commerce, the Patrol Office, and Odren's own personal seal. The old steward straightened his cuff, his voice as calm as ever. "His lordship said that where these things are kept does not matter. What matters is where, in the end, they are set down."</p><p>Elowen received the wooden case but did not open it at once. The old steward gave no further instructions, only bowed slightly to them all. "There are still matters waiting to be dealt with at the household, so I will leave you here." With that he turned and went, his footsteps gradually vanishing at the far end of the cloister. The white-haired old monk had stood beside them the whole while without interrupting, and only when the carriage had left the Order did he speak again, looking toward the unremarkable stone building on the other side of the central court. "Your rooms are ready. But before you move in, there are some who wish to see you first."</p><p>The stone building was far quieter than the world outside. Tall arched windows drew the morning sunlight into the room, and the light passed over row upon row of dark bookshelves to rest at last upon the great oak table in the center of the hall, a table that had served for many years; the air was filled with the mingled smell of parchment, old wood, and ink. Several white-haired old men sat around the table, each turning the pages of an ancient scroll, and none of them rose at once at their arrival. The old monk who had led the way stopped and bowed slightly. "Grand Elder."</p><p>The old man at the far end of the long table slowly closed the scroll in his hands, his fingertips resting on the page for a moment, as though confirming that it had settled safely back into its place, and only then did he raise his head and let his gaze fall upon the few who had just entered the hall. They were very calm eyes, with no scrutiny in them and no deliberate kindness, yet they made it easy to forget the sound of one's own footsteps all along the way. "Welcome to the Order of the Sacred Lamp." The old man raised a hand to bid them sit, then leaned back in his chair again and waited patiently while the attendants set the freshly brewed hot tea before each person in turn. No one hurried to speak of business, and no one showed the least urgency over the selection or over Riverport's affairs of late; instead the talk drifted from the weather along the road, and the refugees the Order had recently taken in, slowly on to the cold wind that had come to the north unusually early this year.</p><p>Elowen soon discovered how different this place was from Odren's study: at the household, every conversation carried a clear purpose, but here no one was eager to steer the talk toward what they truly wished to say. Only when the fragrance of the tea had slowly spread through the room did the Grand Elder gently push a letter, sealed with sealing wax, from beside his hand toward the center of the table. He raised his teacup and took a small sip, his gaze moving slowly across the elders seated along both sides of the long table, as though seeking their assent. The elder by the window smiled first. "Well then — it seems it falls to me to tell her." As he spoke he set his quill back beside the inkwell and leaned back a little. "The truth is, when the council of elders first discussed your name, I voted against it."</p><p>Elowen was somewhat surprised. The elder, as though he had guessed at her reaction, smiled all the more deeply. "Not because there is anything wanting in you — only that you are too young." He turned his head to look at another elder seated across from him. "As I recall, I was not the only one who opposed it at the time." That elder made no answer, only nodded slightly and turned a page of his book. Elowen asked, "And afterward?" The elder did not answer at once, but looked toward the Grand Elder; the Grand Elder still did not interject, and so the elder went on with a smile. "Afterward, we decided to do nothing at all. Neither to see you nor to test you — we believed the Creator would give us our answer." The Grand Elder gently pushed the letter of recommendation before Elowen, without urging her to take it. "This past year, we have in fact kept hearing news of you, all along."</p><p>He spoke very calmly, as though he were speaking of the weather. "Not because we deliberately kept watch over the city lord's household," the Grand Elder said with a slight smile, and as he spoke he looked out of the window — in the courtyard, a monk was helping several refugee children mend a small broken wooden cart — "but because you kept coming to the Order. Sometimes you came with Odren to visit the sick, sometimes only to deliver a few documents, and sometimes for no errand at all, only to sit for a while. Later, we came upon a very strange thing. More and more people in this city have come to know you. The merchants know you, the patrol knows you, the people of the port know you, and even the old folk who live in the south of the city know that at the city lord's household there is a young girl who is willing to sit down and listen while they tell some small matter, already told many times over, through to the end once more. Later, when a few of us elders talked this over, someone said, 'She will make a fine official one day.'" The Grand Elder drew his gaze back from the window and paused, looking with a smile at an elder seated beside him. Elowen had listened quietly. That elder shook his head, laughing. "I never said that."</p><p>A few soft laughs rose in the room, and the Grand Elder laughed too. He offered no further explanation, but only looked at Elowen. "Yes — what you said at the time was, 'Let us hope she does not turn into an official.' Riverport has never lacked clever people, nor has it lacked people who can manage affairs; what grows ever rarer are those who stand beside power every day and can still earnestly listen to another person finish what he has to say." The Grand Elder gently set the letter of recommendation before her. "So the one we recommend today is not a person of great ability. We recommend one who, to this very day, has not forgotten who other people are — and we believe this is the answer the Creator has given us."</p><p>When the Grand Elder's words had fallen, the room grew quiet again. Elowen looked down at the letter of recommendation in her hands; the emblem of the Sacred Lamp on the wax seal shone with a warm luster in the morning light. She did not put it away at once, but held it up in both hands and bowed solemnly to the elders on the far side of the long table. "Thank you." Her voice was not loud, yet it was enough for everyone in the room to hear. "I do not know whether I am worthy of this trust, but I will hold it in earnest, and I will hold in earnest the charge you have given me today." The Grand Elder nodded slightly and said nothing more — some promises, by their nature, need no answer from anyone else.</p><p>At just that moment, a soft knock came from outside the door. The old monk who had led them in pushed open half of the wooden door and bowed toward the room. "Grand Elder, the sisters charged with the rites of the selection and with the affairs of the Order have arrived, and are waiting in the cloister outside." The Grand Elder smiled and nodded, then let his gaze fall upon Elowen once more. "From today onward, you will be far busier than before. Since the Order has resolved to recommend you for the selection, it ought also to help you grow familiar with all that you will have to face. They have already waited some while — do not keep your guests waiting." Elowen bowed to the elders once more, put the letter of recommendation carefully away against her breast, and only then turned and walked toward the door.</p><p>When Kael saw her rise, he stood up as well. He had taken only a single step when the young monk outside the door came to meet him with a smile. "Kael," he said, pointing toward the far side of the cloister, "a few benches that were brought in yesterday afternoon have still not been mended. I can never quite manage them on my own — if it suits you today, could you come and take another look at them with me?" Kael glanced in the direction of his finger: several benches stood taken apart in the shade of the trees, and beside them lay a stack of newly delivered timber. He did not answer at once, but turned back to look at Seren. Seren nodded slightly, her face wearing its accustomed gentle smile. "I will come and find you in a little while." Only then did Kael turn back and nod to the young monk. "All right." The sound of their footsteps soon vanished at the far end of the cloister.</p><p>The door had not been fully closed, and the morning breeze drifted slowly into the hall, lightly lifting a few open scrolls at the corner of the table. The elder by the window reached out to hold a page down, and another rose to fill the emptied teacups with hot water again; no one hurried to speak. Only when the footsteps outside had gradually faded away did the Grand Elder rise slowly and gently close the half-open wooden door. The door shut without much of a sound; it only closed off the stir of the courtyard outside, and that conversation of a moment ago, about Riverport and the selection, seemed to have been left behind on the other side of the door along with it, as the whole hall settled once more into the Order's own quiet.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-26/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-28/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

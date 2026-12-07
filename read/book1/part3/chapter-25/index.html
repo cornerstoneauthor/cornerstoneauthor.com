@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 25: What the House Keeps | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 25: What the House Keeps | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-25/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 25: What the House Keeps | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 25</div>
+<h1>What the House Keeps</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-24/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-26/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">Odren, silent all this while, at last rose gently to his feet. He looked at no one, only at Lucian, his voice as steady as ever: "My lord, if the council has no objection, I propose—" He paused; it was the first time that day he had spoken a view truly his own. "—that the administration draw up a charter for the selection, that the council deliberate on it together, and that it be given at the last to the city lord for his decision."</p><p>No one spoke, for at that moment the selection was no longer any one man's idea; it was an institution the whole council had reasoned out together.</p><p>Every gaze in the hall turned to Lucian. He did not answer at once; he first looked at Odren, and the two men said nothing — there was only a glance exchanged between them. Then he nodded slowly: "Granted."</p><p>It was a single word, with nothing more, yet everyone in the hall knew that from that day forward, Riverport would welcome a new city lord's wife. Only, no one knew who it would be that finally stood there.</p><p>Outside the council hall, the afternoon sun had already crossed the bell tower and cast long shadows across the stone pavement. The councilors came out of the hall in twos and threes, some walking and talking in low voices about the last matter of the day, others only nodding to those they knew before going each their own way.</p><p>No one raised their voice in discussion, yet everyone knew that from that day, Riverport would enter a new season of its life. Lucian did not linger; as usual, after a few brief words with several of the elder councilors, he left the council hall alone. Odren did not go with him either, but returned to the administration to settle several matters that had piled up, and only toward evening did he take a carriage back to his residence.</p><p>* * *</p><p>The carriage had barely come to a stop when the old steward was already standing at the gate. He took the cloak Odren had removed, shook the dust from it lightly, and handed him a cup of hot tea that had been prepared beforehand: "You must be tired, my lord."</p><p>Odren nodded and took the cup, the warm steam rising slowly. The two of them walked one behind the other through the corridor, and on the way neither of them mentioned the council. The courtyard was as quiet as it always was: servants were trimming the shrubs in the garden, the smell of dinner was already drifting from the kitchen, and several young servants hurried past on the other side carrying a stack of newly delivered ledgers. Everything was no different from usual, except that the old steward noticed Odren was walking a little more slowly today than he ordinarily did. He did not hurry him, nor did he ask; he only kept him company in silence — after several decades together, many things no longer needed words.</p><p>The door of the study stood half open, and a lamp was lit within. Elowen was sitting at the long table by the window, sorting the documents that had been delivered that day into their different kinds. She had formed habits of her own: what required Odren's personal decision went on the left, what could be handed to the administration for handling went on the right, and there were a few more on which she had already written her recommendations, waiting only for Odren's return to confirm them.</p><p>Hearing footsteps, she set down her quill and rose to make her courtesy: "Uncle."</p><p>Odren glanced at the documents on the table and did not speak at once. He picked up the topmost one at random and opened it, then looked at the annotations beside it, and a smile almost too faint to notice appeared in his eyes: "Are these your recommendations?"</p><p>"Yes."</p><p>"Why have you arranged them so?"</p><p>Elowen explained her thinking calmly, from the caravans' itineraries to the hours of unloading at the harbor, and then to the shifting of hands between the two warehouses, without a single superfluous word. Odren listened in silence to the end, then set the document back on the table: "Well done."</p><p>He had spoken only two words, but Elowen knew that from him, this was already high praise. For more than a year, Odren had seldom praised her; when he said "Well done," it usually meant that the matter could now be entrusted to her with an easy mind.</p><p>The room fell quiet again, the logs in the hearth giving off faint crackles. Odren walked to the window and looked out at the sky slowly darkening; he was silent for a moment before he spoke, unhurriedly: "The council is over."</p><p>Elowen nodded gently. She did not ask about the outcome, for she knew that if Odren had raised it of his own accord, it meant a decision had been reached that day.</p><p>"The selection has been formally approved."</p><p>This time, Elowen did not answer at once. She stood quietly there, her gaze lowered a little, as if digesting words she had awaited for a long time. She knew this day would come sooner or later; only, now that it had truly arrived, a complicated feeling she could not name still rose in her heart.</p><p>Odren turned around, his tone as even as before: "From tomorrow, you will move to the Order of the Sacred Lamp."</p><p>Elowen at last raised her head. It was not the place that surprised her; what truly took her aback was the timing: "So soon?"</p><p>"Now is exactly the right time," Odren said slowly. "To go on living here would not be fair — not to you, and not to the other candidates." He went to the bookshelf, took out a document that had already been sealed, and set it on the table. "From now on, the administration will still send certain matters to the Order. Whether to deal with them will be for you to decide; and if you decide to deal with them, how to deal with them will also be yours to decide."</p><p>He spoke very calmly, yet Elowen heard what lay beneath it. For the past year and more, she had been learning how to carry out the things Odren assigned to her; from this day on, no one would tell her what she should do. Odren had simply laid one matter before her; whether to accept it or refuse it, what method to use, what consequences to bear — all of it would be her own responsibility. This was trust, and it was also responsibility.</p><p>Elowen looked at the document on the table and drew a soft breath: "I understand."</p><p>Odren nodded and did not pursue the subject further; he believed she had understood.</p><p>Night had deepened. Elowen did not hurry to pack the things she would need to take with her the next day; she went to the window and pushed the half-open casement a little wider. The night wind came through the courtyard, stirring a few documents on the corner of the table that had not yet been put away, and far off, the oil lamps along the corridor were lit one after another, wrapping the whole residence in warm and quiet light.</p><p>She had lived here for more than a year. In that year she had walked nearly every corner of the residence: which rooms were for visiting lords, which courtyards no one usually passed through, where along which corridor the old steward liked to stop and give his instructions, and at what hour Odren usually ended his day's work — she knew all of it as familiarly as her own life.</p><p>When her gaze crossed the courtyard, she saw the small courtyard on the other side, the place where Seren lived. Between the two courtyards there was only a little path paved with green stone; at a brisk pace it was a matter of a few dozen steps. For some reason, this sight, familiar as it was, made her pause. She suddenly realized that she could no longer remember when she had last sat there for a whole evening.</p><p>When she first came to Riverport, she had gone over almost every day. By day she followed Odren and learned the work of government; by evening she would take a book in her arms, or a few documents she could not make sense of no matter how she looked at them, and go to find Seren. Most of the time it was she who talked, while Seren only listened quietly; now and then Seren would say a few words, and somehow those words could let the anxieties that had tangled around her for a whole day slowly come loose. Later, Odren began truly to place his affairs in her hands.</p><p>At first she only sorted documents for him; later she began to take part in receiving the chamber's delegations; later still, she would occasionally handle a few uncomplicated external matters on his behalf. The documents delivered to her table grew thicker and thicker, the people coming and going at the residence grew more and more numerous, and she slowly became able to make judgments on her own — and slowly discovered that a day's hours never seemed to be enough.</p><p>Several times she had already walked out of her door, meaning to go and find Seren, only to be called back in the corridor by the old steward; sometimes a representative of the chamber had come on a sudden visit, sometimes new word had arrived from the harbor, and a few times Odren had just finished his own work and wished to hear her view of some document. When such things had happened often enough, she grew accustomed to telling herself: no hurry — wait until this busy stretch is over, then go. But that stretch, it seemed, never ended.</p><p>Strangely, they had not grown distant because of it. At breakfast and at dinner each day there were always a few times when they would meet; now and then, passing each other in the courtyard, they would stop and exchange a few words with a smile. Sometimes Seren would even bring bread fresh from the kitchen to her door, and then slip quietly away. Everything was no different from how it had always been. And precisely because of that, Elowen had never felt that anything between them had been lost.</p><p>Until tonight. She looked at that little courtyard, near enough almost to reach out and touch, and only then suddenly realized that those brief encounters had, at some unknown point, taken the place of the long, quiet conversations of the past. She had learned how to order the affairs of a great household, how to deal with the chamber and the nobility, and she had grown ever more able to bear the responsibilities Odren entrusted to her. But one thing had quietly faded away amid all the busyness — she had not, for a long time, sat down in quiet and truly listened to the voice of her own heart. And in the past, whenever such a time came, she had always gone to find Seren.</p><p>Elowen closed the window gently. The room fell quiet again, with only the fire in the hearth making its faint crackling sound. She looked at the document on the table, the one bearing the arrangement of the Order of the Sacred Lamp, and suddenly smiled a little. This time, it was probably not so much that she was moving to the Order; it was more as if she finally had the chance to return to a place she herself had long neglected.</p><p>* * *</p><p>The next morning, the residence woke earlier than usual. The kitchen lamps were already lit, and the fragrance of bread coming out of the oven drifted slowly along the corridor. Several servants crossed the courtyard carrying freshly washed linen in their arms; the gardener was trimming the hedge that the wind had disordered in the night, and from far away the faint sounds of the stable could be heard. For the people who lived here, it was only the most ordinary of mornings.</p><p>When Elowen pushed open her door, the old steward was already standing at the far end of the corridor. In his hands there was no tray and no breakfast, but a bundle of files tied neatly with fine cord. Seeing Elowen come out, he only nodded slightly, as on countless mornings before, and handed her the top two: "These arrived last night."</p><p>Elowen took the files, and her gaze swept naturally over the covers: one came from the East Harbor chamber, the other from the patrol office. She opened the first page as she walked, and unconsciously slowed her steps. The old steward did not hurry her; the two of them walked slowly forward along the corridor in this way. Sunlight climbed little by little over the roof, dividing the long stone corridor into alternating bands of light and shadow, and the servants who passed them would stop and make their courtesies before going on with their own work.</p><p>"Has Lord Odren seen these already?" Elowen did not look up.</p><p>"No," the old steward answered calmly.</p><p>Elowen's page-turning stopped for a moment. She at last raised her head and looked at the old man. The old steward smiled and placed the remaining files into her arms as well: "It will be the same from now on." He said it as if he were conveying the most ordinary of matters.</p><p>"These affairs will continue to be sent to you here. As for which of them need to be dealt with, which can be set aside, and how they are to be handled — my lord has left no instructions at all."</p><p>Elowen lowered her head and looked at the documents in her arms. She knew these files well: the paper, the seals, the sealing wax, even the color of ink each office used — she could tell them all apart at a glance. What was strange was another thing: today, for the first time, they came without answers.</p><p>The old steward walked on and said nothing more. Passing the garden, he stopped and had the gardener trim away a branch that was blocking the path; at the kitchen door, he lent a hand and helped the young cook carry in a basket of vegetables that had just been delivered. When he came back to the corridor, Elowen was still standing there, and had not opened the next file. The old man did not press her; he only glanced toward the other side of the courtyard: "The rooms at the Order have been made ready. Whenever you are prepared, you may go over."</p><p>Elowen nodded gently. She gathered the files into order and was about to walk on when she found she had already come to the fork in the corridor. To the left lay the way to the administration; to the right was the little courtyard where Seren lived. She stood for a while. The morning wind stirred the documents in her hands; the topmost page lifted slightly at one corner, then settled slowly back. The old steward had already walked far away; he did not look back, nor did he remind Elowen of what matters she still had to do that day.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-24/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-26/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
