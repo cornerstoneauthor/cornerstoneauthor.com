@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 29: Holes in the Map | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 29: Holes in the Map | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-29/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 29: Holes in the Map | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 29</div>
+<h1>Holes in the Map</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-28/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-30/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">From that day on, Seren appeared in the library every day. The life of the Order was far simpler than she had imagined, and far longer, too: after the morning bell sounded, the elders would come one after another to that reading room which had been their companion for several decades — some bringing the scroll they had not finished the day before, some bringing annotations written during the night, and some carrying nothing but a cup of hot tea already brewed, to sit in their accustomed places and wait quietly for the others to arrive. They were seldom in a hurry to turn to the next page; more often, a single passage of text was enough for several of them to talk over for an entire morning: one would recall something he had lived through in his youth, another would share the struggle in his own heart when he last answered the Echo, and another would admit frankly that he had been reading for decades and had only the day before understood, for the first time, a most ordinary sentence. No one was in a hurry to reach a conclusion on another&#x27;s behalf: if a question had no answer, they would gently close the book and go on with it the next day; and if a sentence persuaded no one, they would walk together into the chapel and leave it with the Creator in prayer.</p><p>Seren gradually came to love this way of life. She still asked a great many questions, and she would slowly tell the old men of every answering echo she had experienced along her road; many things she had in the past only lived through, without knowing how she ought to understand them, while the elders, as they read the scrolls, discovered more and more that those writings which had accompanied them for half their lives could still, even today, cast light upon new roads. Sometimes it was Seren who asked the questions; sometimes it was the elders who gathered around her, together recalling the handwritten notes left behind by Keepers who had departed many years before. Day by day, the pages in the library turned; the prayers in the chapel remained as quiet as they had ever been. The Order did not become some other place because of this young girl&#x27;s coming, yet it quietly gained a kind of expectation it had never had before — those who had spent half a lifetime reading the ancient scrolls suddenly felt as though they had returned to their own youth, for they had begun to believe that what was recorded in those scrolls was not a history that had already ended, but a Creator who, to this very day, still leads humankind.</p><p>* * *</p><p>Autumn came to the north first.</p><p>In Riverport the mornings had gained only one more layer of thin mist; the port still woke at the sound of the bell, and ships laden with grain and timber drew slowly in to shore along the Elaris River. But if one followed the northern trade road beyond Whitestone, and traveled on to the northeast for ten days and more, the season seemed as though someone had pushed it forward by a whole notch. The woodlands had yellowed over great stretches, the long grasses on the hillsides lay bowed in the wind, and the thin frost laid down in the night still hid on the shaded side of the road well into the morning. In just such a wind, a company of riders was galloping toward the northeast.</p><p>They had already changed mounts three times. The rider at their head wore a gray-blue cloak, its collar and shoulders covered with the dust of the road, and beside his saddle hung a silver emblem — a falcon with wings spread, stooping to seize a newly risen sun. Whenever the people at the relay stations along the way caught sight of that emblem, they would lead out their best horses ahead of time; no one asked where the riders had come from, and no one tried to pry into the news they carried.</p><p>Against his breast the rider carried two letters: one from an agent Aster had placed upon the southwestern trade road, and the other from the Military Office at the northeastern border. Neither letter was new in itself; what had truly driven the messenger to ride back to the capital for five days, without changing his clothes and without halting for the night, was the list enclosed within the second letter, a list only just confirmed.</p><p>In the past year and more, lists of this kind had appeared many times.</p><p>After the former city lord&#x27;s wife had left Riverport, Aster had sent out no few small companies along the several roads by which she might have returned — some charged with meeting her, some only with confirming whether the roads were safe, and some that went deep into mountain country seldom entered by men of either side, hoping to find the one who had vanished from Riverport&#x27;s public sight. In the end, most of them returned: some had found nothing at all, some brought back accounts that contradicted one another, and some had wandered in the wilderness for months, only to prove at last that a certain road led nowhere. And some never returned at all.</p><p>At first, such losses of contact drew no particular attention. The northern lands were vast, and the winters long; a fall of snow upon a mountain road, a pack of wild beasts, or even a wooden bridge suddenly snapped could make a few men vanish from the map altogether. As time went on, those names were transferred, one by one, into the register of the missing; the families they had left behind received their allowances, and the Military Office sealed the records away, to wait for an answer that might one day — perhaps — never come.</p><p>The company at the Gray Rock Ridge had fared the same. Only of late, when the people of Riverport had begun to ask who had once appeared in that place, had a record that had lain silent for several months been brought out again.</p><p>Far away, great stretches of white birch forest had been dyed by the autumn into a dazzling gold; seen from a distance, they were like a flame burning quietly, and the royal capital of Aster lay beyond that flame. Mountains ringed the city round about; its lofty walls rose tier upon tier, following the lay of the land, and the deep blue banners of the royal house snapped and streamed in the north wind. Here one could scarcely hear the noise of caravans coming and going; there was more, instead, the clash of iron, the neighing of warhorses, and the sound of the military horns that rang out punctually every day.</p><p>When the messenger passed through the third city gate, the exercises on the training ground had not yet ended, and several hundred soldiers were rehearsing the most basic transitions of the shield wall. The man upon the high platform wore no crown, only a dark gray robe for training, with his cloak slung carelessly behind his shoulders; he was not seated anywhere, but stood at the edge of the sand, his gaze resting the whole while upon those young soldiers. Now and then he would step down from the platform and nudge with the toe of his boot a wooden shield that had been set down in the wrong place, or set an officer&#x27;s stance right with his own hand. No one grew tense on account of his station; it was plain they had long been used to such things.</p><p>When the training ended, the young officers gathered around the formation they had just been drilling and went on with their argument: some maintained that the line ought to be drawn in, while others held that the wings should be spread out in advance. The man did not join their discussion at once, but only listened quietly for a while; at last he picked up a stick and drew a fresh line of advance upon the sand. The argument soon ceased; the officers gazed at the figure on the ground and began to work through the problem anew. Only then did the rider, who had waited for a long time at a distance, come forward at last, sink to one knee, and lift the two letters high above his head.</p><p>&quot;King Aldric.&quot;</p><p>The man took the letters, but did not open them at once; he only glanced at the stamp upon the sealing wax. &quot;The southwest.&quot; The rider nodded.</p><p>&quot;And the Military Office.&quot;</p><p>The man gave a soft sound of assent and tucked the letters away inside his cloak. &quot;To the study.&quot; With that, he left the training ground. The whole affair had taken no more than a few sentences, yet no one felt he had been slighted by it: the officers gathered again around the sand to continue the question they had not finished, and the soldiers in the distance had already begun the next round of exercises, as the clash of wooden shields echoed once more throughout the whole palace.</p><p>The study was very quiet. Upon its walls hung no portraits of the kings of ages past; in their place was a single enormous map of the continent that covered an entire wall — rivers, mountain ranges, trade roads, border fortresses, and the roads newly built within the last ten years all marked out with care in different colors — and beside it stood several wooden boxes filled with wooden markers.</p><p>The man took off his outer robe, laid the two letters upon the table, and only then opened the first of them. The letter was not long; when he had finished reading it, he merely set it down beside the map, and then opened the second. This time he read far more slowly. There was no sound in the room, only now and then the horn from the training ground outside the window, and the wind stirring the edge of the map, lifting one corner lightly before letting it settle back upon the desk. After a long while, he folded that letter up again. No one knew what he was thinking; his gaze rested only upon the southwest of the map, upon that unremarkable tract of mountain country near the Gray Rock Ridge.</p><p>Then he opened a wooden box beside him and took out several black wooden markers: the first he set down at the Gray Rock Ridge, the second upon an old trade road farther north, and over the third he paused for a moment before setting it among the mountains to the west. Those were the places where men who, in the past year and a half, had never returned, had last been seen. He gazed at those markers for a long time, unmoving.</p><p>Only when a soft knock sounded at the door, and an attendant said in a low voice, &quot;The chief of foreign affairs, the border commander, the treasurer, and the chief of the Military Office have all arrived.&quot;</p><p>The man did not turn his head, his gaze still resting upon the map. &quot;Show them in.&quot;</p><p>The chief of the Military Office was the first to approach the map. He did not reach out at once to touch those wooden markers, but only bent slightly forward, following with his eyes the mountain ranges of the continent&#x27;s southwest. The Gray Rock Ridge, the Frost River, Birch Vale — those names he had held in memory for many years; each place answered to a company that had never returned, and to a dossier in the archives of the Military Office that had never been sealed away. For a year and a half they had gone on sending men out to search for the missing, and men had gone on bringing back accounts that contradicted one another, yet to this day those places remained like holes in the map: however much manpower was poured into them, no one could truly know what had happened there.</p><p>The chief of foreign affairs did not approach the map at once. He picked up the two letters on the table once more and read them through from the first page to the last, more slowly even than the first time, as though the things that truly matter are never written in the most conspicuous places, but lie hidden among the details most easily passed over. When he had set the letters back upon the table, there was still no one speaking in the room; there was only the sound of wooden shields clashing upon the training ground outside the window, stroke after stroke, steady as the swing of a pendulum.</p><p>&quot;Riverport has begun its investigation.&quot; His voice was not loud, yet there was no hesitation in it.</p><p>King Aldric nodded slightly but made no reply; he only took one more black wooden marker from the box and set it down in the very center of the map. The place where that marker came to rest was Riverport itself. The four markers stood apart from one another across mountains, rivers, and long trade roads, and to all appearances had no connection whatsoever — yet it seemed, too, as though they were slowly being strung together by a thread that no one could see.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-28/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-30/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

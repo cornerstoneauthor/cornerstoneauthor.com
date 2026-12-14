@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 32: An Autumn Rain | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 32: An Autumn Rain | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-32/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 32: An Autumn Rain | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 32</div>
+<h1>An Autumn Rain</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-31/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-33/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">The Aster mission entered the lands of Riverport in the middle of an autumn rain that had already lasted the better part of a day.</p><p>The trade road running down from the northeast had turned to mire under the rain, and the wheels rolled slowly along the deep ruts left by the caravan that had gone before, until at last the ground opened out ahead of them and the farms and storehouses along the road began to crowd closer together, and they saw for the first time the great river that ran across the Riverport plain.</p><p>The chief of foreign affairs, who led the mission, halted the train once along the way. The guards checked again the wooden casket that held the letter of credence, the drivers scraped the mud from the axles, and several horses that had been too long on the road were changed at the roadside. Beyond that point, the land was no longer Aster&#x27;s.</p><p>Before long the checkpoint north of Riverport appeared through the curtain of rain. The guards inspected the goods and the travel papers as a matter of course, until they saw the royal seal upon the casket; then they lifted their heads and looked the mission over again, standing there in the rain.</p><p>Word of them reached the city faster than they did.</p><p>When the rider sent by the guards of the north gate passed down the long rain-washed streets, most of the people in the city still had no idea what had happened. The rain, which had fallen for the better part of a day, had washed the streets until they shone; water dripped steadily from the awnings thrown up before the shopfronts, and several wagons up from the harbor quarter had jammed together at a crossing, their drivers standing in the mud in straw raincoats, arguing over who should go first. The rider had to slow again and again, picking his way through the press of people and horses, and by the time he had crossed the stone bridge into the inner city, the Aster mission was still waiting at the northern checkpoint for the last of its papers to be cleared.</p><p>The document stating the mission&#x27;s identity was soon delivered to the city lord&#x27;s residence.</p><p>Lucian was listening to the harbor officer&#x27;s report on the autumn grain ships. The rain had put several of the temporary storehouses out of use, and on the south bank two ships still lay unloaded because of the risen water; a good number of ledgers already lay open upon the desk. When the attendant came in, Lucian did not stop at once, but only gestured for the document to be set aside, and did not reach for it until the harbor officer had finished the last item concerning storage that needed to be reallocated. Odren was there as well.</p><p>Lucian read it through once, said nothing, and handed it to him. Odren read more slowly than he had.</p><p>Aster had made no attempt to hide its purpose. The mission had come in the King&#x27;s name to ask Riverport to release the Aster soldiers currently held in its custody, and to allow the mission to escort them back to the northeast. Among those who had come were the royal chief of foreign affairs and several officers charged with confirming the men&#x27;s identities; as for what had happened at the Gray Rock Ridge, the formal letter of credence would be presented once they had entered the city.</p><p>Odren set the document back on the desk. &quot;Sooner than I expected.&quot;</p><p>Lucian picked up the ledger the harbor officer had left behind and turned a page. &quot;They have been missing this long. It is no surprise that Aster has sent someone.&quot;</p><p>&quot;It is no surprise that someone has come,&quot; Odren said. &quot;That the royal house itself has come is a different matter.&quot;</p><p>Lucian glanced up at him. &quot;If the men we were holding were ordinary merchants, of course it would not have.&quot;</p><p>Odren smiled and did not argue the point further. He went to the window and looked out at the courtyard through the rain-wet glass. Several servants were carrying wooden crates through the rain from beneath the covered walkway into a storehouse, and the wheels of a cart rolled over the stone road, leaving two tracks that the rain quickly filled again.</p><p>&quot;They want their men, and we hold their men,&quot; he said. &quot;At the least, there is something to talk about.&quot;</p><p>&quot;There was always going to be a talk.&quot;</p><p>Lucian closed the ledger and at last drew the document toward him again. &quot;Have the north gate admit them with the ceremony due to a mission. Their guards may keep their swords; long weapons and spare bows and crossbows are to be left in the storehouse of the wayhouse. Let the numbers be registered clearly, and do not make things hard for them on purpose.&quot;</p><p>The attendant noted the order down. Lucian thought for a moment, then added one more sentence: &quot;Do not increase the guard on the streets.&quot;</p><p>Odren turned his head. &quot;You are afraid they will misunderstand?&quot;</p><p>&quot;I am afraid our own people will misunderstand first.&quot; This time Odren did not smile.</p><p>After the attendant had taken the order and gone, the room quieted again, until nothing was left but the dense sound of the rain beyond the window. Lucian folded the document and pressed it beneath several ledgers that still awaited his attention, then sent for the harbor officer waiting outside to be brought back in. The autumn grain ships still needed unloading. The men of Aster could wait until the afternoon.</p><p>* * *</p><p>When the mission truly entered Riverport, the rain had eased a great deal. In accordance with the orders sent down from the city lord&#x27;s residence, the north gate had not closed its other passages; caravans and travelers still moved slowly in and out on the far side, making only a little more room as the mission passed. The cloaks of the Aster knights had darkened with rain, and their warhorses, after the long muddy road, had long since lost the neatness they had set out with; only the unassuming royal seal on the side of the carriage made a few of those by the roadside who recognized it stop and look twice.</p><p>The chief of foreign affairs paid those looks no mind. Beneath the gate he completed the registration, surrendered the weapons that were to be sealed away, and confirmed that not one of his company was missing before he mounted again. The Riverport official charged with receiving them was already waiting; the two men were plainly not meeting for the first time, and after the courtesies they even exchanged a few words about the weather, before the party set off toward the wayhouse under the escort of several city guards.</p><p>No one had cleared the streets, and the places they passed remained crowded. Porters from the harbor quarter pushed handcarts laden with sacks past the party; two apprentices squeezed under the eaves of a bakery to keep out of the rain; a wagon heaped with wooden barrels had sunk a wheel into a muddy hollow by the roadside, and several drivers were straining together to haul it out. Farther along, at a street corner, hung the notice of the Selection that the city lord&#x27;s residence had published not long before; the rain had dampened its edges, yet there were still people standing under umbrellas to read it. The chief of foreign affairs glanced toward it as he passed.</p><p>The party did not stop. Only after the whole mission had passed through did the cries of the vendors and the sound of wheels return around the gate, and the road that had briefly made way for them was soon filled again with merchants, livestock, and goods. Only the news that the Aster mission had entered the city went on ahead down those streets, faster than the carriages.</p><p>By the time Elowen came out of the Order&#x27;s library, even the old brother in charge of the kitchen had heard of it. She carried two ancient scrolls she had just returned against her chest, and when she heard someone at the far end of the corridor mention &quot;Aster,&quot; she slowed her steps without thinking.</p><p>Seren was sitting by the window. These days she stayed there at this hour more often than not. The morning readings were over, the Grand Elder and the two other elders had gone to the rear courtyard, and on the table still lay ancient scrolls that had not been put away and several clay cups that had held water. She was bent over one scroll, arranging its loosened parchment leaves, and only raised her head when she heard the footsteps.</p><p>Elowen set what she carried down on the table. &quot;The Aster mission has arrived.&quot;</p><p>Seren plainly had not heard. Her hand paused. &quot;What have they come for?&quot;</p><p>&quot;For the men who were captured, most likely.&quot;</p><p>Elowen drew out the chair beside her and sat down. What she knew was little more than the talk in the kitchen: that the men who had come were of very high standing, that they carried a letter of credence, and that the city lord&#x27;s residence had already arranged for them to lodge at the wayhouse in the northern district. What the letter said, and how the city lord meant to answer it, no one outside knew, of course.</p><p>Seren nodded and lowered her head again, slowly settling the parchment leaf back into its place. Elowen watched her for a while. &quot;Are you not worried?&quot;</p><p>Seren raised her head, as if she did not at once understand why she was being asked. &quot;The men of Aster have come.&quot;</p><p>&quot;Mm.&quot;</p><p>&quot;And the men from the Gray Rock Ridge are still being held.&quot;</p><p>Seren thought for a moment. &quot;So they have come to take them back, haven&#x27;t they?&quot;</p><p>Elowen had been about to say something more, but in the end she smiled instead. &quot;I hope that is all it is.&quot;</p><p>A bell sounded from the corridor outside; the prayers in the rear courtyard were about to begin. Seren finished arranging the last parchment leaf, rose, and gathered the scrolls on the table into her arms, and Elowen stood with her, and the two of them walked out together. When they reached the end of the long corridor, the rain had stopped; the water gathered on the eaves still fell, drop by drop, into the stone channel, and the old tree at the center of the courtyard had been washed exceptionally clean.</p><p>At that moment the bells of the city rang as well. It was no alarm, only the striking of the afternoon hour. And so the harbor went on unloading, the Chamber of Commerce went on checking its accounts, the city lord&#x27;s residence went on preparing to receive its guests from the northeast, and the people of the Order walked into the prayer hall as they always did.</p><p>On the morning of the second day, following the ceremonial forms of Riverport, the Aster mission formally presented King Aldric&#x27;s letter of credence to the city lord&#x27;s residence. On that same day, the Selection of the city lord&#x27;s wife entered its first open round. Since the institution had been announced, the candidates who had truly reached the final list were not many. Riverport had not made of it a festival for the whole city to watch: no high platform had been raised before the city lord&#x27;s residence, and no candidates stood before the crowds to receive their cheers. Under the rules published beforehand, the first round was conducted by representatives sent jointly by several of the city&#x27;s principal councils and bodies — the Chamber of Commerce, the harbor office, the city defense, several important families, and the Order all held seats — and the candidates were to enter the council chamber one by one and answer questions before these people. The questions were not made known in advance.</p><p>When Elowen learned of this, she was already standing outside the city lord&#x27;s residence. The traces of the morning rain had not yet fully dried; thin streams still ran in the drainage channels at either side of the stone steps. Several carriages drew up one after another before the gate, and the candidates descended from them, some accompanied by elders of their families, some with maids and stewards behind them, and two who plainly knew each other already and were talking quietly together before they went in. Elowen stood beside the Order&#x27;s carriage and watched for a while. She had brought no maid.</p><p>The old brother who had come with her had no intention of entering the city lord&#x27;s residence either; after she stepped down, he only straightened her shawl for her and glanced at her sleeve, slightly creased from the ride. &quot;Nervous?&quot;</p><p>Elowen considered it. &quot;A little.&quot;</p><p>The old brother laughed. &quot;Good, then.&quot; She laughed too.</p><p>The attendants of the city lord&#x27;s residence had begun to check the list of names, so Elowen bowed to the old brother and turned and climbed the stone steps. At the gate she heard the wheels begin to turn again behind her; she did not look back, but went in with the other candidates into that building which she had visited several times before, and which today seemed wholly different.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-31/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-33/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

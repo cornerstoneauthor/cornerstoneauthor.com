@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 31: The Wooden Sword | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 31: The Wooden Sword | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-31/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 31: The Wooden Sword | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 31</div>
+<h1>The Wooden Sword</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-30/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-32/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">The boy nodded and tried again. This time the movement was far steadier. King Aldric laid a hand lightly on his shoulder. &quot;That is enough for today.&quot;</p><p>The boy nodded and was about to leave when, as if remembering something, he looked back at the map on the table. Riverport&#x27;s place still lay in the afternoon sunlight; the piece that had just been put back into the box could no longer be seen, but the map remained spread across the desk, as if waiting for the next time someone unrolled it again.</p><p>&quot;Father.&quot; King Aldric turned and looked at the boy standing in the doorway.</p><p>&quot;Will I go to Riverport one day too?&quot;</p><p>He did not answer at once. He only set the wooden box gently back in its place and, as he did so, pressed flat the slightly curled corner of the map. Outside, the recruits had ended their day&#x27;s drills, and the sound of their even steps was receding slowly from the training ground; the wind swept over the palace&#x27;s high walls, and the deep blue royal banner unfolded high above, giving out a low, long sound. Only then did he look at his son again. &quot;You will.&quot; His voice was not loud. &quot;One day.&quot;</p><p>The boy smiled, as if he had heard the most natural thing in the world. He lifted the wooden sword, waved to his father, and ran out of the study, his light footsteps vanishing down the far end of the corridor. The door did not close firmly at once; the wind pushed at it gently, it hesitated a moment, and then slowly swung shut.</p><p>King Aldric still stood before the map. His gaze did not follow the boy who had gone, but returned to the Elaris River, which ran through the continent from north to south. The sunlight moved slowly along the window lattice, crossed Riverport, and fell toward the lands farther south, divided from one another and owing allegiance to none. The whole study was so quiet that only the occasional horn outside could be heard, and the faintest rustle of the wind moving across the parchment map. He reached out, smoothed the edge of the map gently, then drew his hand back and turned toward the desk.</p><p>Outside the door, an attendant was already waiting quietly. &quot;Your Majesty.&quot;</p><p>&quot;Have the embassy make ready to depart.&quot;</p><p>The attendant bowed slightly, asked nothing, and hurried away. King Aldric took up the seal on the desk and pressed the emblem of Aster&#x27;s royal house gently at the end of the royal letter, already written. The bright red wax slowly set; he set the letter aside and did not look at it again, then went to the window and looked out at the training ground sinking gradually into dusk. The last company of soldiers was crossing the courtyard, their steps even and steady, like a river flowing slowly out beyond the palace.</p><p>In the early morning, the great gates of Aster&#x27;s royal capital opened slowly. The night&#x27;s fine rain had left a damp sheen on the flagstones; several tall warhorses had long been waiting before the gates, uniform traveling packs hanging beside their saddles, and a few unremarkable carriages stood in the middle of the column, their wheels still flecked with mud not yet dry. The knights charged with the escort checked reins and baggage one by one; no one raised his voice to hurry another, and no one deliberately hastened his movements, as if this were nothing more than an ordinary journey.</p><p>The chief of foreign affairs came slowly down the palace steps. An attendant came before him holding a dark wooden casket in both hands; the casket was not ornate — only the emblem of Aster&#x27;s royal house was branded into the center of its lid, and the wax seal, set the night before, gleamed dark red in the morning light. He took the casket, placed it in the innermost part of the carriage, and personally checked that the straps securing it had not loosened, before mounting his horse.</p><p>There was no ceremony of farewell, and no orders were proclaimed. As the gate guards stepped aside to either hand, the whole embassy moved slowly out of the royal capital. Hooves struck the wet flagstones softly, and the sound soon melted into streets not yet fully awake in the early morning. The first smoke was rising from a bakery; a smithy&#x27;s door stood half open; and from the distant training ground came the sound of wooden swords striking, again and again, echoing between the city walls as it always did. No one knew what this company would change; it only followed the ancient trade road that had existed for hundreds of years, heading slowly south.</p><p>* * *</p><p>In the forest, the sound of falling leaves could scarcely be heard. Thick leaf mold covered the ground, and every step sank softly into it and rose again, leaving no clear footprint. Sunlight, cut into fine flecks by the tall canopy, fell among the trees and drifted slowly with the wind, and no one could have said how much time had passed. They were still going north.</p><p>No one counted the valleys they crossed anymore, nor took care to remember the streams. Kaelen still sometimes left a mark on a tree trunk, but more often he had already forgotten to look for where he had cut the last one. Those familiar actions had not disappeared; they had only slowly become habits of the body, repeated as naturally as raising the fire each day, packing their bundles, and going on.</p><p>Along the way, they still saw wild beasts. A wolf brought down a hare, ate only a little of it, and slipped back into the trees; a bear dragged its heavy body to a stream, caught a fish, and left most of it on the bank before vanishing slowly into the depths of the forest. More often, the hunting beasts simply passed quietly by the herds of deer, none of them pausing, as if they had all forgotten the pursuit written into their instincts long ago. At first, the three of them only thought it strange; later, they began to feel that such sights seemed to have been going on for a long time already — only no one knew from when.</p><p>The forest still stretched north. They did not know how many valleys they had crossed, nor how many streams; the leaf mold underfoot had built up year upon year, and every step sank softly into it and rose again, with scarcely a sound. Now and then a shaft of sunlight pierced the canopy and fell on a small clearing, but once they had passed through it, the branches closed overhead again, and the light seemed no more than a brief gap the forest had chanced to open.</p><p>They still came upon beasts. Sometimes it was a herd of deer grazing in quiet, sometimes a bear moving slowly through the trees alone, and sometimes, far off, the shapes of a wolf pack; only these encounters stirred less and less of their first wariness. The forest was not startled by their coming, nor did the beasts change their course for one another&#x27;s presence. Everything went on — only that going on had grown less and less like the way of things they remembered.</p><p>That afternoon, Kaelen suddenly raised a hand, signaling the other two to stop. Following his gaze, they saw, on the far bank of the stream, a young wolf crouched in the grass, its body pressed low, its eyes fixed on a young deer drinking at the water. The wind drifted up through the stream valley, stirring the fine down at the deer&#x27;s ears and scattering its broken reflection on the water, but the deer only lifted its head to look about, then lowered it again and went on drinking, as if it had not sensed the danger drawing near. None of the three moved.</p><p>Kaelen only watched the wolf in silence. He knew that posture too well, and he knew that in a moment more the prey would come within the last distance from which it could strike. The wolf sprang at last; a brief struggle sounded at the stream&#x27;s edge, and then quiet returned. The deer fell at the shallows, and the stream flowed around its body, on downstream. The wolf lowered its head and slowly tore at its prey, yet it did not devour it eagerly as it would have in the past; it ate only a few mouthfuls, and its movements slowed, little by little. It stopped there, and for a long time did not go on. Then it raised its head slowly and looked toward the deeper forest, as if listening for something only it could hear. After a moment it lowered its head again and bit off another small piece of flesh, but soon let go of it, and in the end it actually turned away and vanished slowly among the trees, leaving the carcass, scarcely touched, lying quietly at the stream&#x27;s edge.</p><p>They waited a while longer, but the forest gave no new stir. No crows came down, no fox drew near following the scent of blood; even the small beasts that usually appeared first seemed not to have smelled anything in the air at all. The wind drifted up through the stream valley, carrying that faint scent of blood toward the depths of the forest, where the damp earth and leaves soon covered it, as if the whole forest had lost interest in that carcass.</p><p>Only then did Kaelen go over and crouch beside the deer. He glanced over the wound, brushed the fur aside gently with his hand, and at last drew his short knife and cut off a small piece of the flesh and handed it to Aether. The meat looked no different from any other, but in the instant the blade opened it, an extremely faint smell spread slowly out — so faint it could scarcely be told apart from nothing, yet so strange it could not be ignored. Aether took the piece of meat; he did not speak at once, only looked down at it for a while, then raised it to his nose and smelled it lightly. He suddenly realized that he could no longer remember what deer meat had originally smelled like — not because it had been too long since he had eaten it, but because they had been in this forest too long, so long that many familiar things had grown strange without their noticing, and only at this moment had they stopped, for the first time, to look at one of them closely.</p><p>The three of them did not take the deer with them. They packed their bundles again and went on north. The stream still flowed slowly along the cracks between the stones, the forest still stretched out of sight, and only the wind came ceaselessly from the north, through the high canopy, and swept slowly past them, as if urging them onward.</p><p>* * *</p><p>After they left the stream, they walked for a long time more.</p><p>The deer&#x27;s carcass did not give rise to much talk among the three of them. Had such a thing happened when they first entered the forest, Kaelen might have stopped to examine the tracks the wolf had left, and Edwin would have compared the strangeness of that deer with the beasts they had seen before, one by one; but by now they had seen too many things of the same kind. Why the wolf had eaten only a few mouthfuls and left, why no other beast had come near the fresh carcass, what that strange smell rising from the flesh really was — no one could answer, and the forest did not stop to wait for their bewilderment. They could only go on north.</p><p>Aether did not notice when the light began to fail. Only when Kaelen started looking for a place to camp did he realize how faint the light left among the treetops had become, the trunks in the distance sinking one after another into the dimness. They stopped on a slightly higher, drier piece of ground. As always, Edwin cleared a space where a fire could be made, Aether went nearby to gather dry branches, and Kaelen vanished into the trees with his bow. It had become the division of labor among them that needed no discussion.</p><p>Their dry rations were running low, and they saved where they could; and these days Kaelen came back empty-handed less and less often, though he spent clearly more time hunting than before. Sometimes the fire was already lit before he appeared; sometimes footsteps sounded at last in the distance, and in his hand there was only a bird so lean it had hardly any meat, or a few small fish caught from a stream.</p><p>This time he returned earlier than usual, carrying a rabbit.</p><p>&quot;Good luck.&quot;</p><p>Kaelen tossed the prey down beside the fire and sat down to check his bowstring. The rabbit was not large, but it was enough for the three of them to make a meal; Aether took his short knife and helped dress it. When the skin was peeled back, he glanced, by habit, over the rabbit&#x27;s belly and legs. He found none of the sore patches that had grown familiar to them, and no obvious lumps beneath the skin; the flesh was only lean, lying thin against the bone.</p><p>Kaelen leaned in for a look. &quot;At least this one looks fairly normal.&quot;</p><p>Aether did not answer; he only handed the dressed meat to Edwin. The meat was soon set over the fire.</p><p>The fat seeped slowly out across the surface and fell into the wood below, and the flames leaped up a little where it landed. The smell was not unpleasant; it could still remind people who had been hungry half the day of food. Yet as the three of them sat around the fire waiting, Aether kept feeling that somewhere it was not the same as in his memory.</p><p>It did not come back to him at once. Only when the rabbit was roasted through, and Kaelen had cut a piece and put it in his mouth and chewed it a few times, did the hand that was about to cut a second piece stop suddenly.</p><p>&quot;What is it?&quot; Aether asked.</p><p>Kaelen chewed a while longer before he swallowed, then looked down at the piece in his hand, as if he himself had not figured it out. &quot;Nothing.&quot; He ate another mouthful after saying it, only more slowly this time.</p><p>Aether cut a piece from the fire. The meat was cooked through, its surface lightly charred, the juices still within; by every appearance there was nothing wrong with it. But the moment he truly put it in his mouth, that feeling he had known beside the deer&#x27;s carcass in the daytime came back. It was not rot, nor the sourness meat gone bad usually has; the taste was only faint — too faint for a rabbit that had been alive a short while ago.</p><p>Aether chewed slowly a few times, then looked at Kaelen. Kaelen was looking down, prodding the rest of the rabbit meat with the tip of his knife, plainly waiting for him to say something too.</p><p>Edwin tasted it last. The old man did not hurry to judge; he only finished that piece of meat and drank a mouthful of water from the waterskin. The firelight shone on his beard, already streaked with gray, and when he had set the waterskin back at his feet, Kaelen finally spoke: &quot;I did not ruin it in the roasting.&quot;</p><p>Aether could not help laughing a little. &quot;No one said you did.&quot;</p><p>&quot;That is what the look you gave me said.&quot;</p><p>&quot;I was waiting for you to speak first.&quot;</p><p>Kaelen raised his head and looked at him, the corner of his mouth twitching; in the end he did not argue. He reached out and tore off another small piece, and this time did not eat it at once, only held it under his nose and smelled it.</p><p>&quot;It did not taste like this before.&quot;</p><p>Kaelen said it, then looked down again at the meat in his hand.</p><p>Aether did not answer at once. He remembered the rabbits hunted in Ashvale in winter, and the smell that would slowly drift through the house after Harold brought the game home; and afterward, on their long journey, they had eaten game in different villages and beside different fires, sometimes with only a little salt, sometimes merely roasted over the flames, but however it was made, it had never tasted like this.</p><p>Edwin also tasted a piece, and only asked: &quot;You are sure you did not damage the innards?&quot;</p><p>&quot;I did not.&quot; Kaelen answered quickly. With such things, he never needed to think.</p><p>Edwin asked no more.</p><p>They finished the rabbit all the same. Food was scarce, and no one would throw away a supper because its taste was strange; only from then on, the three of them began to pay more heed than before to things they would once never have taken to heart.</p><p>More and more, they saw wolves grown so thin their ribs showed clearly, walking slowly past the herds of deer, and bears already stumbling with hunger, which only when hunger finally overcame everything else brought down a lone young deer at a stream; some of the prey bore sore patches already festering, and some still looked healthy, yet when the hide was peeled back, hard lumps of different sizes could be felt beneath it. Now and then Kaelen could still hunt an animal with no obvious sign of sickness, but its flesh, when eaten, reminded them more and more of that rabbit beside the campfire.</p><p>No single thing was enough to give them an answer. But when such things had been seen more and more often, they could no longer treat everything that was happening in the forest as a few stray turns of the beast calamity.</p><p>The forest farther north still had no end, and the map they had carried into the forest had long ceased to be of any real use. The vast forest had grown more and more like a city of riddles, holding too many mysteries within it.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-30/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-32/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

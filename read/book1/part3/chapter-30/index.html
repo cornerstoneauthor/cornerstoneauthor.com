@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 30: Pieces on the Map | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 30: Pieces on the Map | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-30/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 30: Pieces on the Map | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 30</div>
+<h1>Pieces on the Map</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-29/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-31/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">The chief of the Military Office gazed at the wooden pieces, his brow slightly furrowed, as if he had not yet fully grasped the king&#x27;s meaning; the chief of foreign affairs, by contrast, only stood there in silence, his eyes moving slowly from the Gray Rock Ridge to Riverport, and from Riverport back again to the other two places where men had been lost. A long time passed before he said softly: &quot;They have begun to connect these things together.&quot;</p><p>King Aldric&#x27;s gaze remained on the map. He reached out and turned the piece that stood for the Gray Rock Ridge half a circle, slowly, as if he were thinking, or as if he were setting his judgment in order anew. &quot;Not them,&quot; he said at last, his voice calm, almost without inflection, &quot;us.&quot;</p><p>At those words the room fell quiet again. King Aldric did not hurry to explain; his fingers came to rest in turn among the wooden pieces on the map, pausing a moment at each place, as though the events of a year and a half ago had never truly receded, but remained there on the map, waiting for some day when they would be read again.</p><p>&quot;For us, these were several actions that had nothing to do with one another. Some men were sent to receive her, some to search, and some merely to follow an old trade road and confirm whether a piece of news was true. Each party knew very little, and they never even met one another.&quot; His gaze rose slowly to the men around the table. &quot;But Riverport cannot know any of that.&quot;</p><p>No one spoke in rebuttal, because no one could. As far as Riverport could see, there was only the outcome: for a year and a half, men of Aster had kept appearing along the border, kept entering places they had no business entering, and now one of those parties had at last left traces that could be followed.</p><p>The chief of foreign affairs sighed softly, as if he had run the whole situation through in his mind once more, and only then said slowly: &quot;If I were Lucian, I too would call this an infiltration that has been going on for more than a year.&quot;</p><p>The border commander finally lifted his eyes from the map. &quot;Then let us tell him the truth.&quot;</p><p>The chief of foreign affairs looked at him, no mockery on his face, and asked in all seriousness: &quot;Which truth shall we tell him?&quot;</p><p>The border commander fell silent, for they did not know the real truth. They knew that lady had left Riverport, and they knew that some of the men sent out to receive her had never come back, but no one could explain where those men had gone, or why they had never returned to Aster.</p><p>The room quieted once more. Only then did the treasurer slowly open the ledger he carried with him. He had taken no part in the discussion; he simply turned through it page by page — the grain, the funds, and the winter supplies of this year&#x27;s garrison towns — and when he had confirmed the final figure, he closed it gently. &quot;If it is only a matter of bringing our people back,&quot; he said, &quot;compensation is far cheaper than moving troops.&quot;</p><p>The border commander could not help laughing. &quot;Your world never strays far from its ledgers.&quot;</p><p>The treasurer laughed too. &quot;In the end, a kingdom cannot stray from them either.&quot;</p><p>The light remark eased the tension in the room a little. But King Aldric seemed not to have heard their jesting. He still gazed at the map, was silent a moment, and then suddenly asked about something wholly unrelated: &quot;The three fortresses in the north — can they all be finished before this winter?&quot;</p><p>The treasurer put away his smile, opened the ledger again, looked carefully, and slowly shook his head. &quot;Two of them can. The last will need at least one more spring.&quot;</p><p>&quot;The new army?&quot;</p><p>The border commander answered more quickly: &quot;Only twenty thousand have completed their training. The other ten thousand cannot be ready before next summer at the earliest.&quot;</p><p>King Aldric nodded slightly. He offered no judgment and showed no disappointment; he only returned his gaze to the map, as if he were measuring the distances on it — or that equally long distance between what was real and what he envisioned.</p><p>The chief of foreign affairs knew what he was thinking. &quot;Aster is growing stronger, Your Majesty,&quot; he said slowly, very earnestly, &quot;it is only that it is not yet strong enough to bear the future that you see.&quot;</p><p>King Aldric was silent for a while. He did not argue, nor answer at once; he only pushed the piece that stood for Riverport gently forward. The piece slid a short way south across the map and came to rest at the edge of the Middle Lands — an ordinary enough movement, yet every man at the table found his eyes following it as it moved.</p><p>He looked at the map and said softly: &quot;A kingdom never waits until it is ready before it moves forward. The true question has never been whether we are strong enough, but whether, when the opportunity comes, we have already resolved to take the first step.&quot; His voice remained calm, with no passion in it, and nothing of incitement.</p><p>The treasurer lowered his head over the ledger and did not press the argument. The quiet in the room lasted a long time, and no one was in a hurry to offer a new opinion. Deep within the palace, the sounds of the training ground could still be faintly heard; the wind passed over the high walls, snapping the banners and stirring a corner of the map. King Aldric reached out and pressed it flat again, though his gaze never left the unremarkable stretch of hill country between the Gray Rock Ridge and Riverport.</p><p>&quot;How much do they know now?&quot; This time, the question was for the chief of the Military Office.</p><p>The old man shook his head slightly. &quot;We do not know,&quot; he said, pausing, his tone still cautious, &quot;we know Riverport has begun investigating the Gray Rock Ridge, and that they are questioning people who appeared in that area over the past year; but how far the investigation has gone, whether they have taken anyone alive, or whether they have only found traces left behind — to all of that we have no answer.&quot;</p><p>King Aldric nodded, no surprise on his face. Such an answer was what he had expected. What truly made men afraid was never knowing, but not knowing how much the other side knew. He walked slowly to the window and looked out at the ranges of mountains, layer upon layer in the distance — mountains that divided Aster from Riverport, and divided, too, the incomplete truth in every man&#x27;s hands.</p><p>&quot;Chief of foreign affairs.&quot;</p><p>&quot;Your Majesty.&quot;</p><p>&quot;Prepare a royal letter.&quot;</p><p>The chief of foreign affairs did not take up his quill; he only listened in silence. King Aldric spoke calmly, as if they were discussing nothing more than an ordinary border dispute: &quot;Acknowledge that some of our people crossed the boundary both sides have observed by tacit agreement. If losses were caused by it, Aster is willing to bear compensation for them.&quot; The treasurer raised his head slightly but did not interrupt, and the king went on: &quot;At the same time, ask Riverport to allow us to learn whether those who were lost are living or dead; if any of them still live, we hope they may be allowed to return to Aster.&quot;</p><p>The chief of foreign affairs considered for a moment before asking slowly: &quot;Need we explain why they were there?&quot;</p><p>&quot;There is no need,&quot; King Aldric answered without the least hesitation, &quot;the more we explain, the more others will think we are concealing something.&quot; The chief of foreign affairs nodded slightly; it was an answer he could accept.</p><p>The room fell silent again. King Aldric returned to the map and put the wooden pieces back into their box one by one, leaving only the piece that stood for Riverport, standing alone at the center of the map.</p><p>&quot;Military Office.&quot;</p><p>&quot;Here.&quot;</p><p>&quot;Continue the investigation,&quot; he said, his voice still quiet, &quot;but not to search for the men who were lost.&quot; The chief of the Military Office raised his head, and King Aldric, his eyes on the wooden piece, said: &quot;I want to know what Riverport is preparing to do now.&quot;</p><p>The chief of the Military Office nodded in silence. He understood the difference between the two: to search for the past was meaningless now; to judge the future was what truly mattered.</p><p>Then the border commander spoke at last: &quot;Should the border forces assemble ahead of time?&quot;</p><p>King Aldric did not answer at once. He slowly closed the wooden box and rested his palm lightly on its lid, as if he were considering a question larger than war. &quot;The border will train as usual,&quot; he said, &quot;replenish its grain and fodder, replace its horses, and complete the winter training already planned for this year.&quot;</p><p>The border commander nodded — all of that was already within the plan. &quot;And besides?&quot;</p><p>King Aldric raised his head at last. &quot;Every order stays within Aster&#x27;s borders.&quot; The border commander started slightly.</p><p>&quot;Not one soldier, not one man, crosses the border.&quot;</p><p>The chief of foreign affairs looked at the king, and for the first time a trace of approval showed in his eyes. In this way, even if word reached Riverport, they could not openly accuse Aster of provoking a conflict; all of it was only the normal winter training — at least on the surface.</p><p>But King Aldric did not pursue the subject. His gaze fell back to the map, where the piece for Riverport stood quietly, a long, winding trade road between it and Aster. Suddenly he said softly: &quot;Let us hope they are willing to talk.&quot;</p><p>No one answered, because everyone knew there was another half to that sentence, left unspoken: And if they will not? King Aldric gave no answer. He only reached out and moved the piece a fraction toward himself — less than half an inch — so lightly that it seemed almost an accidental touch. But all four men in the room saw it. No one spoke, and no one stopped him.</p><p>Outside the window the wind still swept over the palace&#x27;s high walls; the horns sounded again on the training ground, and a new round of drills had begun. The mountains and rivers of the map lay spread quietly across the long table, and no one could know along which road the future would run. King Aldric withdrew his gaze and said calmly: &quot;Let it be done so.&quot;</p><p>The four men rose together, and the council was over. After it ended, they left the study one after another: the border commander took his leave first, for he had to return to camp before dark; the treasurer, carrying the ledger worn soft with use, walked along the corridor confirming with an attendant, in a low voice, when the last of the grain transports would reach the border; the chief of the Military Office paused at the door to exchange a few words with the chief of foreign affairs about the network of informants, and only then departed slowly. The study grew quiet again.</p><p>King Aldric did not return to his desk, but went to the tall window. The afternoon sun had begun to lean toward the west, yet the drills on the training ground had not ended: young soldiers repeated the same movements again and again, and the sound of wooden shields striking came through across the courtyard, dull and rhythmic, with now and then an officer&#x27;s short, forceful call correcting a stance.</p><p>The chief of foreign affairs had not left. He went to the table, pressed flat the map spread out there, and set the letters neatly to one side; then he too came to the window and stood with the king, looking out at the distant training ground. Neither man was in a hurry to speak, until a young officer crouched down and drew in the sand the formation of the drill just practiced, and the recruits around him broke into argument at once — some insisting that the two wings should unfold early, others that the shield wall should not leave the center line. The young officer never interrupted; he only listened until they had finished, then took up a stick and added a few strokes in the sand.</p><p>A faint smile touched the corner of King Aldric&#x27;s mouth. &quot;That young man is good.&quot;</p><p>The chief of foreign affairs followed his gaze. &quot;A new centurion of the Third Legion. He was transferred back from the northern border last winter.&quot;</p><p>King Aldric nodded. &quot;He knows when to speak, and when to let others find the answer themselves.&quot;</p><p>The chief of foreign affairs smiled. &quot;He grows more like you.&quot;</p><p>King Aldric shook his head slightly. &quot;At nineteen, I had no such patience.&quot;</p><p>The wind came in through the window and lifted a corner of the great map on the table. The chief of foreign affairs reached out and held it down, and said, as if in passing: &quot;When you were nineteen, you went to Riverport for the first time.&quot;</p><p>King Aldric did not answer. After a moment he looked again into the distance, his voice very calm, like a man recalling something that had settled many years ago. &quot;It was also the first time I left Aster. Before I set out, I always believed that a city&#x27;s strength came from its land, its people, and its armies.&quot;</p><p>From the training ground came a clash of wooden swords. King Aldric paused, then went on: &quot;Afterward I stood in Riverport&#x27;s harbor and watched merchant ships sail into the bay one after another, goods from every part of the continent unloaded there and carried away along different trade roads in every direction. I spent a whole day, and still could not count where all those ships had come from,&quot; he said with a smile, &quot;it was only then that I understood that a river, too, can feed a kingdom.&quot;</p><p>The chief of foreign affairs listened quietly and did not interrupt. King Aldric slowly turned and walked to the great map of the continent on the wall, his gaze following the Elaris River southward, past Riverport, past the interwoven borders of the Middle Lands, until it came to rest at the center of the continent. &quot;When I left, there was one thing I kept thinking about.&quot; His hand came to rest lightly on the place where Riverport lay. &quot;Why should a city like that be only a road for everyone else, and not the root of a kingdom?&quot;</p><p>The room grew quiet again. The chief of foreign affairs came to stand beside him at the map, and after a long while said softly: &quot;Afterward, in eight years, you made Aster the strongest kingdom in the northeast.&quot;</p><p>King Aldric did not take up the remark. His finger still rested on Riverport; after a moment it moved slowly a short way farther south. The chief of foreign affairs watched that hand resting on the map and said in a low voice: &quot;Perhaps... Riverport was never meant to belong to any kingdom.&quot;</p><p>King Aldric was silent for a long time. The horns sounded again on the training ground; a new round of drills had begun, and the young soldiers raised their wooden shields and stepped toward one another, the sound of their even footfalls carrying across the courtyard all the way to the study. He did not turn his head, and his gaze stayed on the map. &quot;No place in this world belongs to anyone by birth,&quot; he said, his voice still calm, &quot;it belongs only to whoever can hold it.&quot;</p><p>The chief of foreign affairs made no reply. He rose, bowed slightly to King Aldric, and left the study.</p><p>The door closed slowly behind him. The wind outside stirred the map on the table; the corner where Riverport lay curled up slightly, then settled back into place. King Aldric still stood there, unmoving. The door clicked gently shut, and the study was quiet again; outside, the wind still crossed the training ground, and high above, the royal banner now and then gave a low sound, like wind off the sea passing over a sail. King Aldric did not leave at once.</p><p>On the table only the great map of the continent remained spread out, the parchment at Riverport&#x27;s place slightly curled at the edge from having been touched so often. He reached out and pressed that corner flat again, and as he did so put the few wooden pieces scattered beside it back into their box, leaving only the piece for Riverport standing quietly at the center of the map.</p><p>Then footsteps sounded outside the door again — not an officer&#x27;s, nor an attendant&#x27;s; light steps, yet not deliberately softened. A moment later a boy pushed open the half-closed door and poked his head in. &quot;Father.&quot;</p><p>King Aldric turned. The boy was about thirteen or fourteen, a short cloak worn for sword practice still over his shoulders, the hair at his brow damp with sweat, and in one hand he still carried the wooden sword he had not put back on the rack; plainly he had run all the way.</p><p>&quot;Is it over?&quot;</p><p>King Aldric smiled. &quot;It is over.&quot;</p><p>The boy came in then. &quot;How did practice go today?&quot;</p><p>The boy brightened at once and recounted what had happened on the training ground; halfway through, he could not resist picking up the wooden sword and demonstrating, in the open space of the study, a new move he had learned that afternoon. King Aldric did not correct him; he only stood and watched. The boy thrust once, his feet moving too fast, and lost his balance slightly; he laughed at himself first. &quot;My teacher says I am too eager.&quot;</p><p>King Aldric reached out and took the wooden sword from him. He said nothing; he only stepped forward once, and then once more, the wooden sword held steady before him without a single wasted movement. He handed the sword back to the boy. &quot;Slower.&quot;</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-29/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-31/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
