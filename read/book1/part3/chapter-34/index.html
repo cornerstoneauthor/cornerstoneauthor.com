@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 34: His Lady | Echoes of the Kingdom</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(212, 184, 120, 0.18);
+}
+
+.chapter-navigation a {
+  color: #d8c49a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#070809;
+
+color:#ece2cf;
+
+font-family:"Cormorant Garamond",serif;
+
+line-height:1.9;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+.topbar{
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+height:72px;
+
+background:rgba(7,8,9,.92);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(212,184,120,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+letter-spacing:2px;
+
+color:#d8c08b;
+
+}
+
+.back{
+
+font-family:Inter,sans-serif;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+color:#a89b7a;
+
+transition:.25s;
+
+}
+
+.back:hover{
+
+color:#e8d9b3;
+
+}
+
+.hero{
+
+padding:120px 20px 80px;
+
+text-align:center;
+
+}
+
+.eyebrow{
+
+font-size:18px;
+
+letter-spacing:6px;
+
+color:#a48c60;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+h1{
+
+font-size:88px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:24px;
+
+}
+
+.subtitle{
+
+max-width:700px;
+
+margin:auto;
+
+font-family:Inter,sans-serif;
+
+font-size:18px;
+
+color:#bfb5a2;
+
+line-height:1.8;
+
+}
+
+.article{
+
+max-width:680px;
+
+margin:100px auto 180px;
+
+padding:0 30px;
+
+font-size:28px;
+
+}
+
+.article p{
+  font-family:"Cormorant Garamond", serif;
+  font-size:28px;
+  line-height:2;
+  color:rgba(245,239,226,0.95);
+  margin-bottom:42px;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-size: 72px;
+  line-height: 0.8;
+  margin-right: 14px;
+  margin-top: 6px;
+  color: #d8c49a;
+}
+/* ===========================
+   Cornerstone Footer
+=========================== */
+
+.site-footer{
+    margin-top:120px;
+    padding:72px 24px 58px;
+    border-top:1px solid rgba(212,176,106,.18);
+    text-align:center;
+}
+
+.footer-brand{
+
+    font-family:"Cinzel", serif;
+
+    font-size:44px;
+
+    font-weight:500;
+
+    letter-spacing:.18em;
+
+    color:#D4B06A;
+
+    margin-bottom:10px;
+
+}
+
+.footer-tagline{
+    font-family:"Cormorant Garamond", serif;
+    font-style:italic;
+    font-size:18px;
+    color:#D8C8A8;
+    margin-bottom:32px;
+}
+
+.footer-studio{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(245,239,226,.55);
+    margin-bottom:12px;
+}
+
+.footer-copyright{
+    font-family:Inter,sans-serif;
+    font-size:12px;
+    color:rgba(245,239,226,.35);
+}
+
+
+/* ===========================
+   Mobile Reading Layout
+=========================== */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 62px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .back {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 72px 18px 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .subtitle {
+    max-width: 100%;
+    padding: 0 4px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .article {
+    width: 100%;
+    max-width: 100%;
+    margin: 48px auto 96px;
+    padding: 0 22px;
+    font-size: 22px;
+  }
+
+  .article p {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.78;
+    margin-bottom: 30px;
+  }
+
+  .dropcap::first-letter {
+    font-size: 58px;
+    line-height: .82;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .chapter-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-top: 64px;
+    padding-top: 28px;
+  }
+
+  .chapter-navigation a {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 1.4px;
+  }
+
+  .chapter-navigation a:first-child { text-align: left; }
+  .chapter-navigation a:nth-child(2) { text-align: center; }
+  .chapter-navigation a:last-child { text-align: right; }
+
+  .site-footer {
+    margin-top: 72px;
+    padding: 54px 18px 40px;
+    overflow: hidden;
+  }
+
+  .footer-brand {
+    white-space: nowrap;
+    font-size: clamp(26px, 8vw, 32px);
+    letter-spacing: .12em;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .footer-studio,
+  .footer-copyright {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .topbar { padding: 0 12px; gap: 7px; }
+  .logo { font-size: 11.5px; letter-spacing: .9px; }
+  .back { font-size: 9px; letter-spacing: .9px; }
+  .hero { padding: 64px 16px 42px; }
+  h1 { font-size: clamp(38px, 11.5vw, 45px); }
+  .article { padding: 0 20px; }
+  .article p { font-size: 21px; line-height: 1.76; }
+  .chapter-navigation a { font-size: 9.5px; letter-spacing: 1.1px; }
+  .footer-brand { font-size: 27px; letter-spacing: .1em; }
+}
+
+/* Unified Cornerstone footer */
+.site-footer{margin-top:120px;padding:72px 24px 58px;border-top:1px solid rgba(212,176,106,.22);text-align:center;overflow:hidden}
+.footer-brand{font-family:"Cinzel",serif;font-size:44px;font-weight:500;letter-spacing:.14em;color:#D4B06A;margin:0 auto 10px;line-height:1.15;max-width:100%;white-space:nowrap}
+.footer-tagline{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#D8C8A8;margin-bottom:32px}
+.footer-studio{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,226,.55);margin-bottom:12px}
+.footer-copyright{font-family:Inter,sans-serif;font-size:12px;color:rgba(245,239,226,.35)}
+@media(max-width:700px){
+.site-footer{margin-top:72px;padding:50px 16px 40px}
+.footer-brand{font-size:clamp(23px,7.2vw,32px);letter-spacing:.08em;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.footer-tagline{font-size:16px;margin-bottom:26px}
+.footer-studio{font-size:11px;letter-spacing:.14em}
+.footer-copyright{font-size:11px;line-height:1.5}
+}
+
+</style>
+<style id="global-footer-unification">
+/* Final global footer override: keep every page visually identical. */
+.site-footer{
+  margin-top:120px !important;
+  padding:72px 24px 58px !important;
+  border-top:1px solid rgba(212,176,106,.22) !important;
+  text-align:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.footer-brand{
+  display:block !important;
+  font-family:"Cinzel",serif !important;
+  font-size:44px !important;
+  font-weight:500 !important;
+  letter-spacing:.10em !important;
+  line-height:1.12 !important;
+  color:#D4B06A !important;
+  width:auto !important;
+  max-width:100% !important;
+  margin:0 auto 10px !important;
+  padding:0 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-align:center !important;
+  box-sizing:border-box !important;
+}
+.footer-tagline{
+  font-family:"Cormorant Garamond",serif !important;
+  font-style:italic !important;
+  font-size:18px !important;
+  line-height:1.4 !important;
+  color:#D8C8A8 !important;
+  margin:0 auto 32px !important;
+}
+.footer-studio{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  letter-spacing:.18em !important;
+  text-transform:uppercase !important;
+  color:rgba(245,239,226,.55) !important;
+  margin:0 auto 12px !important;
+}
+.footer-copyright{
+  font-family:Inter,sans-serif !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+  color:rgba(245,239,226,.35) !important;
+  margin:0 auto !important;
+}
+@media (max-width:700px){
+  .site-footer{
+    margin-top:72px !important;
+    padding:48px 20px 38px !important;
+  }
+  .footer-brand{
+    font-size:clamp(22px,6.5vw,30px) !important;
+    letter-spacing:.06em !important;
+    line-height:1.12 !important;
+    max-width:calc(100% - 12px) !important;
+    margin:0 auto 12px !important;
+  }
+  .footer-tagline{font-size:16px !important;margin-bottom:26px !important;}
+  .footer-studio{font-size:11px !important;letter-spacing:.14em !important;margin-bottom:12px !important;}
+  .footer-copyright{font-size:11px !important;line-height:1.5 !important;}
+}
+@media (max-width:380px){
+  .site-footer{padding-left:16px !important;padding-right:16px !important;}
+  .footer-brand{font-size:21px !important;letter-spacing:.045em !important;max-width:100% !important;}
+}
+
+/* eotk reader tools */
+#eotk-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d3b,#d8c08b);z-index:999}
+.reader-tools{display:flex;gap:8px;align-items:center;justify-content:flex-end;max-width:760px;margin:10px auto 0;padding:0 20px}
+.reader-tools span{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;color:rgba(216,192,139,.6);margin-right:2px}
+.reader-tools button{background:none;border:1px solid rgba(216,192,139,.35);color:#d8c08b;font-family:Cinzel,serif;cursor:pointer;padding:3px 10px;font-size:12px}
+.reader-tools button.on{background:rgba(216,192,139,.18)}
+body.font-lg .article p{font-size:32px}
+body.font-sm .article p{font-size:24px}
+@media (max-width:768px){body.font-lg .article p{font-size:26px}body.font-sm .article p{font-size:19px}}
+.chapter-navigation-top{margin-top:26px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Echoes of the Kingdom"/>
+<meta property="og:title" content="Chapter 34: His Lady | Echoes of the Kingdom"/>
+<meta property="og:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta property="og:url" content="https://cornerstoneauthor.com/read/book1/part3/chapter-34/"/>
+<meta property="og:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Chapter 34: His Lady | Echoes of the Kingdom"/>
+<meta name="twitter:description" content="Echoes of the Kingdom — a slow-burn epic fantasy by Michael He. A boy, an ancient road, and a world quietly forgetting its own past."/>
+<meta name="twitter:image" content="https://cornerstoneauthor.com/assets/images/og-image.jpg"/>
+</head>
+<body>
+<header class="topbar">
+<div class="logo"><a href="../../../../index.html" style="color:inherit;text-decoration:none">ECHOES OF THE KINGDOM</a></div>
+<a class="back" href="../index.html">← Back to Part III</a>
+</header>
+<div id="eotk-progress"></div>
+<div class="reader-tools"><span>TEXT SIZE</span><button data-f="sm">A−</button><button data-f="md">A</button><button data-f="lg">A+</button></div>
+<section class="hero">
+<div class="eyebrow">CHAPTER 34</div>
+<h1>His Lady</h1>
+</section>
+<div class="chapter-navigation chapter-navigation-top"><a href="../chapter-33/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-35/index.html">Next →</a></div>
+<main class="article"><p class="dropcap">When she returned to the Order, the hour of afternoon prayer had already passed. The carriage stopped in the outer courtyard; Elowen thanked the attendant who had brought her back and crossed the gate alone. Shallow water still lay in the seams of the paving stones from the morning rain; several young brothers were carrying the drying racks back out, and from the kitchen, where dinner was already being prepared, came the smell of cut herbs and fresh-baked bread mingled together, drifting out through a half-open window.</p><p>Nothing here was different from when she had left in the morning. That sense of sameness eased her heart for no reason she could name. The gazes in the city lord&#x27;s residence, the questions, the ceaseless sound of pens on paper behind the long table receded as she passed along the covered walkway, until she even began to feel that everything that had happened that morning was like a conversation that had lasted too long, and now the conversation was finally over, and she had returned to a place where she did not have to weigh carefully how every sentence might be understood.</p><p>Seren found her in the library. Elowen had only just taken off her shawl and had not yet sat down when familiar footsteps sounded outside the door. Seren put her head in, made sure she was the only one there, and came in.</p><p>&quot;You&#x27;re back?&quot;</p><p>&quot;Mm.&quot;</p><p>&quot;How was it?&quot;</p><p>Elowen draped the shawl over the back of a chair and sat down at the table, and thought for a while. &quot;They asked a great many questions.&quot;</p><p>Seren sat down across from her. &quot;Were they hard?&quot;</p><p>&quot;Some of them were.&quot; Elowen picked up the water jug on the table and poured herself a cup. &quot;And some of them were... very strange.&quot;</p><p>&quot;What did they ask?&quot;</p><p>Elowen had meant to say it was nothing, but seeing that Seren was truly waiting, she picked out a few of the morning&#x27;s matters and told her of them — from what she would do if kinsmen came begging her help, to the two families inviting her to feasts on the same day, and then to the old woman who had asked whether she could accept a husband who might at any moment be called away from the table by his duties.</p><p>Seren laughed when she heard that. &quot;That is a good question.&quot; Elowen laughed too. &quot;I did not think so at the time.&quot;</p><p>&quot;How did you answer it?&quot;</p><p>&quot;I said, &#x27;If you marry such a man, those dinners spent waiting for someone who never comes back are probably part of the marriage too.&#x27;&quot;</p><p>Seren thought about it and nodded, as if she found nothing amiss in the answer. Elowen drank a mouthful of water, and then told her as well of the last thing Lucian had asked her.</p><p>This time Seren did not laugh. She listened very carefully, and only when Elowen had finished with the words — if I clearly believed a thing would harm you, or harm many people, and kept silent for fear of displeasing you, I do not know what help such a wife would be — did she blink softly, once.</p><p>&quot;And then?&quot;</p><p>&quot;And then it ended.&quot;</p><p>&quot;He said nothing?&quot;</p><p>&quot;Nothing.&quot;</p><p>&quot;And the others?&quot;</p><p>&quot;Nothing either.&quot;</p><p>Seren looked at her. Elowen grew a little uncomfortable under the look. &quot;Why are you looking at me like that?&quot;</p><p>&quot;I am thinking.&quot;</p><p>&quot;Thinking what?&quot;</p><p>Seren did not answer at once. Outside the window someone passed carrying a stack of washed cloth, their footsteps moving slowly from one end of the covered walkway to the other. The library was very quiet; only the small lamp by the window, not yet put out, now and then gave off a faint sound.</p><p>After a while, Seren said, &quot;I think you will become the lady.&quot;</p><p>Elowen froze for a moment. She had thought Seren was still weighing her answers from the morning; when she understood what had been said, she could not help laughing. &quot;Since when did you learn to comfort people so well?&quot;</p><p>&quot;I am not comforting you.&quot; Seren spoke very earnestly.</p><p>The smile slowly left Elowen&#x27;s face. &quot;What do you mean?&quot;</p><p>&quot;After you left this morning, I prayed for you.&quot; Seren lowered her head and looked at her own hands, as if searching for the best way to say it. &quot;At first I only hoped you would not be afraid, and that whatever the result, you would know what you ought to do. But while I was praying, I kept having a feeling.&quot;</p><p>She stopped for a moment. &quot;It was as if you would remain.&quot;</p><p>Elowen said nothing. &quot;Remain in Riverport?&quot;</p><p>&quot;No.&quot; Seren raised her head. &quot;Remain beside him.&quot;</p><p>This time Elowen did not answer for a long while. She lowered her head and looked at the cup in her hands; the water&#x27;s surface still swayed faintly from her earlier movement, and the light from the window fell along its rim and broke into pieces with the ripples.</p><p>&quot;Are you sure?&quot;</p><p>Seren thought for a while, but shook her head. &quot;I do not know what &#x27;sure&#x27; would mean.&quot;</p><p>That answer, strangely, made Elowen lift her head. Seren went on, &quot;I used to think that as long as it was the Echo&#x27;s leading, I ought to know at once what it meant. Later I found that often I have only felt a small part of it, and treated everything beyond that as though I already knew it.&quot;</p><p>She spoke without sorrow and without defending the person she had been, as if she were only telling of something she had slowly come to understand in these past days.</p><p>&quot;So I do not know what will certainly become of you in the end,&quot; she said, &quot;only, when I prayed for you today, I kept feeling that you would become his lady.&quot;</p><p>Elowen looked at her and said nothing for a long moment. &quot;Do not tell anyone of this.&quot;</p><p>Seren smiled. &quot;You are the only one I meant to tell.&quot; Elowen laughed as well, but quickly lowered her head and drank a mouthful of water that had already gone a little cold.</p><p>At that moment the bell sounded outside; there was one more short prayer before dinner. Seren rose to fetch the ancient scroll on the table, Elowen put her shawl back over her shoulders, and the two of them left the library together. At the doorway, Elowen suddenly stopped.</p><p>&quot;Seren.&quot;</p><p>&quot;Mm?&quot;</p><p>&quot;What if your feeling is wrong?&quot;</p><p>Seren stood there holding the scroll; the question did not trouble her at all. &quot;Then it is wrong.&quot;</p><p>Elowen looked at her. Seren smiled a little. &quot;That is why one goes on praying.&quot;</p><p>Elowen laughed too.</p><p>The two of them walked along the covered walkway toward the prayer hall. In the kitchen, dinner was nearly ready; several young brothers were coming back from the far side of the courtyard with armfuls of firewood, and no one knew what the two of them had said just now in the library.</p><p>In the city lord&#x27;s residence, the records of the first round of the Selection still lay open upon that long table. And on the other side of the city, King Aldric&#x27;s letter of credence had been delivered two days before.</p><p>At the relay station in the northern district, someone opened the wooden gate onto the street every morning. The servants who tended the horses swept the straw leavings of the night before into a corner of the yard, the kitchen lit its fires, and the secretary who traveled with the mission would sort, before breakfast, the documents that might be needed that day. The gifts the mission had brought still lay sealed in the storehouse, and the ceremonial robes prepared for the formal audience had long been pressed and laid ready; everything was arranged as it should be for an ordinary diplomatic visit. Only the city lord&#x27;s residence still sent no hour for the reception.</p><p>On the morning of the first day, the mission showed no displeasure at this. The letter of credence had only just been delivered; Riverport needed to register it and pass it on, and the city lord needed first to read its contents — all of this was entirely normal. The chief of foreign affairs did not even send a man to ask; following the original arrangement, he let two attendants go to confirm where the men of the Gray Rock Ridge were being held and how they presently fared, while he himself remained at the relay station and discussed a few unimportant matters with the Riverport officials charged with receiving them.</p><p>In the afternoon, the city lord&#x27;s residence sent a short reply, courteously written. Lucian had received Aldric&#x27;s letter of credence and knew that the mission hoped for a formal meeting as soon as might be, but the city lord was at present occupied with an important matter arranged beforehand, which could not be broken off at once, and so no hour for the reception could yet be fixed. Riverport would continue to provide every arrangement due to a mission, and as soon as the hour was settled, the city lord&#x27;s residence would inform them immediately.</p><p>The chief of foreign affairs read it, handed it to the secretary to file away, and no one offered any opinion on it.</p><p>Until the second day too had more than half gone by. In a room on the upper floor of the relay station, several of the principal attendants sat around a table eating a lunch that had come somewhat late. The food Riverport had prepared was not lavish, but it was fitting enough: roast fish, bread, beef stewed soft, and a jug of wine brought up from the south. The window stood open a crack, and the sounds of the street came in without ceasing; now and then a passing wagon made the cups on the table tremble faintly.</p><p>At last one of the accompanying officers set down his knife and fork. &quot;Still no word?&quot;</p><p>The secretary shook his head. The officer looked toward the chief of foreign affairs at the far end of the table. &quot;It has been two days.&quot;</p><p>&quot;I know.&quot;</p><p>&quot;The letter was delivered in the King&#x27;s name.&quot;</p><p>The chief of foreign affairs was cutting the fish on his plate; hearing this, he only raised his head and gave the man a look. &quot;I know that too.&quot;</p><p>The officer said no more, but the others at the table plainly all understood what he truly meant to say. For an ordinary envoy, waiting several days would have been nothing unusual; but they had brought a letter of credence signed by Aldric himself, and Riverport knew perfectly well why they had come. The men of the Gray Rock Ridge were still held here, and the mission required that their identities be confirmed, that the course of events be learned, and that the men be brought back to Aster — none of which were tangled requests that should take days to comprehend.</p><p>The secretary broke the silence. &quot;They are holding the Selection for the city lord&#x27;s wife.&quot;</p><p>The officer turned his head toward him. &quot;We knew that before we set out.&quot;</p><p>&quot;It is still going on today.&quot;</p><p>&quot;And so?&quot;</p><p>The secretary did not answer. The chief of foreign affairs set down his knife and wiped his hands on a cloth. &quot;So it proves nothing at all.&quot;</p><p>The officer leaned back in his chair. &quot;The King&#x27;s mission waits here, while Lucian chooses a wife.&quot;</p><p>&quot;Do you know what he himself has been doing these two days?&quot;</p><p>The officer did not answer. &quot;I do not know,&quot; the chief of foreign affairs said, &quot;nor do you.&quot;</p><p>The room quieted somewhat. From the street came a burst of vendors&#x27; cries, and then the sound of a heavy cart rolling over the paving stones. The chief of foreign affairs lifted his cup and drank, and only then went on, &quot;The city lord&#x27;s residence tells us he has a matter arranged beforehand that cannot be broken off at once. The Selection is indeed under way, but that does not mean Lucian has sat there for two days watching candidates for a wife, and still less that he keeps us waiting on purpose.&quot;</p><p>The officer looked at him. &quot;You believe that?&quot;</p><p>&quot;I do not need to believe it.&quot; The chief of foreign affairs set his cup back on the table. &quot;We did not come here to guess what is in Lucian&#x27;s heart. We came to bring our men back.&quot; With that, the argument rested for the time being.</p><p>The orders Aldric had given them before they set out were clear: first, to confirm whether the Gray Rock Ridge detachment was indeed in Riverport&#x27;s hands; second, to keep them safe; and last, to bring the men back to Aster by diplomacy, so far as that could be done. As for what attitude Riverport truly bore toward Aster, the mission of course needed to observe it — but there was no need, before any formal answer had been given, to write that answer for them in advance.</p><p>At that point a young attendant seated by the window spoke. &quot;The city does not seem to have added guards on our account.&quot;</p><p>The chief of foreign affairs looked at him. &quot;Where?&quot;</p><p>&quot;The north gate, the relay station, and the harbor quarter, where I went today,&quot; the young man said. &quot;At least, I could not see any.&quot;</p><p>&quot;Is anyone following you?&quot;</p><p>&quot;Two men.&quot;</p><p>&quot;And yesterday?&quot;</p><p>&quot;Two as well.&quot; The chief of foreign affairs nodded. That was one of the few things they had been able to confirm since entering the city.</p><p>Riverport had not treated them as ordinary guests, but neither had it shown the bearing of men facing an enemy. Their swords were still permitted at their sides, their comings and goings at the relay station were unrestricted, and if word was given beforehand, the attendants could even go to the harbor quarter and the Chamber of Commerce. Those who accompanied them of course also bore the duty of watching them, but that too was among the most ordinary arrangements that followed a mission&#x27;s entry into an important city. Everything was very normal — so normal that the waiting itself stood out all the more.</p><p>The officer was silent a while, and at last said, &quot;And if there is still no word tomorrow?&quot;</p><p>The chief of foreign affairs did not answer at once; he turned his head and looked out of the window. From the upper floor one could see a stretch of rooftops across the street, and farther off, Riverport spreading layer upon layer toward the riverbank. The afternoon streets were as busy as ever; merchants passed before the relay station gate, and no one halted in his business because Aldric&#x27;s mission lodged within.</p><p>&quot;Tomorrow morning, send a man to ask again,&quot; he said.</p><p>&quot;Ask what?&quot;</p><p>&quot;Ask when it would suit the city lord to receive us.&quot;</p><p>The officer frowned faintly. &quot;That is all?&quot;</p><p>The chief of foreign affairs turned back. &quot;That is all.&quot;</p><p>He picked up his knife and fork again; the fish on his plate had gone mostly cold. &quot;We came to bring our men back — not to find Aster a reason to begin a war.&quot;</p><p>This time, no one spoke again. Lunch went on.</p><div class="chapter-end-cta" style="max-width:680px;margin:40px auto 0;padding:28px 30px;border:1px solid rgba(212,184,120,.25);text-align:center;">
+<p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.8;color:#bfb5a2;margin-bottom:14px;">Enjoying Echoes of the Kingdom? New chapters every Monday, Wednesday, Friday and Sunday.</p>
+<a href="https://www.royalroad.com/fiction/186472/echoes-of-the-kingdom" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Follow on Royal Road</a>
+<span style="color:#6b6252;margin:0 10px;">·</span>
+<a href="#" style="color:#d8c49a;font-family:Inter,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;">Get Letters from Elarion</a>
+</div>
+<div class="chapter-navigation"><a href="../chapter-33/index.html">← Previous</a><a href="../index.html">Part III Contents</a><a href="../chapter-35/index.html">Next →</a></div></main>
+<footer class="site-footer">
+<div class="footer-brand">Cornerstone</div>
+<div class="footer-tagline">Building stories that endure.</div>
+<div class="footer-studio">Created by Echoes Studio</div>
+<div class="footer-studio"><a href="https://x.com/MichaelHeAuthor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,176,106,.45);padding-bottom:2px;">Follow on X — @MichaelHeAuthor</a></div>
+<div class="footer-copyright">© 2026 Michael He. All Rights Reserved.</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const article = document.querySelector(".article");
+
+    if (!article) {
+        return;
+    }
+
+    const paragraphs = article.querySelectorAll("p");
+
+    paragraphs.forEach(function (paragraph) {
+        const text = paragraph.textContent.trim();
+
+        if (!text) {
+            return;
+        }
+
+        // 自动识别场景分隔符
+        if (text === "***" || text === "* * *") {
+            const divider = document.createElement("div");
+            divider.className = "divider";
+            divider.textContent = "❦";
+            paragraph.replaceWith(divider);
+            return;
+        }
+
+        // 自动识别以引号或长破折号开头的对白
+        const isDialogue =
+            text.startsWith('"') ||
+            text.startsWith("“") ||
+            text.startsWith("‘") ||
+            text.startsWith("'") ||
+            text.startsWith("—");
+
+        if (isDialogue) {
+            paragraph.classList.add("dialogue");
+        }
+    });
+});
+</script>
+<!-- GoatCounter: privacy-friendly page analytics -->
+<script async="" data-goatcounter="https://echoeskingdom.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function(){
+  var bar=document.getElementById('eotk-progress');
+  function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',upd,{passive:true});upd();
+  var saved='md';try{saved=localStorage.getItem('eotk-font')||'md';}catch(e){}
+  function apply(f){document.body.classList.remove('font-lg','font-sm');if(f!=='md')document.body.classList.add('font-'+f);
+    document.querySelectorAll('.reader-tools button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f);});}
+  apply(saved);
+  document.querySelectorAll('.reader-tools button').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');apply(f);try{localStorage.setItem('eotk-font',f);}catch(e){}});});
+  var h1=document.querySelector('.hero h1');
+  if(h1){try{localStorage.setItem('eotk-last-read',JSON.stringify({url:location.pathname,title:h1.textContent.trim()}));}catch(e){}}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "106fbb71f0394802b1f44e903292a810"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
